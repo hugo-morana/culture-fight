@@ -110,11 +110,11 @@ struct CollectionView: View {
         var parCle: [String: [ModeleCombattant]] = [:]
         var pictos: [String: String] = [:]
         var completions: [String: Completion] = [:]
-        // Les Légendaires de domaine s'affichent une fois gagnés, sans compter dans la complétion.
-        let gagnes = Legendaires.liste.filter { possedes.contains($0.id) }
+        // Les Légendaires (de domaine et croisés) s'affichent une fois gagnés, sans compter dans la complétion.
+        let gagnes = Legendaires.tous.filter { possedes.contains($0.id) }
         for modele in Catalogue.prototype + gagnes {
             let (cle, picto) = Self.cle(modele, groupement)
-            if !modele.estLegendaireDeDomaine {
+            if !modele.estLegendaire {
                 var completion = completions[cle, default: Completion()]
                 completion.total += 1
                 if possedes.contains(modele.id) { completion.possedes += 1 }

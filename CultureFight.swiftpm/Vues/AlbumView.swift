@@ -295,12 +295,12 @@ struct AlbumView: View {
     @ViewBuilder
     private var recompenses: some View {
         let familles = Recompenses.famillesCompletes(possedes)
-        let legendaires = Legendaires.liste.filter { possedes.contains($0.id) }
+        let legendaires = Legendaires.tous.filter { possedes.contains($0.id) }
         VStack(alignment: .leading, spacing: 10) {
             Label("Récompenses", systemImage: "gift.fill")
                 .font(.titre(18, relativeTo: .headline))
                 .foregroundStyle(Charte.or)
-            Text("Famille complète : un titre et +\(Recompenses.bonusPVFamille) PV pour ses combattants. Domaine complet : son Légendaire exclusif. Style complet : une tenue alternative.")
+            Text("Famille complète : un titre et +\(Recompenses.bonusPVFamille) PV pour ses combattants. Domaine complet : son Légendaire exclusif. Deux domaines précis complets : un Légendaire croisé. Style complet : une tenue alternative.")
                 .font(.caption)
                 .foregroundStyle(.secondary)
             if familles.isEmpty && legendaires.isEmpty {
@@ -333,6 +333,13 @@ struct AlbumView: View {
                     }
                 }
                 .sensoryFeedback(.selection, trigger: titrePorte)
+            }
+            Text("Légendaires croisés")
+                .font(.caption2.bold())
+                .foregroundStyle(.secondary)
+            ForEach(Legendaires.croises, id: \.modele.id) { c in
+                LigneRecompense(modele: c.modele, obtenu: possedes.contains(c.modele.id),
+                                texte: "Légendaire croisé : compléter \(c.domaines.joined(separator: " et "))")
             }
             if !legendaires.isEmpty {
                 HStack(spacing: 10) {

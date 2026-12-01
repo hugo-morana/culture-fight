@@ -4070,5 +4070,55 @@
    "totemplier",
    "thor-ticolis"
   ]
+ },
+ {
+  "id": "elicorna",
+  "pays": "fabulie",
+  "lieu": "La Clairière des Licornes",
+  "histoire": "Élicorna n'apparaît qu'au champion qui connaît à la fois les bêtes de Sylvanie et les légendes de Fabulie. Elle connaît la licorne des bestiaires du Moyen Âge, la dent de narval vendue comme corne de licorne, la tapisserie de la Dame à la licorne, la licorne d'Écosse et les licornes des légendes du monde. Gaïasaure la protège ; Centaurolympe galope à ses côtés.",
+  "liens": [
+   "gaiasaure",
+   "centaurolympe"
+  ]
+ },
+ {
+  "id": "titoudeo",
+  "pays": "calculie",
+  "lieu": "La Salle d'Arcade",
+  "histoire": "Titoudéo est sorti d'une borne d'arcade le jour où un champion a réuni les savants de Calculie et les artistes de Palettia. Il connaît l'histoire du jeu vidéo, de Pong aux consoles d'aujourd'hui, les grands créateurs, les genres, les records et les métiers du jeu vidéo. Pixelfe l'a dessiné ; Bitking a écrit son code.",
+  "liens": [
+   "pixelfe",
+   "bitking"
+  ]
+ },
+ {
+  "id": "lisamour",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Lisamour n'apparaît qu'au champion qui connaît les récits de Fabulie et les grandes heures de Chronie. Elle connaît le Banquet de Platon, les mots grecs de l'amour, l'amour courtois, Tristan et Iseut, Roméo et Juliette, les grands poèmes d'amour et les couples célèbres de l'histoire. Platonnerre lui prête son Banquet ; Rimbaudxeur lui écrit des vers.",
+  "liens": [
+   "platonnerre",
+   "rimbaudxeur"
+  ]
+ },
+ {
+  "id": "hugamour",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Hugamour n'apparaît qu'au champion qui connaît les savants de Calculie et les organes d'Anatomia. Il connaît la cardioïde et les courbes en forme de cœur, les nombres amicaux, la chimie de l'amour avec l'ocytocine et la dopamine, et les couples de savants comme Pierre et Marie Curie. Pythagorgone trace ses courbes ; Neuronin lui explique le cerveau amoureux.",
+  "liens": [
+   "pythagorgone",
+   "neuronin"
+  ]
+ },
+ {
+  "id": "sabrocitor",
+  "pays": "mappemondie",
+  "lieu": "Les Toits de Capitalia",
+  "histoire": "Sabrocitor retombe toujours sur ses pattes. Il n'apparaît qu'au champion qui connaît les bêtes de Sylvanie et les peuples de Mappemondie. Il connaît les races de chats, les félins sauvages, les chats de l'Égypte ancienne, le maneki-neko du Japon et les chats célèbres de l'histoire et des légendes. Jaguerrier est son grand cousin ; Scarabattant lui parle des chats d'Égypte.",
+  "liens": [
+   "jaguerrier",
+   "scarabattant"
+  ]
  }
 ]

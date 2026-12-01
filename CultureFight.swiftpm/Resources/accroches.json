@@ -2868,5 +2868,45 @@
   "blagues": [
    "Shivaillant a quatre bras : au restaurant, il tient la carte, le verre d'eau, la fourchette et l'addition en même temps."
   ]
+ },
+ {
+  "id": "elicorna",
+  "accroche": "Elle te charge avec toutes les questions sur les licornes.",
+  "blagues": [
+   "Élicorna ne se perd jamais : elle suit toujours l'arc-en-ciel.",
+   "La corne d'Élicorna brille si fort qu'elle sert de veilleuse à toute la clairière."
+  ]
+ },
+ {
+  "id": "titoudeo",
+  "accroche": "Il te met au défi avec toutes les questions sur les jeux vidéo.",
+  "blagues": [
+   "Titoudéo ne perd jamais : il recommence toujours au dernier point de sauvegarde.",
+   "Quand Titoudéo saute, une petite musique joue toute seule."
+  ]
+ },
+ {
+  "id": "lisamour",
+  "accroche": "Elle te touche en plein cœur avec ses questions sur l'amour.",
+  "blagues": [
+   "Lisamour corne les pages de ses livres en forme de cœur.",
+   "Lisamour a lu tant de poèmes d'amour qu'elle répond en alexandrins."
+  ]
+ },
+ {
+  "id": "hugamour",
+  "accroche": "Il vise juste avec ses questions sur l'amour et la science.",
+  "blagues": [
+   "Hugamour a trouvé l'équation du cœur : elle se trace en cardioïde.",
+   "Les flèches d'Hugamour ne ratent jamais : il a calculé leur trajectoire."
+  ]
+ },
+ {
+  "id": "sabrocitor",
+  "accroche": "Il retombe sur ses pattes avec toutes les questions sur les chats.",
+  "blagues": [
+   "Sabrocitor dort seize heures par jour pour être en forme au combat.",
+   "Sabrocitor a neuf vies, mais il préfère ne pas les compter."
+  ]
  }
 ]

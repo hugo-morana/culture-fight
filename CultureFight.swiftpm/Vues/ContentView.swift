@@ -66,7 +66,12 @@ struct ContentView: View {
             get: { !nouveauxLegendaires.isEmpty }, set: { if !$0 { nouveauxLegendaires = [] } })) {
             Button("Génial !") { nouveauxLegendaires = [] }
         } message: {
-            Text(nouveauxLegendaires.map { "\($0.nom), Légendaire du domaine \($0.specialite.domaine), rejoint ta réserve. Il pose des questions de tout le domaine." }
+            Text(nouveauxLegendaires.map { m in
+                if let domaines = Legendaires.domainesCroise(m.id) {
+                    return "\(m.nom), Légendaire croisé (\(domaines.joined(separator: " + "))), rejoint ta réserve. Spécialité : \(m.specialite.nom.lowercased())."
+                }
+                return "\(m.nom), Légendaire du domaine \(m.specialite.domaine), rejoint ta réserve. Il pose des questions de tout le domaine."
+            }
                 .joined(separator: "\n"))
         }
         .onChange(of: scenePhase) { _, phase in
@@ -87,7 +92,8 @@ struct ContentView: View {
     }
 
     private var titreLegendaire: String {
-        nouveauxLegendaires.count > 1 ? "Domaines complets !" : "Domaine complet !"
+        if nouveauxLegendaires.allSatisfy({ Legendaires.domainesCroise($0.id) != nil }) { return "Légendaire croisé !" }
+        return nouveauxLegendaires.count > 1 ? "Domaines complets !" : "Domaine complet !"
     }
 
     private func verifierLegendaires() {
