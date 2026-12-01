@@ -75,7 +75,8 @@ def _ajouter_vague2():
     import vague16
     import vague17
     import vague18
-    for vague in (vague2, vague3, vague4, vague5, vague6, vague7, vague8, vague9, vague10, vague11, vague12, vague13, vague14, vague15, vague16, vague17, vague18):
+    import vague19
+    for vague in (vague2, vague3, vague4, vague5, vague6, vague7, vague8, vague9, vague10, vague11, vague12, vague13, vague14, vague15, vague16, vague17, vague18, vague19):
         for module in vague.modules():
             SOURCES[module.FICHE["id"]] = list(module.SOURCES_GENERALES)
 

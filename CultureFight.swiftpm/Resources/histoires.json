@@ -4930,5 +4930,245 @@
    "ninjalgebre",
    "polynomade"
   ]
+ },
+ {
+  "id": "graphoscille",
+  "pays": "calculie",
+  "lieu": "La Bibliothèque infinie",
+  "histoire": "Archer de la Bibliothèque infinie, Graphoscille vise juste grâce aux courbes qu'il trace. Il connaît les fonctions, les droites, les paraboles, les repères, les graphiques et la lecture de courbes. Polynômade lui fournit les équations ; Équerrier dessine ses axes.",
+  "liens": [
+   "polynomade",
+   "equerrier"
+  ]
+ },
+ {
+  "id": "pi-rate",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Corsaire des mers de Pythagopolis, Pi-Rate n'a jamais fini de compter son trésor : les décimales de π. Il connaît le cercle, le disque, le périmètre, l'aire, π et les records de décimales. Équerrier le trouve irrationnel ; Origamouraï lui préfère les cubes.",
+  "liens": [
+   "equerrier",
+   "origamourai"
+  ]
+ },
+ {
+  "id": "romanumerus",
+  "pays": "calculie",
+  "lieu": "Les Portes du Reste",
+  "histoire": "Garde des Portes du Reste, Romanumérus compte encore avec des I, des V et des X. Il connaît les chiffres romains, les chiffres arabes, le zéro, les bases et les systèmes de numération du monde. Premier Dan lui apprend les nombres premiers ; Spartacalcul l'accompagne.",
+  "liens": [
+   "premier-dan",
+   "spartacalcul"
+  ]
+ },
+ {
+  "id": "paradoxard",
+  "pays": "calculie",
+  "lieu": "L'Arène des Tables",
+  "histoire": "Farceur de l'Arène des Tables, Paradoxard pose des énigmes qui retournent le cerveau. Il connaît les casse-tête, les énigmes de logique, les paradoxes célèbres, le sudoku et les jeux de réflexion. Aléatoréador lui lance des défis ; Échecavalier refuse de jouer avec lui.",
+  "liens": [
+   "aleatoreador",
+   "echecavalier"
+  ]
+ },
+ {
+  "id": "hypatiare",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Savante de Pythagopolis, Hypatiare démontre chaque théorème avec élégance. Elle connaît Hypatie, Émilie du Châtelet, Sophie Germain, Ada Lovelace, Emmy Noether et Maryam Mirzakhani. Pythagorgone est son amie ; Euclidator l'écoute attentivement.",
+  "liens": [
+   "pythagorgone",
+   "euclidator"
+  ]
+ },
+ {
+  "id": "electrolien",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Gardien des centrales de Pythagopolis, Électrolien allume toute la ville d'un rugissement. Il connaît l'électricité domestique, la pile, l'ampoule, la prise, le téléphone, la radio et leurs inventeurs. Eurêkatana l'a dompté ; Brevetéran a breveté sa crinière.",
+  "liens": [
+   "eurekatana",
+   "breveteran"
+  ]
+ },
+ {
+  "id": "robotique",
+  "pays": "calculie",
+  "lieu": "La Bibliothèque infinie",
+  "histoire": "Guerrier mécanique de la Bibliothèque infinie, Robotique apprend de chaque combat. Il connaît les robots, les automates, Turing, l'intelligence artificielle, les robots martiens et les grandes dates de la robotique. Bitking le programme ; Pixelfe lui apprend à jouer.",
+  "liens": [
+   "bitking",
+   "pixelfe"
+  ]
+ },
+ {
+  "id": "internautile",
+  "pays": "calculie",
+  "lieu": "La Bibliothèque infinie",
+  "histoire": "Explorateur de la Bibliothèque infinie, Internautile navigue de page en page sans jamais se perdre. Il connaît Internet, le Web, Tim Berners-Lee, les navigateurs, les moteurs de recherche et les grandes étapes du numérique. Bitking lui ouvre les réseaux ; Morsaire lui envoie des messages.",
+  "liens": [
+   "bitking",
+   "morsaire"
+  ]
+ },
+ {
+  "id": "paquebosse",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Commandant du port de Pythagopolis, Paquebosse a mené les plus grands navires d'un océan à l'autre. Il connaît les paquebots, le Titanic, les porte-conteneurs, les canaux de Suez et de Panama et l'histoire de la navigation. Locomotaure le rejoint au port ; Hélicoptérodactyle survole son pont.",
+  "liens": [
+   "locomotaure",
+   "helicopterodactyle"
+  ]
+ },
+ {
+  "id": "satellitesse",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Messagère en orbite au-dessus de Pythagopolis, Satellitesse sait toujours où se trouve chacun. Elle connaît les satellites, le GPS, Galileo, les satellites de télécommunication et de météo. Radiomage lui envoie ses ondes ; Morsaire préfère le câble.",
+  "liens": [
+   "radiomage",
+   "morsaire"
+  ]
+ },
+ {
+  "id": "lavalanche",
+  "pays": "geonie",
+  "lieu": "Le Pic Brasier",
+  "histoire": "Sapeur du Pic Brasier, Lavalanche sait d'avance où coulera la lave. Il connaît les laves fluides et visqueuses, les éruptions hawaïennes, stromboliennes et pliniennes, les nuées ardentes et les bombes volcaniques. Golemagma lui fournit la chaleur ; Stromboxeur compte ses explosions.",
+  "liens": [
+   "golemagma",
+   "stromboxeur"
+  ]
+ },
+ {
+  "id": "tsunamiral",
+  "pays": "geonie",
+  "lieu": "Port-Abysse",
+  "histoire": "Amiral de Port-Abysse, Tsunamiral surveille la mer après chaque secousse. Il connaît les tsunamis, leur vitesse au large, les grands raz-de-marée de 2004 et 2011 et les systèmes d'alerte. Sismogre déclenche ses vagues ; Marée-Chal les confond parfois avec la marée.",
+  "liens": [
+   "sismogre",
+   "maree-chal"
+  ]
+ },
+ {
+  "id": "faillemineur",
+  "pays": "geonie",
+  "lieu": "La Faille de Sismonde",
+  "histoire": "Mineur de la Faille de Sismonde, Faillemineur creuse là où la Terre se déchire. Il connaît la faille de San Andreas, le rift est-africain, le fossé rhénan, la Limagne et l'Islande coupée en deux. Plaquebuster lui écarte les plaques ; Magnitudoka mesure ses dégâts.",
+  "liens": [
+   "plaquebuster",
+   "magnitudoka"
+  ]
+ },
+ {
+  "id": "deltaurus",
+  "pays": "geonie",
+  "lieu": "Le Delta des Mille Fleuves",
+  "histoire": "Gardien des bouches du Delta des Mille Fleuves, Deltaurus charge là où le fleuve rencontre la mer. Il connaît les deltas du Nil, du Mékong, du Gange et du Rhône, la Camargue, les estuaires et les mascarets. Gangester lui envoie ses eaux ; Cascadeur le trouve trop plat.",
+  "liens": [
+   "gangester",
+   "cascadeur"
+  ]
+ },
+ {
+  "id": "barrageur",
+  "pays": "geonie",
+  "lieu": "Le Grand Lac Miroir",
+  "histoire": "Bâtisseur du Grand Lac Miroir, Barrageur retient des milliards de mètres cubes d'un seul bras. Il connaît les grands barrages, les Trois-Gorges, Hoover, Assouan, les lacs de retenue et l'hydroélectricité. Krakenlac nage dans ses réservoirs ; Titicacatcheur préfère les lacs naturels.",
+  "liens": [
+   "krakenlac",
+   "titicacatcheur"
+  ]
+ },
+ {
+  "id": "australame",
+  "pays": "geonie",
+  "lieu": "Port-Abysse",
+  "histoire": "Épéiste des confins de Port-Abysse, Australame navigue là où la mer gèle. Elle connaît l'océan Arctique, l'océan Austral, la banquise, les icebergs, le passage du Nord-Ouest et les expéditions polaires. Banquisard lui prête ses glaces ; Flibustlantique trouve ses eaux trop froides.",
+  "liens": [
+   "banquisard",
+   "flibustlantique"
+  ]
+ },
+ {
+  "id": "pyreneeros",
+  "pays": "geonie",
+  "lieu": "Les Monts Glaciaires",
+  "histoire": "Berger des Monts Glaciaires, Pyrénéeros connaît chaque col et chaque estive. Il sait tout des Alpes, des Pyrénées, du Massif central, du Jura et des Vosges, de leurs sommets et de leurs cols célèbres. Piolympien l'emmène en cordée ; Everyeti lui envie ses fromages de montagne.",
+  "liens": [
+   "piolympien",
+   "everyeti"
+  ]
+ },
+ {
+  "id": "atacamarade",
+  "pays": "geonie",
+  "lieu": "Le Désert des Dunes Chantantes",
+  "histoire": "Prospecteur des marges du Désert des Dunes Chantantes, Atacamarade aime les déserts où il ne pleut presque jamais. Il connaît l'Atacama, le Gobi, le Namib, les déserts de glace de l'Antarctique et leurs records de sécheresse. Sahamelouk le trouve frileux ; Siroccobra lui souffle du sable.",
+  "liens": [
+   "sahamelouk",
+   "siroccobra"
+  ]
+ },
+ {
+  "id": "ultramarin",
+  "pays": "geonie",
+  "lieu": "L'Archipel des Illusions",
+  "histoire": "Marin de l'Archipel des Illusions, Ultramarin a fait escale dans toutes les îles françaises. Il connaît la Corse, Belle-Île, la Guadeloupe, la Martinique, La Réunion, Mayotte, Tahiti et la Nouvelle-Calédonie. Archipelerin lui trace la route ; Atolladin lui ouvre ses lagons.",
+  "liens": [
+   "archipelerin",
+   "atolladin"
+  ]
+ },
+ {
+  "id": "orpaillard",
+  "pays": "geonie",
+  "lieu": "Les Grottes de Cristal",
+  "histoire": "Chercheur des Grottes de Cristal, Orpaillard secoue sa batée jusqu'à voir briller une paillette. Il connaît l'or, l'argent, le cuivre, les minerais, les ruées vers l'or de Californie et du Klondike. Diamanticore méprise ses pépites ; Silexcalibur lui prête ses outils.",
+  "liens": [
+   "diamanticore",
+   "silexcalibur"
+  ]
+ },
+ {
+  "id": "arcanciel",
+  "pays": "geonie",
+  "lieu": "Tellurville",
+  "histoire": "Mage des nuages de Tellurville, Arcanciel peint le ciel après chaque averse. Il connaît l'arc-en-ciel, les halos, les parhélies, les mirages, le rayon vert et la couleur bleue du ciel. Anticyclope lui prépare le soleil ; Mousson-Ninja lui fournit la pluie.",
+  "liens": [
+   "anticyclope",
+   "mousson-ninja"
+  ]
+ },
+ {
+  "id": "rongeurrier",
+  "pays": "sylvanie",
+  "lieu": "La Forêt des Druides",
+  "histoire": "Guerrier de la Forêt des Druides, Rongeurrier cache des provisions sous chaque arbre. Il connaît les rongeurs, le castor, la marmotte, le capybara, les écureuils, les hérissons et les petits mammifères. Jaguerrier le chasse en vain ; Druidérable lui offre ses noisettes.",
+  "liens": [
+   "jaguerrier",
+   "druiderable"
+  ]
+ },
+ {
+  "id": "corvisir",
+  "pays": "sylvanie",
+  "lieu": "La Jungle d'Émeraude",
+  "histoire": "Conseiller rusé de la Jungle d'Émeraude, Corvisir résout les énigmes plus vite que bien des humains. Il connaît les corbeaux, les pies, les perroquets, les oiseaux qui utilisent des outils ou imitent la voix. Rapaladin se méfie de lui ; Colibrillant lui apporte des nouvelles.",
+  "liens": [
+   "rapaladin",
+   "colibrillant"
+  ]
+ },
+ {
+  "id": "vipereur",
+  "pays": "sylvanie",
+  "lieu": "La Jungle d'Émeraude",
+  "histoire": "Empereur des lianes de la Jungle d'Émeraude, Vipéreur règne sans bras ni jambes. Il connaît les serpents, les venimeux et les constricteurs, l'anaconda, le mamba, la vipère de France et la mue. Crocodojo le respecte ; Batrachevalier l'évite soigneusement.",
+  "liens": [
+   "crocodojo",
+   "batrachevalier"
+  ]
  }
 ]

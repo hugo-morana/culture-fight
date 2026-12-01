@@ -3475,5 +3475,173 @@
   "blagues": [
    "Inconnuel retire son masque : dessous, il y a un x."
   ]
+ },
+ {
+  "id": "graphoscille",
+  "accroche": "Ses flèches suivent des courbes parfaites : fonctions et graphiques.",
+  "blagues": [
+   "Graphoscille vise toujours le sommet de la parabole."
+  ]
+ },
+ {
+  "id": "pi-rate",
+  "accroche": "Il connaît π jusqu'au bout de son sabre : cercles et disques.",
+  "blagues": [
+   "Le perroquet de Pi-Rate récite 3,14159… et ne s'arrête jamais."
+  ]
+ },
+ {
+  "id": "romanumerus",
+  "accroche": "Il compte en chiffres romains : systèmes de numération.",
+  "blagues": [
+   "Romanumérus a cherché le zéro dans ses chiffres romains ; il ne l'a jamais trouvé."
+  ]
+ },
+ {
+  "id": "paradoxard",
+  "accroche": "Il pose des énigmes sans fin : casse-tête et paradoxes.",
+  "blagues": [
+   "Paradoxard dit toujours qu'il ment. Alors, ment-il ?"
+  ]
+ },
+ {
+  "id": "hypatiare",
+  "accroche": "Elle défend les grandes mathématiciennes de l'histoire.",
+  "blagues": [
+   "Hypatiare résout les équations plus vite qu'on ne les écrit."
+  ]
+ },
+ {
+  "id": "electrolien",
+  "accroche": "Sa crinière crépite d'éclairs : électricité et inventions.",
+  "blagues": [
+   "Électrolien ne paie jamais sa facture : il produit son propre courant."
+  ]
+ },
+ {
+  "id": "robotique",
+  "accroche": "Il calcule chaque coup : robots et intelligence artificielle.",
+  "blagues": [
+   "Robotique a battu un humain aux échecs, puis lui a proposé une revanche."
+  ]
+ },
+ {
+  "id": "internautile",
+  "accroche": "Il navigue de lien en lien : Internet et le Web.",
+  "blagues": [
+   "Internautile a jeté l'ancre sur une page ; elle n'a jamais fini de charger."
+  ]
+ },
+ {
+  "id": "paquebosse",
+  "accroche": "Il commande les géants des mers : paquebots et navires.",
+  "blagues": [
+   "Paquebosse ne prend jamais l'avion : il trouve ça trop rapide."
+  ]
+ },
+ {
+  "id": "satellitesse",
+  "accroche": "Elle sait toujours où tu es : satellites et GPS.",
+  "blagues": [
+   "Satellitesse ne se perd jamais, sauf quand le signal coupe."
+  ]
+ },
+ {
+  "id": "lavalanche",
+  "accroche": "Il dompte la lave en fusion : coulées et éruptions.",
+  "blagues": [
+   "Lavalanche fait cuire ses œufs sur la coulée : en une seconde."
+  ]
+ },
+ {
+  "id": "tsunamiral",
+  "accroche": "Il commande les vagues géantes : tsunamis et raz-de-marée.",
+  "blagues": [
+   "Tsunamiral a crié « à l'abordage » ; la vague est arrivée avant lui."
+  ]
+ },
+ {
+  "id": "faillemineur",
+  "accroche": "Il creuse là où la Terre se fend : failles et rifts.",
+  "blagues": [
+   "Faillemineur a creusé si profond qu'il a trouvé une autre faille."
+  ]
+ },
+ {
+  "id": "deltaurus",
+  "accroche": "Il charge entre mille bras de fleuve : deltas et estuaires.",
+  "blagues": [
+   "Deltaurus a voulu suivre le fleuve jusqu'à la mer ; il a dû choisir parmi cent bras."
+  ]
+ },
+ {
+  "id": "barrageur",
+  "accroche": "Il retient les fleuves d'un seul bouclier : barrages.",
+  "blagues": [
+   "Barrageur a construit un barrage dans sa baignoire ; le voisin du dessous s'en souvient."
+  ]
+ },
+ {
+  "id": "australame",
+  "accroche": "Elle croise le fer sur la banquise : océans polaires.",
+  "blagues": [
+   "Australame a voulu serrer la main d'un ours polaire ; elle a préféré les manchots."
+  ]
+ },
+ {
+  "id": "pyreneeros",
+  "accroche": "Il connaît chaque col et chaque sommet de France.",
+  "blagues": [
+   "Pyrénéeros compte ses moutons pour s'endormir ; il en a trois mille."
+  ]
+ },
+ {
+  "id": "atacamarade",
+  "accroche": "Il traverse les déserts les plus secs du monde.",
+  "blagues": [
+   "Atacamarade a vu pleuvoir une fois ; il en parle encore."
+  ]
+ },
+ {
+  "id": "ultramarin",
+  "accroche": "Il fait le tour des îles françaises et de l'outre-mer.",
+  "blagues": [
+   "Ultramarin a des cartes postales de chaque océan."
+  ]
+ },
+ {
+  "id": "orpaillard",
+  "accroche": "Il trouve de l'or là où les autres voient du sable.",
+  "blagues": [
+   "Orpaillard a trouvé une pépite ; c'était sa dent en or."
+  ]
+ },
+ {
+  "id": "arcanciel",
+  "accroche": "Elle fait briller les lumières du ciel : arcs-en-ciel et halos.",
+  "blagues": [
+   "Arcanciel cherche toujours le pied de l'arc-en-ciel ; il recule à chaque pas."
+  ]
+ },
+ {
+  "id": "rongeurrier",
+  "accroche": "Il ne lâche jamais sa noisette : rongeurs et petits mammifères.",
+  "blagues": [
+   "Rongeurrier a caché mille noisettes ; il en a retrouvé trois."
+  ]
+ },
+ {
+  "id": "corvisir",
+  "accroche": "Il conseille les rois avec ruse : oiseaux intelligents.",
+  "blagues": [
+   "Corvisir a résolu l'énigme avant le sultan, mais l'a laissé gagner."
+  ]
+ },
+ {
+  "id": "vipereur",
+  "accroche": "Il règne sur les serpents du monde entier.",
+  "blagues": [
+   "Vipéreur change de peau à chaque saison ; il appelle ça sa garde-robe."
+  ]
  }
 ]
