@@ -4120,5 +4120,305 @@
    "jaguerrier",
    "scarabattant"
   ]
+ },
+ {
+  "id": "geysergent",
+  "pays": "geonie",
+  "lieu": "Le Pic Brasier",
+  "histoire": "Sergent des sources chaudes du Pic Brasier, Geysergent fait jaillir ses ordres comme des jets de vapeur. Il connaît les geysers, les fumerolles, les sources chaudes et les bains volcaniques du monde. Golemagma chauffe son eau ; Vésuvampire se plaint du bruit chaque matin.",
+  "liens": [
+   "golemagma",
+   "vesuvampire"
+  ]
+ },
+ {
+  "id": "plaquebuster",
+  "pays": "geonie",
+  "lieu": "La Faille de Sismonde",
+  "histoire": "Ouvrier géant de la Faille de Sismonde, Plaquebuster déplace les continents de quelques centimètres par an. Il connaît les plaques tectoniques, la Pangée, Wegener et les dorsales océaniques. Sismogre lui reproche ses secousses ; Magnitudoka mesure chacune d'elles.",
+  "liens": [
+   "sismogre",
+   "magnitudoka"
+  ]
+ },
+ {
+  "id": "cascadeur",
+  "pays": "geonie",
+  "lieu": "Le Delta des Mille Fleuves",
+  "histoire": "Gardien des falaises du Delta des Mille Fleuves, Cascadeur saute des plus hautes chutes sans jamais se mouiller les pieds. Il connaît les chutes du Niagara, d'Iguaçu, Victoria et le Salto Ángel. Seinturion lui envoie son eau ; Gangester lui préfère les eaux calmes.",
+  "liens": [
+   "seinturion",
+   "gangester"
+  ]
+ },
+ {
+  "id": "salinette",
+  "pays": "geonie",
+  "lieu": "Le Grand Lac Miroir",
+  "histoire": "Mousquetaire des rives salées du Grand Lac Miroir, Salinette ne coule jamais, même en armure. Elle connaît la mer Morte, le salar d'Uyuni, le Grand Lac Salé et les marais salants de Guérande. Krakenlac évite ses eaux ; Lochnessarde lui envie sa flottaison.",
+  "liens": [
+   "krakenlac",
+   "lochnessarde"
+  ]
+ },
+ {
+  "id": "corsalaire",
+  "pays": "geonie",
+  "lieu": "Port-Abysse",
+  "histoire": "Corsaire de Port-Abysse, Corsalaire connaît chaque passage entre deux mers. Il sait tout de la Méditerranée, de la mer Noire, de la Baltique et des grands détroits comme Gibraltar ou le Bosphore. Flibustlantique lui dispute les routes ; Marée-Chal règle ses horaires de passage.",
+  "liens": [
+   "flibustlantique",
+   "maree-chal"
+  ]
+ },
+ {
+  "id": "glaciere",
+  "pays": "geonie",
+  "lieu": "Les Monts Glaciaires",
+  "histoire": "Gardienne des Monts Glaciaires, Glacière avance lentement mais rien ne l'arrête. Elle connaît les glaciers de montagne, la mer de Glace, les crevasses, les moraines et le recul des glaciers. Everyeti lui tient compagnie ; Himalayakuza lui loue ses sommets.",
+  "liens": [
+   "everyeti",
+   "himalayakuza"
+  ]
+ },
+ {
+  "id": "oasissin",
+  "pays": "geonie",
+  "lieu": "Le Désert des Dunes Chantantes",
+  "histoire": "Ombre du Désert des Dunes Chantantes, Oasissin surgit toujours près d'un point d'eau. Il connaît les oasis, les palmeraies, les foggaras et les animaux qui survivent sans boire. Sahamelouk lui confie ses chameaux ; Dunelame lui laisse les meilleures dattes.",
+  "liens": [
+   "sahamelouk",
+   "dunelame"
+  ]
+ },
+ {
+  "id": "siroccobra",
+  "pays": "geonie",
+  "lieu": "Le Désert des Dunes Chantantes",
+  "histoire": "Serpent des tempêtes du Désert des Dunes Chantantes, Siroccobra se lève avec le vent chaud. Il connaît le sirocco, le simoun, le harmattan, les dunes qui chantent et les tempêtes de sable. Anticyclope le calme ; Oasissin s'abrite de ses colères.",
+  "liens": [
+   "anticyclope",
+   "oasissin"
+  ]
+ },
+ {
+  "id": "volcanilot",
+  "pays": "geonie",
+  "lieu": "L'Archipel des Illusions",
+  "histoire": "Pêcheur de l'Archipel des Illusions, Volcanîlot a vu naître son île d'une éruption sous la mer. Il connaît Hawaï, l'Islande, La Réunion, Surtsey et les points chauds qui créent les îles. Atolladin lui prête ses récifs ; Golemagma se vante d'être son père.",
+  "liens": [
+   "atolladin",
+   "golemagma"
+  ]
+ },
+ {
+  "id": "cristallabarde",
+  "pays": "geonie",
+  "lieu": "Les Grottes de Cristal",
+  "histoire": "Gardien des Grottes de Cristal, Cristallabarde fait briller chaque pierre qu'il touche. Il connaît les cristaux, les gemmes, rubis, saphirs, émeraudes et la géode géante de Naica. Diamanticore est son rival ; Mohsquetaire raye ses cristaux pour tester leur dureté.",
+  "liens": [
+   "diamanticore",
+   "mohsquetaire"
+  ]
+ },
+ {
+  "id": "tornadogue",
+  "pays": "geonie",
+  "lieu": "Tellurville",
+  "histoire": "Chien de garde des plaines de Tellurville, Tornadogue tourne sur lui-même jusqu'à devenir tempête. Il connaît les tornades, les trombes, les grêles records et l'allée des tornades. Anticyclope le tient en laisse ; Banquisard lui préfère le grand froid.",
+  "liens": [
+   "anticyclope",
+   "banquisard"
+  ]
+ },
+ {
+  "id": "mousson-ninja",
+  "pays": "geonie",
+  "lieu": "Les Rives Lointaines",
+  "histoire": "Ninja des Rives Lointaines, Mousson-Ninja arrive chaque année à la même saison, sans prévenir. Il connaît les moussons, les records de pluie, les endroits les plus humides et les plus secs du monde. Anticyclope chasse ses nuages ; Tornadogue lui envie son timing.",
+  "liens": [
+   "anticyclope",
+   "tornadogue"
+  ]
+ },
+ {
+  "id": "pandarmure",
+  "pays": "sylvanie",
+  "lieu": "La Forêt des Druides",
+  "histoire": "Moine guerrier de la Forêt des Druides, Pandarmure mange du bambou entre deux combats. Il connaît le panda, le tigre, l'orang-outan, l'éléphant d'Asie et les animaux menacés. Gorillero est son partenaire d'entraînement ; Écolosse veille sur son habitat.",
+  "liens": [
+   "gorillero",
+   "ecolosse"
+  ]
+ },
+ {
+  "id": "colibrillant",
+  "pays": "sylvanie",
+  "lieu": "La Jungle d'Émeraude",
+  "histoire": "Escrimeur de la Jungle d'Émeraude, Colibrillant porte cent coups à la seconde. Il connaît les colibris, les toucans, les aras et les oiseaux les plus colorés du monde. Rapaladin le trouve trop rapide ; Orchidéesse lui réserve son nectar.",
+  "liens": [
+   "rapaladin",
+   "orchideesse"
+  ]
+ },
+ {
+  "id": "tortugal",
+  "pays": "sylvanie",
+  "lieu": "La Mer des Chants",
+  "histoire": "Vieux chevalier de la Mer des Chants, Tortugal a plus de cent cinquante ans et ne s'est jamais pressé. Il connaît les tortues géantes des Galápagos, les tortues luths, leurs migrations et leur longévité. Crocodojo le respecte ; Caméléninja le trouve trop lent pour un ninja.",
+  "liens": [
+   "crocodojo",
+   "cameleninja"
+  ]
+ },
+ {
+  "id": "meduselle",
+  "pays": "sylvanie",
+  "lieu": "La Mer des Chants",
+  "histoire": "Danseuse des profondeurs de la Mer des Chants, Méduselle pique sans jamais toucher. Elle connaît les méduses, la méduse immortelle, la cuboméduse, les anémones et les coraux. Hippocampion évite ses filaments ; Calamarshal la soupçonne de tout.",
+  "liens": [
+   "hippocampion",
+   "calamarshal"
+  ]
+ },
+ {
+  "id": "abeillieutenant",
+  "pays": "sylvanie",
+  "lieu": "La Ruche",
+  "histoire": "Officier de la Ruche, Abeillieutenant organise les vols de ses milliers d'ouvrières. Il connaît les abeilles, la danse des abeilles, la reine, le miel, la cire et la pollinisation. Mante Shaolin rôde près de la ruche ; Orchidéesse lui ouvre ses fleurs.",
+  "liens": [
+   "mante-shaolin",
+   "orchideesse"
+  ]
+ },
+ {
+  "id": "pterodactyrant",
+  "pays": "sylvanie",
+  "lieu": "La Vallée Fossile",
+  "histoire": "Seigneur du ciel de la Vallée Fossile, Ptérodactyrant régnait sur les airs bien avant les oiseaux. Il connaît les ptérosaures, les plésiosaures, les ichtyosaures et les mosasaures. Mésozouave lui fait la cour ; Hélicoptérodactyle prétend être son descendant.",
+  "liens": [
+   "mesozouave",
+   "helicopterodactyle"
+  ]
+ },
+ {
+  "id": "sequoiaikido",
+  "pays": "sylvanie",
+  "lieu": "La Forêt des Druides",
+  "histoire": "Maître de la Forêt des Druides, Séquoiaïkido a appris la patience en grandissant pendant trois mille ans. Il connaît les forêts du monde, la taïga, les forêts tropicales et les arbres les plus anciens. Druidérable est son élève ; Baobabarbare son vieux rival.",
+  "liens": [
+   "druiderable",
+   "baobabarbare"
+  ]
+ },
+ {
+  "id": "sapinquisiteur",
+  "pays": "sylvanie",
+  "lieu": "La Forêt des Druides",
+  "histoire": "Inquisiteur de la Forêt des Druides, Sapinquisiteur ne perd jamais ses aiguilles, même en plein hiver. Il connaît les conifères, les pins, les épicéas, les mélèzes, la résine et les forêts boréales. Séquoiaïkido le trouve trop sérieux ; Banquisard l'apprécie beaucoup.",
+  "liens": [
+   "sequoiaikido",
+   "banquisard"
+  ]
+ },
+ {
+  "id": "cactussassin",
+  "pays": "sylvanie",
+  "lieu": "La Prairie des Mille Fleurs",
+  "histoire": "Tueur discret de la Prairie des Mille Fleurs, Cactussassin peut survivre des mois sans une goutte d'eau. Il connaît les cactus, les plantes grasses, l'aloe vera et les stratégies des plantes du désert. Escrimarguerite garde ses distances ; Oasissin lui offre parfois à boire.",
+  "liens": [
+   "escrimarguerite",
+   "oasissin"
+  ]
+ },
+ {
+  "id": "carnivorge",
+  "pays": "sylvanie",
+  "lieu": "La Jungle d'Émeraude",
+  "histoire": "Monstre de la Jungle d'Émeraude, Carnivorge referme sa mâchoire en un dixième de seconde. Il connaît les plantes carnivores, la dionée, les népenthès, les droseras et les plantes qui bougent. Orchidéesse le trouve sans manières ; Abeillieutenant l'évite soigneusement.",
+  "liens": [
+   "orchideesse",
+   "abeillieutenant"
+  ]
+ },
+ {
+  "id": "levurion",
+  "pays": "sylvanie",
+  "lieu": "Les Sous-bois de Mycélia",
+  "histoire": "Officier des caves des Sous-bois de Mycélia, Levurion fait gonfler la pâte et vieillir les fromages. Il connaît les levures, les fermentations, le pain, le yaourt, le fromage et les microbes utiles. Microbandit est son cousin indiscipliné ; Champignomancien son maître.",
+  "liens": [
+   "microbandit",
+   "champignomancien"
+  ]
+ },
+ {
+  "id": "abeillecolo",
+  "pays": "sylvanie",
+  "lieu": "Darwinia",
+  "histoire": "Gardienne des réserves de Darwinia, Abeillécolo compte chaque espèce pour qu'aucune ne disparaisse. Elle connaît les espèces menacées, les réserves naturelles, la liste rouge et les grands programmes de sauvegarde. Écolosse est son mentor ; Recyclator nettoie derrière elle.",
+  "liens": [
+   "ecolosse",
+   "recyclator"
+  ]
+ },
+ {
+  "id": "compostueur",
+  "pays": "sylvanie",
+  "lieu": "Darwinia",
+  "histoire": "Champion des sous-sols de Darwinia, Compostueur transforme chaque déchet en terre fertile. Il connaît le compost, les vers de terre, l'humus, le cycle du carbone et la vie du sol. Recyclator lui apporte ses épluchures ; Levurion l'aide à tout décomposer.",
+  "liens": [
+   "recyclator",
+   "levurion"
+  ]
+ },
+ {
+  "id": "cranedalier",
+  "pays": "anatomia",
+  "lieu": "Les Catacombes d'Ossuaria",
+  "histoire": "Chevalier des Catacombes d'Ossuaria, Crânedalier protège ce qu'il y a de plus précieux : le cerveau. Il connaît le crâne, la mâchoire, les sutures, les fontanelles et les os de la face. Zombos est son écuyer ; Dentalion lui fait briller les dents.",
+  "liens": [
+   "zombos",
+   "dentalion"
+  ]
+ },
+ {
+  "id": "abdominator",
+  "pays": "anatomia",
+  "lieu": "Le Dojo des Muscles",
+  "histoire": "Gladiateur du Dojo des Muscles, Abdominator tient la planche pendant des heures sans trembler. Il connaît les abdominaux, le dos, la posture, le gainage et les muscles du tronc. Biceptor admire sa constance ; Boxeps lui demande des conseils.",
+  "liens": [
+   "biceptor",
+   "boxeps"
+  ]
+ },
+ {
+  "id": "tendonnerre",
+  "pays": "anatomia",
+  "lieu": "Le Dojo des Muscles",
+  "histoire": "Archer du Dojo des Muscles, Tendonnerre tire ses flèches avec la force d'un tendon d'Achille. Il connaît les tendons, les ligaments, les étirements, la souplesse et les blessures des sportifs. Biceptor lui prête sa force ; Tibiathlète lui prête ses os.",
+  "liens": [
+   "biceptor",
+   "tibiathlete"
+  ]
+ },
+ {
+  "id": "foiemplier",
+  "pays": "anatomia",
+  "lieu": "Le Palais des Organes",
+  "histoire": "Gardien des filtres du Palais des Organes, Foiemplier nettoie le sang de tout le royaume. Il connaît le foie, les reins, la vésicule biliaire, la rate et leur rôle dans le corps. Poumonarque est son voisin ; Vampirein lui confie son sang à filtrer.",
+  "liens": [
+   "poumonarque",
+   "vampirein"
+  ]
+ },
+ {
+  "id": "estomage",
+  "pays": "anatomia",
+  "lieu": "Le Palais des Organes",
+  "histoire": "Alchimiste du Palais des Organes, Estomage transforme chaque repas en énergie. Il connaît l'estomac, les intestins, les sucs digestifs, le trajet des aliments et les records de la digestion. Glucidragon lui envoie ses plats ; Papillogre les goûte avant lui.",
+  "liens": [
+   "glucidragon",
+   "papillogre"
+  ]
  }
 ]

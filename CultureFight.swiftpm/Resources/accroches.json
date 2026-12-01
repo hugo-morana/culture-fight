@@ -2908,5 +2908,215 @@
    "Sabrocitor dort seize heures par jour pour être en forme au combat.",
    "Sabrocitor a neuf vies, mais il préfère ne pas les compter."
   ]
+ },
+ {
+  "id": "geysergent",
+  "accroche": "Il fait jaillir ses ordres comme un geyser : sources chaudes.",
+  "blagues": [
+   "Geysergent est toujours à l'heure : il explose pile au moment prévu."
+  ]
+ },
+ {
+  "id": "plaquebuster",
+  "accroche": "Il déplace les continents de quelques centimètres par an : plaques tectoniques.",
+  "blagues": [
+   "Plaquebuster a rangé sa chambre il y a 200 millions d'années ; depuis, les continents se sont éparpillés."
+  ]
+ },
+ {
+  "id": "cascadeur",
+  "accroche": "Il plonge du haut des plus grandes chutes d'eau du monde.",
+  "blagues": [
+   "Cascadeur ne prend jamais l'escalier : il préfère descendre par la cascade."
+  ]
+ },
+ {
+  "id": "salinette",
+  "accroche": "Elle croise le fer au bord des lacs salés et des marais salants.",
+  "blagues": [
+   "Salinette ne pleure jamais au combat : ses larmes sont déjà assez salées."
+  ]
+ },
+ {
+  "id": "corsalaire",
+  "accroche": "Il navigue de détroit en détroit : mers fermées et passages célèbres.",
+  "blagues": [
+   "Corsalaire a voulu traverser la mer Caspienne pour rejoindre l'océan ; il tourne en rond depuis."
+  ]
+ },
+ {
+  "id": "glaciere",
+  "accroche": "Elle monte la garde au sommet des glaciers.",
+  "blagues": [
+   "Glacière garde la tête froide en toutes circonstances, et les pieds aussi."
+  ]
+ },
+ {
+  "id": "oasissin",
+  "accroche": "Il surgit des palmiers comme un mirage : oasis et vie dans le désert.",
+  "blagues": [
+   "Oasissin a promis de l'eau fraîche à ses adversaires : c'était un mirage."
+  ]
+ },
+ {
+  "id": "siroccobra",
+  "accroche": "Il se lève avec le vent chaud : vents du désert et tempêtes de sable.",
+  "blagues": [
+   "Siroccobra ne range jamais rien : il laisse du sable partout où il passe."
+  ]
+ },
+ {
+  "id": "volcanilot",
+  "accroche": "Il pêche au pied des volcans : îles volcaniques et points chauds.",
+  "blagues": [
+   "Volcanîlot ne fait jamais griller son poisson : il le pose simplement sur le sol."
+  ]
+ },
+ {
+  "id": "cristallabarde",
+  "accroche": "Sa hallebarde taille les questions comme des pierres précieuses.",
+  "blagues": [
+   "Cristallabarde a refusé une bague en diamant : il trouvait la pierre trop petite."
+  ]
+ },
+ {
+  "id": "tornadogue",
+  "accroche": "Il tourne jusqu'à devenir tempête : tornades et météo extrême.",
+  "blagues": [
+   "Tornadogue court après sa queue si vite qu'il a emporté trois granges."
+  ]
+ },
+ {
+  "id": "mousson-ninja",
+  "accroche": "Il frappe à la saison des pluies : moussons et pluies du monde.",
+  "blagues": [
+   "Mousson-Ninja n'oublie jamais son parapluie, il s'en sert comme d'un sabre."
+  ]
+ },
+ {
+  "id": "pandarmure",
+  "accroche": "Il protège les grands animaux d'Asie, armure au poing.",
+  "blagues": [
+   "Pandarmure mange du bambou quatorze heures par jour : il appelle ça son entraînement."
+  ]
+ },
+ {
+  "id": "colibrillant",
+  "accroche": "Il bat des ailes plus vite que son ombre : colibris et oiseaux tropicaux.",
+  "blagues": [
+   "Colibrillant a voulu faire du surplace pour une photo ; elle est quand même floue."
+  ]
+ },
+ {
+  "id": "tortugal",
+  "accroche": "Il avance lentement mais sûrement : tortues terrestres et marines.",
+  "blagues": [
+   "Tortugal est parti au combat il y a cent ans ; il arrive bientôt."
+  ]
+ },
+ {
+  "id": "meduselle",
+  "accroche": "Elle danse dans les courants : méduses, coraux et cnidaires.",
+  "blagues": [
+   "Méduselle n'a pas de cerveau, et pourtant elle gagne ses combats."
+  ]
+ },
+ {
+  "id": "abeillieutenant",
+  "accroche": "Il commande la ruche au doigt et à l'œil : abeilles et pollinisation.",
+  "blagues": [
+   "Abeillieutenant donne ses ordres en dansant : ses soldats appellent ça la danse frétillante."
+  ]
+ },
+ {
+  "id": "pterodactyrant",
+  "accroche": "Il règne sur le ciel et les mers du temps des dinosaures.",
+  "blagues": [
+   "Ptérodactyrant déteste qu'on l'appelle dinosaure : il en a fait une affaire de famille."
+  ]
+ },
+ {
+  "id": "sequoiaikido",
+  "accroche": "Il plie mais ne rompt jamais : forêts du monde et vieux arbres.",
+  "blagues": [
+   "Séquoiaïkido fête son anniversaire en comptant ses cernes ; ça prend toute la journée."
+  ]
+ },
+ {
+  "id": "sapinquisiteur",
+  "accroche": "Il ne perd jamais ses aiguilles : conifères et forêts du Nord.",
+  "blagues": [
+   "Sapinquisiteur déteste le mois de décembre : tout le monde veut le décorer."
+  ]
+ },
+ {
+  "id": "cactussassin",
+  "accroche": "Il frappe sans une goutte d'eau : cactus et plantes du désert.",
+  "blagues": [
+   "Cactussassin refuse tous les câlins, on se demande bien pourquoi."
+  ]
+ },
+ {
+  "id": "carnivorge",
+  "accroche": "Il referme sa mâchoire en un éclair : plantes carnivores et plantes étonnantes.",
+  "blagues": [
+   "Carnivorge est végétal, mais surtout pas végétarien."
+  ]
+ },
+ {
+  "id": "levurion",
+  "accroche": "Il fait lever la pâte et les troupes : levures et fermentations.",
+  "blagues": [
+   "Levurion n'a jamais le moral à plat : il remonte toujours, comme une bonne pâte."
+  ]
+ },
+ {
+  "id": "abeillecolo",
+  "accroche": "Il veille sur chaque espèce : biodiversité et réserves naturelles.",
+  "blagues": [
+   "Abeillécolo a recensé tous les animaux de la forêt ; il en a oublié un, qui se cachait derrière lui."
+  ]
+ },
+ {
+  "id": "compostueur",
+  "accroche": "Il transforme ses adversaires en terreau : sols et compost.",
+  "blagues": [
+   "Compostueur ne jette jamais rien : même ses défaites finissent en compost."
+  ]
+ },
+ {
+  "id": "cranedalier",
+  "accroche": "Il connaît chaque os de la tête, casque compris.",
+  "blagues": [
+   "Crânedalier ne perd jamais la tête : elle est vissée par vingt-deux os."
+  ]
+ },
+ {
+  "id": "abdominator",
+  "accroche": "Il se tient toujours droit : abdominaux, posture et gainage.",
+  "blagues": [
+   "Abdominator a fait la planche si longtemps qu'on l'a pris pour un meuble."
+  ]
+ },
+ {
+  "id": "tendonnerre",
+  "accroche": "Il tire avec la souplesse d'un tendon : tendons et ligaments.",
+  "blagues": [
+   "Tendonnerre fait le grand écart pour tirer ; il dit que c'est plus précis."
+  ]
+ },
+ {
+  "id": "foiemplier",
+  "accroche": "Il filtre toutes les questions : foie, reins et filtres du corps.",
+  "blagues": [
+   "Foiemplier a réussi à se régénérer après une défaite, comme le foie."
+  ]
+ },
+ {
+  "id": "estomage",
+  "accroche": "Il digère toutes les questions : digestion et système digestif.",
+  "blagues": [
+   "Estomage a encore faim après chaque combat : il dit que ses sorts lui creusent l'estomac."
+  ]
  }
 ]

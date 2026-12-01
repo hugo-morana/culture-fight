@@ -326,6 +326,16 @@ enum Pictos {
         case "Vétéran": return "🎖️"
         case "Lion guerrier": return "🦁"
         case "Elfe archère": return "🏹"
+        case "Sergent": return "📯"
+        case "Démolisseur": return "🔨"
+        case "Cobra guerrier": return "🐍"
+        case "Pêcheur guerrier": return "🎣"
+        case "Dogue de combat": return "🐕"
+        case "Panda guerrier": return "🐼"
+        case "Chevalier tortue": return "🐢"
+        case "Danseuse guerrière": return "🪼"
+        case "Seigneur des airs": return "🦅"
+        case "Garde forestier": return "🌲"
         default: return famille.picto
         }
     }
