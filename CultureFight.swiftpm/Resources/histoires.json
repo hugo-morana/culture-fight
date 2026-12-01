@@ -4420,5 +4420,515 @@
    "glucidragon",
    "papillogre"
   ]
+ },
+ {
+  "id": "reflexorciste",
+  "pays": "anatomia",
+  "lieu": "Le Palais des Organes",
+  "histoire": "Médecin du Palais des Organes, Réflexorciste frappe un genou et la jambe se lève toute seule. Il connaît les réflexes, la moelle épinière, les nerfs et les temps de réaction. Neuronin lui transmet l'influx ; Hémisphérinx observe tout depuis son trône.",
+  "liens": [
+   "neuronin",
+   "hemispherinx"
+  ]
+ },
+ {
+  "id": "sommeilleur",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Veilleur de nuit de Cardiopolis, Sommeilleur garde les rêves de toute la ville. Il connaît les cycles du sommeil, les rêves, l'insomnie, le somnambulisme et les records d'éveil. Hémisphérinx lui confie ses souvenirs ; Neuronin refuse de se reposer.",
+  "liens": [
+   "hemispherinx",
+   "neuronin"
+  ]
+ },
+ {
+  "id": "valvelancier",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Gardien des portes du cœur de Cardiopolis, Valvelancier ouvre et ferme les valves au bon moment. Il connaît le rythme cardiaque, la tension artérielle, l'électrocardiogramme et les records du cœur. Globulancier passe ses portes ; Transfusilier compte ses battements.",
+  "liens": [
+   "globulancier",
+   "transfusilier"
+  ]
+ },
+ {
+  "id": "lymphantome",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Esprit discret de Cardiopolis, Lymphantôme circule partout sans qu'on le remarque. Il connaît la lymphe, les ganglions, les globules blancs et les défenses de l'organisme. Vaccinquisiteur l'entraîne ; Antibiotitan l'appelle en renfort.",
+  "liens": [
+   "vaccinquisiteur",
+   "antibiotitan"
+  ]
+ },
+ {
+  "id": "tactilancier",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Sentinelle de la peau de Cardiopolis, Tactilancier sent la moindre caresse et la moindre piqûre. Il connaît la peau, le toucher, les empreintes digitales, la douleur et la température. Cinq-Sensei est son maître ; Papillogre préfère le goût.",
+  "liens": [
+   "cinq-sensei",
+   "papillogre"
+  ]
+ },
+ {
+  "id": "echolocataire",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Moine de Cardiopolis, Écholocataire entend un murmure à l'autre bout de la ville. Il connaît l'oreille, les osselets, les décibels, les sons que l'humain n'entend pas et l'audition des animaux. Cinq-Sensei lui a appris à écouter ; Réflexorciste sursaute à chaque bruit.",
+  "liens": [
+   "cinq-sensei",
+   "reflexorciste"
+  ]
+ },
+ {
+  "id": "hydratoreador",
+  "pays": "anatomia",
+  "lieu": "Le Palais des Organes",
+  "histoire": "Toréador du Palais des Organes, Hydratoréador n'oublie jamais de boire avant la corrida. Il connaît l'eau du corps, la soif, la sueur, les besoins en eau et les records de survie. Vitaminotaure charge sans s'hydrater ; Glucidragon lui préfère les sodas.",
+  "liens": [
+   "vitaminotaure",
+   "glucidragon"
+  ]
+ },
+ {
+  "id": "mutantassin",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Assassin des laboratoires de Cardiopolis, Mutantassin change un peu à chaque génération. Il connaît les mutations, Darwin, la sélection naturelle, l'évolution et les espèces qui changent. Chromosamouraï surveille ses gènes ; Clonestable aimerait le copier.",
+  "liens": [
+   "chromosamourai",
+   "clonestable"
+  ]
+ },
+ {
+  "id": "hippocrator",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Doyen des médecins de Cardiopolis, Hippocrator a fait jurer à tous ses élèves de soigner sans nuire. Il connaît la médecine antique, Hippocrate, Galien, Avicenne et les premiers hôpitaux. Pasteurion le vénère ; Chirurgéant le trouve un peu lent.",
+  "liens": [
+   "pasteurion",
+   "chirurgeant"
+  ]
+ },
+ {
+  "id": "ameriquapitaine",
+  "pays": "mappemondie",
+  "lieu": "La Route des Capitales",
+  "histoire": "Capitaine de la Route des Capitales, Amériquapitaine a planté un fanion dans chaque capitale d'Amérique. Il connaît les capitales du Nord, du Centre, des Caraïbes et du Sud, de Brasília à Ottawa. Bogotador lui sert de guide ; Eurodecapitator traverse l'Atlantique pour le défier.",
+  "liens": [
+   "bogotador",
+   "eurodecapitator"
+  ]
+ },
+ {
+  "id": "blasonneur",
+  "pays": "mappemondie",
+  "lieu": "La Place des Drapeaux",
+  "histoire": "Héraut de la Place des Drapeaux, Blasonneur annonce chaque combattant par ses armoiries. Il connaît l'héraldique, les blasons, les émaux, les meubles et les armoiries des villes et des pays. Drapolancier porte ses bannières ; Vexillobarde chante ses blasons.",
+  "liens": [
+   "drapolancier",
+   "vexillobarde"
+  ]
+ },
+ {
+  "id": "troquemitaine",
+  "pays": "mappemondie",
+  "lieu": "Le Marché des Monnaies",
+  "histoire": "Marchand redouté du Marché des Monnaies, Troquemitaine échange tout contre tout, sans jamais perdre au change. Il connaît le troc, les routes commerciales, la route de la soie, les ports et le commerce mondial. Yenissaire le surveille ; Bourselame le trouve démodé.",
+  "liens": [
+   "yenissaire",
+   "bourselame"
+  ]
+ },
+ {
+  "id": "creolancier",
+  "pays": "mappemondie",
+  "lieu": "La Tour des Langues",
+  "histoire": "Messager de la Tour des Langues, Créolancier parle des langues nées de la rencontre de plusieurs autres. Il connaît les créoles, les pidgins, les langues de contact et les mots voyageurs. Babelgarde l'écoute avec attention ; Gladialecte note ses expressions.",
+  "liens": [
+   "babelgarde",
+   "gladialecte"
+  ]
+ },
+ {
+  "id": "ruinomade",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "histoire": "Explorateur du Grand Atlas, Ruinomade cherche les villes que plus personne n'habite. Il connaît Pompéi, Petra, Angkor, Machu Picchu, Troie et les cités englouties. Cyclopolis lui prête des cartes ; Nomadator l'accompagne parfois.",
+  "liens": [
+   "cyclopolis",
+   "nomadator"
+  ]
+ },
+ {
+  "id": "diasporate",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "histoire": "Voyageur du Grand Atlas, Diasporate a de la famille sur tous les continents. Il connaît les diasporas, les grandes migrations des XIXe et XXe siècles, Ellis Island et les villes cosmopolites. Recensabre le compte partout ; Nomadator le trouve trop sédentaire.",
+  "liens": [
+   "recensabre",
+   "nomadator"
+  ]
+ },
+ {
+  "id": "bretonnerre",
+  "pays": "mappemondie",
+  "lieu": "La Province d'Hexagonie",
+  "histoire": "Barde de la Province d'Hexagonie, Bretonnerre fait gronder le tonnerre sur la lande. Il connaît la Bretagne, la Normandie, les Pays de la Loire, leurs départements, leurs spécialités et leurs légendes. Région-Air lui prête ses cartes ; Menhircule lui dresse des pierres.",
+  "liens": [
+   "region-air",
+   "menhircule"
+  ]
+ },
+ {
+  "id": "douanier-rouge",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "histoire": "Douanier du Grand Atlas, Douanier-Rouge a vu tomber des murs et naître des frontières. Il connaît le mur de Berlin, le rideau de fer, la Grande Muraille, le mur d'Hadrien et les frontières qui ont changé. Frontiero est son collègue ; Enclavalier lui demande souvent son chemin.",
+  "liens": [
+   "frontiero",
+   "enclavalier"
+  ]
+ },
+ {
+  "id": "epicerbere",
+  "pays": "mappemondie",
+  "lieu": "Le Marché des Monnaies",
+  "histoire": "Gardien des entrepôts du Marché des Monnaies, Épicerbère renifle chaque épice à des lieues. Il connaît le poivre, le safran, la vanille, la cannelle, la muscade et la route des épices. Chefalier lui achète ses sachets ; Sushinobi lui demande du wasabi.",
+  "liens": [
+   "chefalier",
+   "sushinobi"
+  ]
+ },
+ {
+  "id": "fromagicien",
+  "pays": "mappemondie",
+  "lieu": "La Province d'Hexagonie",
+  "histoire": "Magicien des caves de la Province d'Hexagonie, Fromagicien fait apparaître un fromage différent chaque jour de l'année. Il connaît les fromages de France et du monde, leurs laits, leurs croûtes et leurs appellations. Levurion l'aide en coulisse ; Papillogre est son meilleur client.",
+  "liens": [
+   "levurion",
+   "papillogre"
+  ]
+ },
+ {
+  "id": "olympiade",
+  "pays": "mappemondie",
+  "lieu": "Capitalia",
+  "histoire": "Porte-flamme de Capitalia, Olympiade court de ville en ville tous les quatre ans. Elle connaît les Jeux olympiques modernes, Coubertin, les villes hôtes, les records et les sports olympiques. Discobolosse lui raconte les jeux antiques ; Carnavaleureux organise les cérémonies.",
+  "liens": [
+   "discobolosse",
+   "carnavaleureux"
+  ]
+ },
+ {
+  "id": "chamanaconda",
+  "pays": "chronie",
+  "lieu": "Le Quartier antique",
+  "histoire": "Sage des premiers temps du Quartier antique, Chamanaconda lit l'avenir dans les étoiles et les traces des bêtes. Il connaît la vie des chasseurs-cueilleurs, les premières sépultures, les parures et les débuts de l'art. Néandertalion l'écoute ; Lascauxboy peint ses visions.",
+  "liens": [
+   "neandertalion",
+   "lascauxboy"
+  ]
+ },
+ {
+  "id": "pyramidator",
+  "pays": "chronie",
+  "lieu": "Le Quartier antique",
+  "histoire": "Chef de chantier du Quartier antique, Pyramidator a hissé des blocs de plusieurs tonnes sans grue. Il connaît la construction des pyramides, Gizeh, Saqqarah, les ouvriers, les outils et les grands temples. Pyramidragon dort dans son œuvre ; Scarabattant lui apporte de l'eau.",
+  "liens": [
+   "pyramidragon",
+   "scarabattant"
+  ]
+ },
+ {
+  "id": "oraclette",
+  "pays": "chronie",
+  "lieu": "Le Quartier antique",
+  "histoire": "Pythie du Quartier antique, Oraclette répond aux questions par des énigmes que personne ne comprend du premier coup. Elle connaît Delphes, la Pythie, les sanctuaires, les fêtes religieuses et les oracles célèbres. Parthénombre la consulte ; Thermopyl-ou-Face n'a pas écouté ses conseils.",
+  "liens": [
+   "parthenombre",
+   "thermopyl-ou-face"
+  ]
+ },
+ {
+  "id": "vapeurion",
+  "pays": "chronie",
+  "lieu": "Le Palais des Temps modernes",
+  "histoire": "Machine guerrière du Palais des Temps modernes, Vapeurion avance au rythme des pistons. Il connaît la révolution industrielle, la machine à vapeur, les usines, le charbon, le travail des enfants et les grandes inventions. Locomotaure est son cousin ; Barricadet dénonce ses cadences.",
+  "liens": [
+   "locomotaure",
+   "barricadet"
+  ]
+ },
+ {
+  "id": "suffragiste",
+  "pays": "chronie",
+  "lieu": "Le Quartier contemporain",
+  "histoire": "Militante du Quartier contemporain, Suffragiste se bat pour que toutes et tous puissent voter. Elle connaît les suffragettes, Olympe de Gouges, Louise Weiss, Simone Veil et les grandes conquêtes des droits des femmes. Belle-Époquetaire la soutient ; Présidentaïkido lui doit beaucoup.",
+  "liens": [
+   "belle-epoquetaire",
+   "presidentaikido"
+  ]
+ },
+ {
+  "id": "spoutnikamikaze",
+  "pays": "chronie",
+  "lieu": "Le Quartier contemporain",
+  "histoire": "Vétéran du Quartier contemporain, Spoutnikamikaze a vécu la longue rivalité des deux blocs. Il connaît la guerre froide, le mur de Berlin, la crise de Cuba, la course à l'espace et la chute de l'URSS. Diplomage tente de le calmer ; Matignator suit ses dossiers.",
+  "liens": [
+   "diplomage",
+   "matignator"
+  ]
+ },
+ {
+  "id": "pointilleux",
+  "pays": "palettia",
+  "lieu": "Les Jardins impressionnistes",
+  "histoire": "Escrimeur des Jardins impressionnistes, Pointilleux touche ses adversaires d'une multitude de petits points. Il connaît l'impressionnisme, le pointillisme, Monet, Renoir, Seurat, Signac et la peinture en plein air. Chevalier Renoir est son modèle ; Picassassin le trouve trop sage.",
+  "liens": [
+   "chevalier-renoir",
+   "picassassin"
+  ]
+ },
+ {
+  "id": "bronzeur",
+  "pays": "palettia",
+  "lieu": "La Galerie des Maîtres",
+  "histoire": "Maître fondeur de la Galerie des Maîtres, Bronzeur coule des statues plus grandes que des maisons. Il connaît la fonte du bronze, la cire perdue, les statues monumentales et les colosses de l'histoire. Ciselator taille le marbre ; Rodinosaure lui doit sa patine.",
+  "liens": [
+   "ciselator",
+   "rodinosaure"
+  ]
+ },
+ {
+  "id": "pontifex",
+  "pays": "palettia",
+  "lieu": "La Vallée des Monuments",
+  "histoire": "Ingénieur de la Vallée des Monuments, Pontifex relie tout ce qui est séparé. Il connaît les ponts célèbres, le Golden Gate, le pont du Gard, le viaduc de Millau, le Tower Bridge et les ponts records. Aquéductor lui a appris les arches ; Corbuserker les trouve trop décorés.",
+  "liens": [
+   "aqueductor",
+   "corbuserker"
+  ]
+ },
+ {
+  "id": "symphonaute",
+  "pays": "palettia",
+  "lieu": "L'Opéra de Pinceaurence",
+  "histoire": "Maître de l'Opéra de Pinceaurence, Symphonaute dirige cent musiciens d'un seul mouvement de baguette. Il connaît l'orchestre symphonique, les familles d'instruments, les chefs célèbres et les grandes salles de concert. Mozartilleur joue sous sa direction ; Bach-à-Sable lui écrit des fugues.",
+  "liens": [
+   "mozartilleur",
+   "bach-a-sable"
+  ]
+ },
+ {
+  "id": "valsabre",
+  "pays": "palettia",
+  "lieu": "L'Opéra de Pinceaurence",
+  "histoire": "Danseur bretteur de l'Opéra de Pinceaurence, Valsabre combat toujours en trois temps. Il connaît la valse, les Strauss, Vienne, le romantisme musical et les grands bals. Mozartilleur lui prête ses airs ; Pointe-Lame refuse de valser avec lui.",
+  "liens": [
+   "mozartilleur",
+   "pointe-lame"
+  ]
+ },
+ {
+  "id": "divaillante",
+  "pays": "palettia",
+  "lieu": "L'Opéra de Pinceaurence",
+  "histoire": "Étoile vocale de l'Opéra de Pinceaurence, Divaillante fait trembler la salle d'un contre-ut. Elle connaît les grandes voix, sopranos, ténors, barytons, les rôles célèbres et les chanteuses lyriques de légende. Ténorc lui donne la réplique ; Pointe-Lame danse pendant ses airs.",
+  "liens": [
+   "tenorc",
+   "pointe-lame"
+  ]
+ },
+ {
+  "id": "percussionnaire",
+  "pays": "palettia",
+  "lieu": "L'Opéra de Pinceaurence",
+  "histoire": "Voyageur rythmique de l'Opéra de Pinceaurence, Percussionnaire donne le tempo à toute la ville. Il connaît les percussions, les tambours du monde, le djembé, les timbales, le xylophone et les rythmes. Violoncelte joue avec lui ; Saxofaune suit sa cadence.",
+  "liens": [
+   "violoncelte",
+   "saxofaune"
+  ]
+ },
+ {
+  "id": "polaroideur",
+  "pays": "palettia",
+  "lieu": "Le Grand Musée de Pinceaurence",
+  "histoire": "Technicien du Grand Musée de Pinceaurence, Polaroïdeur règle chaque photo au millième de seconde. Il connaît les appareils, les objectifs, l'ouverture, la vitesse, la photo instantanée et le passage au numérique. Daguerrotireur lui raconte les débuts ; Reporterreur emprunte son matériel.",
+  "liens": [
+   "daguerrotireur",
+   "reporterreur"
+  ]
+ },
+ {
+  "id": "tresorcier",
+  "pays": "palettia",
+  "lieu": "Le Grand Musée de Pinceaurence",
+  "histoire": "Archéologue magique du Grand Musée de Pinceaurence, Trésorcier sait où dorment les trésors enfouis. Il connaît le trésor de Toutankhamon, l'armée de terre cuite, la pierre de Rosette et les grandes fouilles. Muséomage expose ses trouvailles ; Louvre-Boîte les catalogue.",
+  "liens": [
+   "museomage",
+   "louvre-boite"
+  ]
+ },
+ {
+  "id": "tapissacre",
+  "pays": "palettia",
+  "lieu": "Les Jardins impressionnistes",
+  "histoire": "Artisan des ateliers des Jardins impressionnistes, Tapissacre raconte des batailles entières avec du fil. Il connaît les tapisseries, Bayeux, les Gobelins, Aubusson, la soie, le tissage et la broderie. Mosaïkido décore les murs avec lui ; Céraminja garnit les tables.",
+  "liens": [
+   "mosaikido",
+   "ceraminja"
+  ]
+ },
+ {
+  "id": "jules-vernier",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Explorateur d'Homéropolis, Jules-Vernier voyage de la Terre à la Lune et au fond des mers sans quitter sa bibliothèque. Il connaît Jules Verne, Stevenson, Defoe, Jack London et les grands romans d'aventure. Dumasquetaire est son ami ; Hugolem lui prête des ailes de papier.",
+  "liens": [
+   "dumasquetaire",
+   "hugolem"
+  ]
+ },
+ {
+  "id": "policier-polar",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Enquêteur d'Homéropolis, Policier-Polar résout chaque énigme avant le dernier chapitre. Il connaît Agatha Christie, Conan Doyle, Simenon, Maurice Leblanc et les grands détectives de la littérature. Hugolem lui soumet ses mystères ; Fablieutenant lui signale les suspects.",
+  "liens": [
+   "hugolem",
+   "fablieutenant"
+  ]
+ },
+ {
+  "id": "fabliaurige",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Troubadour d'Homéropolis, Fabliaurige chante l'amour courtois de château en château. Il connaît les troubadours, les trouvères, Villon, Rutebeuf, la chanson de geste et les fabliaux. Haïkuirassier compte ses syllabes ; Rimbaudxeur le trouve un peu vieux jeu.",
+  "liens": [
+   "haikuirassier",
+   "rimbaudxeur"
+  ]
+ },
+ {
+  "id": "slameur",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Champion des scènes ouvertes d'Homéropolis, Slameur terrasse ses adversaires à coups de rimes. Il connaît la poésie moderne, Apollinaire, Prévert, Aragon, Éluard et les liens entre poésie et chanson. Rimbaudxeur l'applaudit ; Haïkuirassier le trouve trop long.",
+  "liens": [
+   "rimbaudxeur",
+   "haikuirassier"
+  ]
+ },
+ {
+  "id": "molierator",
+  "pays": "fabulie",
+  "lieu": "La Bibliothèque des Légendes",
+  "histoire": "Comédien guerrier de la Bibliothèque des Légendes, Molièrator fait rire même pendant ses combats. Il connaît Molière, ses comédies, ses personnages, Tartuffe, l'Avare, le Malade imaginaire et l'Illustre-Théâtre. Cyrano de Bretteurac lui donne la réplique ; Shakespirate lui fait concurrence.",
+  "liens": [
+   "cyrano-de-bretteurac",
+   "shakespirate"
+  ]
+ },
+ {
+  "id": "chaperougeoise",
+  "pays": "fabulie",
+  "lieu": "La Bibliothèque des Légendes",
+  "histoire": "Voyageuse des forêts de la Bibliothèque des Légendes, Chaperougeoise ne craint plus aucun loup. Elle connaît les contes populaires, les légendes de France, la Bête du Gévaudan, Mélusine et les contes régionaux. Ogrimm lui raconte les versions allemandes ; Fablieutenant monte la garde.",
+  "liens": [
+   "ogrimm",
+   "fablieutenant"
+  ]
+ },
+ {
+  "id": "pegasoldat",
+  "pays": "fabulie",
+  "lieu": "Le Mont des Dieux",
+  "histoire": "Cavalier céleste du Mont des Dieux, Pégasoldat survole les champs de bataille. Il connaît Pégase, les centaures, les licornes, les hippocampes et les chevaux de la mythologie. Centaurolympe galope avec lui ; Ulyssamouraï lui préfère les navires.",
+  "liens": [
+   "centaurolympe",
+   "ulyssamourai"
+  ]
+ },
+ {
+  "id": "lokiwi",
+  "pays": "fabulie",
+  "lieu": "Le Mont des Dieux",
+  "histoire": "Farceur du Mont des Dieux, Lokiwi change d'apparence quand ça l'arrange. Il connaît Loki, ses ruses, ses enfants monstrueux, ses tours aux dieux et le rôle des farceurs dans les mythes. Thor-Ticolis le poursuit sans cesse ; Valhallebardier lui refuse l'entrée.",
+  "liens": [
+   "thor-ticolis",
+   "valhallebardier"
+  ]
+ },
+ {
+  "id": "quetzalcoatlas",
+  "pays": "fabulie",
+  "lieu": "Le Mont des Dieux",
+  "histoire": "Gardien des légendes d'Amérique au Mont des Dieux, Quetzalcoatlas porte le monde sur ses plumes. Il connaît les mythes aztèques, mayas, incas et amérindiens, leurs dieux et leurs récits de création. Totemplier le présente aux autres dieux ; Shivaillant danse avec lui.",
+  "liens": [
+   "totemplier",
+   "shivaillant"
+  ]
+ },
+ {
+  "id": "stoicien",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Sage d'Homéropolis, Stoïcien reste impassible même sous une pluie de flèches. Il connaît les grandes réponses à la question du bonheur, la sagesse, la morale, le devoir et la liberté. Platonnerre l'admire ; Descartouche doute de son calme.",
+  "liens": [
+   "platonnerre",
+   "descartouche"
+  ]
+ },
+ {
+  "id": "utopirate",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Navigateur d'Homéropolis, Utopirate cherche l'île où tout le monde serait heureux. Il connaît Platon et sa République, Thomas More, Rousseau, Montesquieu, Locke et les grandes idées politiques. Descartouche l'accompagne ; Platonnerre lui a donné l'idée.",
+  "liens": [
+   "descartouche",
+   "platonnerre"
+  ]
+ },
+ {
+  "id": "proverbaron",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Seigneur d'Homéropolis, Proverbaron a toujours un dicton prêt pour chaque situation. Il connaît les expressions françaises, leur origine, les proverbes, les dictons et les expressions imagées. Conjugladiateur corrige sa grammaire ; Accentaure vérifie son orthographe.",
+  "liens": [
+   "conjugladiateur",
+   "accentaure"
+  ]
+ },
+ {
+  "id": "argotier",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Gamin d'Homéropolis, Argotier parle une langue que les dictionnaires découvrent souvent bien après lui. Il connaît l'argot, le verlan, les mots populaires, l'origine des expressions familières et les mots empruntés. Latinquisiteur fronce les sourcils ; Grecquesteur prend des notes.",
+  "liens": [
+   "latinquisiteur",
+   "grecquesteur"
+  ]
+ },
+ {
+  "id": "fractionnaire",
+  "pays": "calculie",
+  "lieu": "L'Arène des Tables",
+  "histoire": "Prêcheur de l'Arène des Tables, Fractionnaire partage chaque gâteau en parts parfaitement égales. Il connaît les fractions, les pourcentages, les proportions, les règles de trois et les astuces de calcul. Pourcentinelle est sa voisine ; Divisator son meilleur ami.",
+  "liens": [
+   "pourcentinelle",
+   "divisator"
+  ]
+ },
+ {
+  "id": "inconnuel",
+  "pays": "calculie",
+  "lieu": "La Bibliothèque infinie",
+  "histoire": "Mystérieux escrimeur de la Bibliothèque infinie, Inconnuel cache toujours sa véritable valeur. Il connaît les équations, les inconnues, les problèmes classiques, les robinets qui fuient et les trains qui se croisent. Ninjalgèbre l'a démasqué ; Polynômade le cherche encore.",
+  "liens": [
+   "ninjalgebre",
+   "polynomade"
+  ]
  }
 ]

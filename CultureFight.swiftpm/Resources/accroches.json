@@ -3118,5 +3118,362 @@
   "blagues": [
    "Estomage a encore faim après chaque combat : il dit que ses sorts lui creusent l'estomac."
   ]
+ },
+ {
+  "id": "reflexorciste",
+  "accroche": "Il chasse les lenteurs à coups de réflexes : système nerveux.",
+  "blagues": [
+   "Réflexorciste a sursauté si vite qu'il est arrivé avant sa propre ombre."
+  ]
+ },
+ {
+  "id": "sommeilleur",
+  "accroche": "Il veille sur tes nuits : sommeil et rêves.",
+  "blagues": [
+   "Sommeilleur s'est endormi pendant sa propre ronde ; il a rêvé qu'il la faisait."
+  ]
+ },
+ {
+  "id": "valvelancier",
+  "accroche": "Il bat la mesure du cœur : battements et tension.",
+  "blagues": [
+   "Valvelancier compte ses pas au rythme de son cœur : soixante-dix par minute."
+  ]
+ },
+ {
+  "id": "lymphantome",
+  "accroche": "Elle traque les microbes sans bruit : lymphe et immunité.",
+  "blagues": [
+   "Lymphantôme passe à travers les murs, mais jamais à travers un microbe."
+  ]
+ },
+ {
+  "id": "tactilancier",
+  "accroche": "Elle sent tout, même un souffle : toucher et peau.",
+  "blagues": [
+   "Tactilancier reconnaît ses adversaires à leurs empreintes digitales."
+  ]
+ },
+ {
+  "id": "echolocataire",
+  "accroche": "Il entend tout, même le silence : ouïe et oreilles.",
+  "blagues": [
+   "Écholocataire a demandé le silence ; il entend encore ton cœur battre."
+  ]
+ },
+ {
+  "id": "hydratoreador",
+  "accroche": "Il esquive la soif d'un coup de cape : eau et hydratation.",
+  "blagues": [
+   "Hydratoréador boit un verre d'eau avant chaque passe, et deux après."
+  ]
+ },
+ {
+  "id": "mutantassin",
+  "accroche": "Elle change à chaque génération : mutations et évolution.",
+  "blagues": [
+   "Mutantassin n'a jamais deux fois la même tenue : c'est l'évolution."
+  ]
+ },
+ {
+  "id": "hippocrator",
+  "accroche": "Il a juré de bien soigner : médecine antique.",
+  "blagues": [
+   "Hippocrator soigne ses adversaires après les avoir battus : il l'a promis."
+  ]
+ },
+ {
+  "id": "ameriquapitaine",
+  "accroche": "Il navigue de capitale en capitale : capitales d'Amérique.",
+  "blagues": [
+   "Amériquapitaine a cherché la capitale du Brésil à Rio ; il a dû reprendre la mer."
+  ]
+ },
+ {
+  "id": "blasonneur",
+  "accroche": "Il sonne les armoiries de tous les royaumes : héraldique.",
+  "blagues": [
+   "Blasonneur décrit son blason en dix minutes ; le dessiner lui prend dix secondes."
+  ]
+ },
+ {
+  "id": "troquemitaine",
+  "accroche": "Il échange tout contre tout : troc et commerce mondial.",
+  "blagues": [
+   "Troquemitaine a échangé sa hotte contre une plus grande hotte."
+  ]
+ },
+ {
+  "id": "creolancier",
+  "accroche": "Elle mêle les langues comme les couleurs : langues créoles.",
+  "blagues": [
+   "Créolancier parle trois langues à la fois, et tout le monde la comprend."
+  ]
+ },
+ {
+  "id": "ruinomade",
+  "accroche": "Il retrouve les villes que tout le monde a perdues.",
+  "blagues": [
+   "Ruinomade a perdu ses clés ; il les cherche sous une cité engloutie."
+  ]
+ },
+ {
+  "id": "diasporate",
+  "accroche": "Il a des cousins dans chaque port : diasporas et migrations.",
+  "blagues": [
+   "Diasporate ne défait jamais sa valise : il repart toujours demain."
+  ]
+ },
+ {
+  "id": "bretonnerre",
+  "accroche": "Il souffle la tempête sur l'Ouest : Bretagne et régions.",
+  "blagues": [
+   "Bretonnerre dit qu'en Bretagne il ne pleut que sur les autres."
+  ]
+ },
+ {
+  "id": "douanier-rouge",
+  "accroche": "Il garde les frontières et les murs célèbres.",
+  "blagues": [
+   "Douanier-Rouge contrôle même les passeports des oiseaux migrateurs."
+  ]
+ },
+ {
+  "id": "epicerbere",
+  "accroche": "Trois têtes, trois épices : la route des épices.",
+  "blagues": [
+   "Épicerbère ne se dispute jamais : chaque tête a son poivre."
+  ]
+ },
+ {
+  "id": "fromagicien",
+  "accroche": "Il fait apparaître un fromage pour chaque jour de l'année.",
+  "blagues": [
+   "Fromagicien ne fait jamais disparaître ses fromages : il les mange."
+  ]
+ },
+ {
+  "id": "olympiade",
+  "accroche": "Elle porte la flamme de ville en ville : Jeux olympiques.",
+  "blagues": [
+   "Olympiade court si vite que la flamme a du mal à suivre."
+  ]
+ },
+ {
+  "id": "chamanaconda",
+  "accroche": "Il lit l'avenir sur les parois des grottes.",
+  "blagues": [
+   "Chamanaconda tape sur son tambour ; son serpent danse en rythme."
+  ]
+ },
+ {
+  "id": "pyramidator",
+  "accroche": "Il hisse les blocs des pyramides : grands chantiers.",
+  "blagues": [
+   "Pyramidator a posé le dernier bloc ; il cherche encore la porte de sortie."
+  ]
+ },
+ {
+  "id": "oraclette",
+  "accroche": "Elle connaît la réponse avant la question : oracles grecs.",
+  "blagues": [
+   "Oraclette répond toujours juste, mais personne ne comprend sa réponse."
+  ]
+ },
+ {
+  "id": "vapeurion",
+  "accroche": "Il avance à toute vapeur : révolution industrielle.",
+  "blagues": [
+   "Vapeurion siffle avant chaque attaque ; ses adversaires ont le temps de partir."
+  ]
+ },
+ {
+  "id": "suffragiste",
+  "accroche": "Elle se bat pour le droit de vote : droits des femmes.",
+  "blagues": [
+   "Suffragiste a gagné son duel ; elle a voté pour fêter ça."
+  ]
+ },
+ {
+  "id": "spoutnikamikaze",
+  "accroche": "Il fait le tour de la Terre en 96 minutes : guerre froide.",
+  "blagues": [
+   "Spoutnikamikaze envoie un bip à chaque tour ; ses voisins n'en dorment plus."
+  ]
+ },
+ {
+  "id": "pointilleux",
+  "accroche": "Il peint et frappe par petites touches : impressionnisme.",
+  "blagues": [
+   "Pointilleux a mis trois ans à finir un tableau : il comptait les points."
+  ]
+ },
+ {
+  "id": "bronzeur",
+  "accroche": "Il coule des géants de métal : bronze et statues.",
+  "blagues": [
+   "Bronzeur prend des couleurs au soleil, mais c'est la patine."
+  ]
+ },
+ {
+  "id": "pontifex",
+  "accroche": "Il jette des ponts au-dessus de tout : ponts célèbres.",
+  "blagues": [
+   "Pontifex ne nage jamais : il construit un pont avant."
+  ]
+ },
+ {
+  "id": "symphonaute",
+  "accroche": "Sa baguette dirige cent musiciens : orchestres.",
+  "blagues": [
+   "Symphonaute dirige même la pluie : elle tombe toujours en mesure."
+  ]
+ },
+ {
+  "id": "valsabre",
+  "accroche": "Il croise le fer à trois temps : valses et Vienne.",
+  "blagues": [
+   "Valsabre tourne si bien qu'il a gagné son duel sans s'arrêter de valser."
+  ]
+ },
+ {
+  "id": "divaillante",
+  "accroche": "Sa voix brise les vitraux : chanteuses lyriques.",
+  "blagues": [
+   "Divaillante a chanté une note si haute que seuls les chiens l'ont applaudie."
+  ]
+ },
+ {
+  "id": "percussionnaire",
+  "accroche": "Il fait battre les tambours du monde entier.",
+  "blagues": [
+   "Percussionnaire frappe en rythme, même quand il frappe à la porte."
+  ]
+ },
+ {
+  "id": "polaroideur",
+  "accroche": "Il fixe chaque instant : appareils photo et prises de vue.",
+  "blagues": [
+   "Polaroïdeur demande toujours à ses adversaires de ne plus bouger."
+  ]
+ },
+ {
+  "id": "tresorcier",
+  "accroche": "Il déterre les trésors du passé : grandes découvertes.",
+  "blagues": [
+   "Trésorcier a trouvé un trésor dans son jardin : ses clés perdues."
+  ]
+ },
+ {
+  "id": "tapissacre",
+  "accroche": "Il tisse ses victoires fil à fil : tapisseries et broderies.",
+  "blagues": [
+   "Tapissacre a brodé tout son combat ; la tapisserie fait soixante-dix mètres."
+  ]
+ },
+ {
+  "id": "jules-vernier",
+  "accroche": "Il part pour vingt mille lieues d'aventures : Jules Verne.",
+  "blagues": [
+   "Jules-Vernier a fait le tour du monde en 80 jours ; il est revenu un jour trop tôt."
+  ]
+ },
+ {
+  "id": "policier-polar",
+  "accroche": "Il démasque le coupable avant le dernier chapitre.",
+  "blagues": [
+   "Policier-Polar a résolu l'énigme ; il cherche maintenant sa loupe."
+  ]
+ },
+ {
+  "id": "fabliaurige",
+  "accroche": "Il chante et jongle à la cour : poésie médiévale.",
+  "blagues": [
+   "Fabliaurige jongle avec les rimes ; il en fait tomber une de temps en temps."
+  ]
+ },
+ {
+  "id": "slameur",
+  "accroche": "Il frappe avec les mots : poésie moderne et slam.",
+  "blagues": [
+   "Slameur a gagné son combat par K.-O. verbal."
+  ]
+ },
+ {
+  "id": "molierator",
+  "accroche": "Il fait rire avec l'épée : Molière et ses comédies.",
+  "blagues": [
+   "Molièrator a joué le Malade imaginaire si bien qu'on lui a apporté des tisanes."
+  ]
+ },
+ {
+  "id": "chaperougeoise",
+  "accroche": "Elle connaît tous les loups des contes de France.",
+  "blagues": [
+   "Chaperougeoise apporte toujours une galette, et une houlette pour le loup."
+  ]
+ },
+ {
+  "id": "pegasoldat",
+  "accroche": "Il charge du haut du ciel : créatures merveilleuses.",
+  "blagues": [
+   "Pégasoldat n'a jamais d'embouteillage : il passe par les nuages."
+  ]
+ },
+ {
+  "id": "lokiwi",
+  "accroche": "Il te joue des tours : Loki et les ruses nordiques.",
+  "blagues": [
+   "Lokiwi a promis de ne plus faire de farces ; c'était une farce."
+  ]
+ },
+ {
+  "id": "quetzalcoatlas",
+  "accroche": "Il déploie ses plumes sur tout un continent : mythes d'Amérique.",
+  "blagues": [
+   "Quetzalcoatlas perd des plumes en volant ; les oiseaux les ramassent."
+  ]
+ },
+ {
+  "id": "stoicien",
+  "accroche": "Rien ne le trouble : morale, bonheur et sagesse.",
+  "blagues": [
+   "Stoïcien a perdu son combat ; il a dit que ce n'était pas grave."
+  ]
+ },
+ {
+  "id": "utopirate",
+  "accroche": "Elle cherche l'île parfaite : philosophie politique.",
+  "blagues": [
+   "Utopirate a trouvé l'île parfaite ; elle cherche maintenant un défaut."
+  ]
+ },
+ {
+  "id": "proverbaron",
+  "accroche": "Il a un proverbe pour chaque coup : expressions et dictons.",
+  "blagues": [
+   "Proverbaron dit que la nuit porte conseil ; il dort donc tout le combat."
+  ]
+ },
+ {
+  "id": "argotier",
+  "accroche": "Il cause la langue des rues : argot et verlan.",
+  "blagues": [
+   "Argotier dit « ouf » pour « fou » ; ses adversaires sont ouf de lui."
+  ]
+ },
+ {
+  "id": "fractionnaire",
+  "accroche": "Il coupe tout en parts égales : fractions et pourcentages.",
+  "blagues": [
+   "Fractionnaire a mangé la moitié du gâteau, puis la moitié du reste, puis…"
+  ]
+ },
+ {
+  "id": "inconnuel",
+  "accroche": "Il cache toujours une inconnue : équations et problèmes.",
+  "blagues": [
+   "Inconnuel retire son masque : dessous, il y a un x."
+  ]
  }
 ]
