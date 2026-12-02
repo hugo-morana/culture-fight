@@ -3643,5 +3643,355 @@
   "blagues": [
    "Vipéreur change de peau à chaque saison ; il appelle ça sa garde-robe."
   ]
+ },
+ {
+  "id": "saumourai",
+  "accroche": "Il remonte les cascades d'un seul bond : poissons d'eau douce.",
+  "blagues": [
+   "Saumouraï nage toujours à contre-courant, même dans son bain."
+  ]
+ },
+ {
+  "id": "fourmidable",
+  "accroche": "Elle soulève cinquante fois son poids : fourmis et termites.",
+  "blagues": [
+   "Fourmidable a porté une feuille de chêne jusqu'à la fourmilière ; il a fallu agrandir la porte."
+  ]
+ },
+ {
+  "id": "ammonitrice",
+  "accroche": "Ses flèches viennent du fond des âges : fossiles et ammonites.",
+  "blagues": [
+   "Ammonitrice garde son carquois depuis 400 millions d'années."
+  ]
+ },
+ {
+  "id": "pommandant",
+  "accroche": "Il commande les vergers : arbres fruitiers.",
+  "blagues": [
+   "Pommandant a reçu une pomme sur la tête ; il a inventé la compote."
+  ]
+ },
+ {
+  "id": "lavandiere",
+  "accroche": "Elle connaît chaque herbe qui parfume ou qui soigne.",
+  "blagues": [
+   "Lavandière sent si bon que les abeilles la suivent partout."
+  ]
+ },
+ {
+  "id": "lichevalier",
+  "accroche": "Couvert de mousse, il ne bouge pas d'un pouce : lichens et mousses.",
+  "blagues": [
+   "Lichevalier est resté immobile si longtemps qu'un lichen a poussé sur son bouclier."
+  ]
+ },
+ {
+  "id": "marecageur",
+  "accroche": "Il garde les marais et les mangroves.",
+  "blagues": [
+   "Marécageur a perdu une botte dans la vase en 1998 ; il la cherche encore."
+  ]
+ },
+ {
+  "id": "vertebrigand",
+  "accroche": "Il fait claquer sa colonne comme un fouet : dos et vertèbres.",
+  "blagues": [
+   "Vertébrigand se tient toujours droit, même quand il vole."
+  ]
+ },
+ {
+  "id": "mimiquetaire",
+  "accroche": "Elle te fait rire d'une grimace : muscles du visage.",
+  "blagues": [
+   "Mimiquetaire tire la langue à ses adversaires : ça déconcentre."
+  ]
+ },
+ {
+  "id": "glandiateur",
+  "accroche": "Il combat à coups d'hormones : glandes et hormones.",
+  "blagues": [
+   "Glandiateur a une poussée d'adrénaline à chaque applaudissement."
+  ]
+ },
+ {
+  "id": "amygdalame",
+  "accroche": "Elle combat la peur par le cœur et le cerveau : émotions.",
+  "blagues": [
+   "Amygdalame n'a peur de rien, sauf des araignées."
+  ]
+ },
+ {
+  "id": "veinqueur",
+  "accroche": "Il fait circuler le sang dans tout le corps : artères et veines.",
+  "blagues": [
+   "Veinqueur a mis ses vaisseaux bout à bout ; il a fait le tour de la Terre."
+  ]
+ },
+ {
+  "id": "pupillard",
+  "accroche": "Il te fait voir ce qui n'existe pas : yeux et illusions.",
+  "blagues": [
+   "Pupillard voit double quand il est fatigué ; ses adversaires aussi."
+  ]
+ },
+ {
+  "id": "fievrier",
+  "accroche": "Il sent venir les rhumes : fièvre et petits maux.",
+  "blagues": [
+   "Fièvrier a éternué si fort que ses adversaires ont reculé."
+  ]
+ },
+ {
+  "id": "proteinator",
+  "accroche": "Il mange équilibré pour être costaud : protéines et graisses.",
+  "blagues": [
+   "Protéinator mange des haltères au petit déjeuner, enfin presque."
+  ]
+ },
+ {
+  "id": "legumage",
+  "accroche": "Il fait pousser des légumes d'un coup de baguette.",
+  "blagues": [
+   "Légumage transforme les bonbons en brocolis ; les enfants le fuient."
+  ]
+ },
+ {
+  "id": "cellulord",
+  "accroche": "Il règne sur des milliards de cellules.",
+  "blagues": [
+   "Cellulord se divise en deux quand il est pressé."
+  ]
+ },
+ {
+  "id": "biotechevalier",
+  "accroche": "Il coupe et colle les gènes : biotechnologies.",
+  "blagues": [
+   "Biotechevalier a créé une tomate qui rit ; elle n'a pas été homologuée."
+  ]
+ },
+ {
+  "id": "stethosabre",
+  "accroche": "Il écoute ton cœur avant de dégainer : instruments de médecine.",
+  "blagues": [
+   "Stéthosabre écoute le cœur de ses adversaires pour savoir s'ils bluffent."
+  ]
+ },
+ {
+  "id": "excapitaine",
+  "accroche": "Il visite les villes qui furent capitales.",
+  "blagues": [
+   "Excapitaine a cherché la capitale de l'Australie à Sydney ; il cherche encore."
+  ]
+ },
+ {
+  "id": "hymnotaure",
+  "accroche": "Il sonne l'hymne de chaque pays : hymnes et devises.",
+  "blagues": [
+   "Hymnotaure connaît tous les hymnes, mais chante toujours faux."
+  ]
+ },
+ {
+  "id": "numismage",
+  "accroche": "Il fait parler les pièces de monnaie : numismatique.",
+  "blagues": [
+   "Numismage ne dépense jamais une pièce : elles sont toutes de collection."
+  ]
+ },
+ {
+  "id": "paleolinguard",
+  "accroche": "Il garde les langues que plus personne ne parle.",
+  "blagues": [
+   "Paléolinguard parle le sumérien couramment ; il n'a personne avec qui discuter."
+  ]
+ },
+ {
+  "id": "gondolame",
+  "accroche": "Il rame de port en port : villes d'eau.",
+  "blagues": [
+   "Gondolame ne prend jamais le bus : il préfère la gondole."
+  ]
+ },
+ {
+  "id": "natalitan",
+  "accroche": "Il compte les naissances et les années : démographie.",
+  "blagues": [
+   "Natalitan a fêté son anniversaire ; il a soufflé dix mille bougies."
+  ]
+ },
+ {
+  "id": "cigalier",
+  "accroche": "Il chante sous le soleil du Sud : Provence, Occitanie, Corse.",
+  "blagues": [
+   "Cigalier chante tout l'été ; l'hiver, il fait la sieste."
+  ]
+ },
+ {
+  "id": "decolonel",
+  "accroche": "Il signe les indépendances des nouveaux pays.",
+  "blagues": [
+   "Décolonel a signé tant de traités qu'il a usé trois plumes."
+  ]
+ },
+ {
+  "id": "arpentueur",
+  "accroche": "Il mesure chaque pays du monde : superficies et records.",
+  "blagues": [
+   "Arpentueur a voulu mesurer la Russie ; il manquait de règle."
+  ]
+ },
+ {
+  "id": "patissabre",
+  "accroche": "Il manie la poche à douille comme une épée : pâtisseries.",
+  "blagues": [
+   "Pâtissabre a gagné son duel au macaron ; l'adversaire l'a mangé."
+  ]
+ },
+ {
+  "id": "calendragon",
+  "accroche": "Il fête tous les nouvels ans du monde.",
+  "blagues": [
+   "Calendragon fête le Nouvel An quatre fois par an ; il est toujours fatigué."
+  ]
+ },
+ {
+  "id": "artificiere",
+  "accroche": "Elle illumine les fêtes de France.",
+  "blagues": [
+   "Artificière a trouvé la fève ; elle a lancé un feu d'artifice."
+  ]
+ },
+ {
+  "id": "ferlancier",
+  "accroche": "Il forge le bronze et le fer : âges des métaux.",
+  "blagues": [
+   "Ferlancier a forgé une épée en bronze, puis une en fer ; il hésite encore."
+  ]
+ },
+ {
+  "id": "scribouillard",
+  "accroche": "Il écrit en hiéroglyphes : écriture égyptienne.",
+  "blagues": [
+   "Scribouillard signe ses lettres avec un dessin de chouette."
+  ]
+ },
+ {
+  "id": "hoplitank",
+  "accroche": "Il charge en phalange : Alexandre le Grand.",
+  "blagues": [
+   "Hoplitank a suivi Alexandre jusqu'en Inde ; il a oublié de rentrer."
+  ]
+ },
+ {
+  "id": "gallomain",
+  "accroche": "Gaulois de cœur, Romain de ville : Gaule romaine.",
+  "blagues": [
+   "Gallomain ne craint qu'une chose : que le ciel lui tombe sur la tête."
+  ]
+ },
+ {
+  "id": "donjonnier",
+  "accroche": "Il garde les clés de tous les châteaux forts.",
+  "blagues": [
+   "Donjonnier a cent clés ; il ne sait jamais laquelle ouvre la porte."
+  ]
+ },
+ {
+  "id": "chambordeur",
+  "accroche": "Il bâtit pour le roi : humanisme et François Ier.",
+  "blagues": [
+   "Chambordeur a dessiné un escalier où l'on ne se croise jamais."
+  ]
+ },
+ {
+  "id": "ministrel",
+  "accroche": "Il conseille les rois en musique : Richelieu, Mazarin.",
+  "blagues": [
+   "Ministrel joue du luth pendant les conseils ; le roi s'endort."
+  ]
+ },
+ {
+  "id": "sans-culottier",
+  "accroche": "Il bat le tambour de la Révolution : la Convention.",
+  "blagues": [
+   "Sans-Culottier a changé le nom des mois ; il ne sait plus quand est son anniversaire."
+  ]
+ },
+ {
+  "id": "boulevardier",
+  "accroche": "Il flâne sur les grands boulevards : Second Empire.",
+  "blagues": [
+   "Boulevardier a dessiné un boulevard si droit qu'il voit Paris d'un bout à l'autre."
+  ]
+ },
+ {
+  "id": "clair-obscurier",
+  "accroche": "Il peint dans l'ombre et la lumière : peinture flamande.",
+  "blagues": [
+   "Clair-Obscurier éteint toujours la moitié des lumières pour peindre."
+  ]
+ },
+ {
+  "id": "statuminator",
+  "accroche": "Il frappe avec la force du marbre : sculpture antique.",
+  "blagues": [
+   "Statuminator a perdu un bras au combat ; il dit qu'il ressemble à Vénus."
+  ]
+ },
+ {
+  "id": "castelame",
+  "accroche": "Elle défend chaque château de la Loire.",
+  "blagues": [
+   "Castelame a visité tous les châteaux de la Loire ; elle a perdu son éventail dans le dernier."
+  ]
+ },
+ {
+  "id": "boleronin",
+  "accroche": "Il frappe en rythme, de plus en plus fort : musique française.",
+  "blagues": [
+   "Boléronin répète le même air pendant quinze minutes ; c'est voulu."
+  ]
+ },
+ {
+  "id": "claquettiste",
+  "accroche": "Il danse et chante sur scène : comédies musicales.",
+  "blagues": [
+   "Claquettiste fait des claquettes même dans l'escalier ; les voisins adorent."
+  ]
+ },
+ {
+  "id": "salsabre",
+  "accroche": "Elle danse en croisant le fer : danses du monde.",
+  "blagues": [
+   "Salsabre a gagné un duel en dansant le tango ; l'adversaire était trop occupé à suivre."
+  ]
+ },
+ {
+  "id": "clavassin",
+  "accroche": "Il frappe sur les touches noires et blanches : piano et clavier.",
+  "blagues": [
+   "Clavassin joue si vite qu'on entend la note après qu'il est parti."
+  ]
+ },
+ {
+  "id": "clicheros",
+  "accroche": "Il fixe les visages pour toujours : grands photographes.",
+  "blagues": [
+   "Clichéros dit « ne bougez plus » ; ses adversaires obéissent."
+  ]
+ },
+ {
+  "id": "nouvelle-vaguerrier",
+  "accroche": "Il filme la vie en vrai : cinéma français.",
+  "blagues": [
+   "Nouvelle-Vaguerrier tourne caméra à l'épaule ; même ses combats sont flous."
+  ]
+ },
+ {
+  "id": "avant-gardien",
+  "accroche": "Il garde les musées d'art moderne.",
+  "blagues": [
+   "Avant-Gardien a exposé un bouclier cassé ; c'est devenu une œuvre d'art."
+  ]
  }
 ]
