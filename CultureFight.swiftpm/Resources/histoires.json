@@ -6016,5 +6016,343 @@
    "seinturion",
    "deltaurus"
   ]
+ },
+ {
+  "id": "lemanoir",
+  "pays": "geonie",
+  "lieu": "Le Grand Lac Miroir",
+  "histoire": "Chevalier des rives du Grand Lac Miroir, Lémanoir garde les eaux calmes des Alpes. Il connaît le Léman, le lac d'Annecy, le lac du Bourget, le lac de Serre-Ponçon et les lacs de montagne. Lochnessarde lui envie ses légendes ; Barrageur lui construit des digues.",
+  "liens": [
+   "lochnessarde",
+   "barrageur"
+  ]
+ },
+ {
+  "id": "bathysabre",
+  "pays": "geonie",
+  "lieu": "Port-Abysse",
+  "histoire": "Plongeur de Port-Abysse, Bathysabre descend là où la lumière n'arrive jamais. Il connaît Cousteau, le bathyscaphe Trieste, la fosse des Mariannes, les sous-marins et les records de plongée. Abyssassin l'attend au fond ; Fibrillant éclaire ses câbles.",
+  "liens": [
+   "abyssassin",
+   "fibrillant"
+  ]
+ },
+ {
+  "id": "pharelancier",
+  "pays": "geonie",
+  "lieu": "Port-Abysse",
+  "histoire": "Gardien des côtes de Port-Abysse, Pharelancier allume sa lanterne dès la tombée du jour. Il connaît les phares célèbres, le phare d'Alexandrie, Cordouan, Ar-Men, les falaises, les dunes et l'érosion du littoral. Corsalaire lui doit ses retours au port ; Marée-Chal règle ses horaires.",
+  "liens": [
+   "corsalaire",
+   "maree-chal"
+  ]
+ },
+ {
+  "id": "stalactitan",
+  "pays": "geonie",
+  "lieu": "Les Monts Glaciaires",
+  "histoire": "Géant des profondeurs des Monts Glaciaires, Stalactitan grandit d'un centimètre par siècle. Il connaît les grottes, les gouffres, les stalactites et stalagmites, Padirac, l'aven Armand et la spéléologie. Everyeti n'ose pas descendre ; Cristallabarde lui envoie des cristaux.",
+  "liens": [
+   "everyeti",
+   "cristallabarde"
+  ]
+ },
+ {
+  "id": "mojavelot",
+  "pays": "geonie",
+  "lieu": "Le Désert des Dunes Chantantes",
+  "histoire": "Coureur des sables du Désert des Dunes Chantantes, Mojavelot lance son javelot d'un désert à l'autre. Il connaît le Mojave, la vallée de la Mort, le désert de Sonora, l'Outback australien et Uluru. Atacamarade est son voisin ; Sahamelouk lui prête un chameau.",
+  "liens": [
+   "atacamarade",
+   "sahamelouk"
+  ]
+ },
+ {
+  "id": "groenlansquenet",
+  "pays": "geonie",
+  "lieu": "L'Archipel des Illusions",
+  "histoire": "Mercenaire de l'Archipel des Illusions, Groenlansquenet a planté sa hallebarde sur les plus grandes îles. Il connaît le Groenland, la Nouvelle-Guinée, Bornéo, Madagascar, Sumatra et la Grande-Bretagne. Archipelerin les relie ; Île-Lusionniste le fait douter de leur taille.",
+  "liens": [
+   "archipelerin",
+   "ile-lusionniste"
+  ]
+ },
+ {
+  "id": "gypsoldat",
+  "pays": "geonie",
+  "lieu": "Les Grottes de Cristal",
+  "histoire": "Fantassin des Grottes de Cristal, Gypsoldat porte sur lui les minéraux qu'on utilise chaque jour. Il connaît le sel, le gypse et le plâtre, le quartz des montres, le talc, l'argile et le graphite des crayons. Mohsquetaire le raye pour rire ; Silexcalibur lui prête ses outils.",
+  "liens": [
+   "mohsquetaire",
+   "silexcalibur"
+  ]
+ },
+ {
+  "id": "thermogre",
+  "pays": "geonie",
+  "lieu": "Tellurville",
+  "histoire": "Ogre de Tellurville, Thermogre a de plus en plus chaud chaque année. Il connaît l'effet de serre, le CO₂, le GIEC, la montée des océans, la fonte des glaces et les accords sur le climat. Banquisard s'inquiète de lui ; Anticyclope surveille ses records.",
+  "liens": [
+   "banquisard",
+   "anticyclope"
+  ]
+ },
+ {
+  "id": "cumulonimbarbare",
+  "pays": "geonie",
+  "lieu": "Tellurville",
+  "histoire": "Barbare des hauteurs de Tellurville, Cumulonimbarbare grossit avant chaque orage. Il connaît les nuages, cumulus, cirrus, stratus et cumulonimbus, les fronts, les cartes météo et les prévisions. Tornadogue naît sous lui ; Arcanciel attend qu'il s'en aille.",
+  "liens": [
+   "tornadogue",
+   "arcanciel"
+  ]
+ },
+ {
+  "id": "ourserker",
+  "pays": "sylvanie",
+  "lieu": "Les Falaises aux Rapaces",
+  "histoire": "Guerrier des glaces, Ourserker plonge dans l'eau glacée sans frissonner. Il connaît les ours, l'ours polaire, le grizzly, le phoque, le morse, le renard arctique et la vie au pôle. Orquebusier le croise sur la banquise ; Pandarmure est son cousin éloigné.",
+  "liens": [
+   "orquebusier",
+   "pandarmure"
+  ]
+ },
+ {
+  "id": "zebrigand",
+  "pays": "sylvanie",
+  "lieu": "La Jungle d'Émeraude",
+  "histoire": "Brigand des plaines, Zébrigand se cache dans le troupeau grâce à ses rayures. Il connaît la savane, la girafe, le zèbre, l'éléphant d'Afrique, le lion, le guépard et les grandes migrations. Jaguerrier le poursuit ; Gorillero lui indique les points d'eau.",
+  "liens": [
+   "jaguerrier",
+   "gorillero"
+  ]
+ },
+ {
+  "id": "mesangarde",
+  "pays": "sylvanie",
+  "lieu": "La Forêt des Druides",
+  "histoire": "Gardienne des haies de la Forêt des Druides, Mésangarde chante dès l'aube. Elle connaît les oiseaux des jardins, la mésange, le rouge-gorge, le merle, le moineau, l'hirondelle et leurs chants. Rapaladin la surveille de loin ; Flamantador lui raconte ses voyages.",
+  "liens": [
+   "rapaladin",
+   "flamantador"
+  ]
+ },
+ {
+  "id": "hibouclier",
+  "pays": "sylvanie",
+  "lieu": "La Forêt des Druides",
+  "histoire": "Veilleur des nuits de la Forêt des Druides, Hibouclier tourne la tête presque complètement. Il connaît les chouettes, les hiboux, l'effraie, le grand-duc, le vol silencieux et les pelotes de réjection. Rapaladin chasse le jour ; Sommeilleur partage ses nuits.",
+  "liens": [
+   "rapaladin",
+   "sommeilleur"
+  ]
+ },
+ {
+  "id": "tritonnerre",
+  "pays": "sylvanie",
+  "lieu": "La Mer des Chants",
+  "histoire": "Guerrier des mares de la Mer des Chants, Tritonnerre fait repousser ses blessures. Il connaît les salamandres, les tritons, l'axolotl, la régénération et la vie entre l'eau et la terre. Batrachevalier est son cousin ; Caméléninja le confond avec un lézard.",
+  "liens": [
+   "batrachevalier",
+   "cameleninja"
+  ]
+ },
+ {
+  "id": "baudroyeur",
+  "pays": "sylvanie",
+  "lieu": "La Mer des Chants",
+  "histoire": "Chasseur des grands fonds de la Mer des Chants, Baudroyeur attire ses proies avec sa petite lumière. Il connaît la baudroie, les poissons-lanternes, la bioluminescence et la vie dans le noir absolu. Bathysabre le filme ; Calamarshal le trouve effrayant.",
+  "liens": [
+   "bathysabre",
+   "calamarshal"
+  ]
+ },
+ {
+  "id": "cerf-volantier",
+  "pays": "sylvanie",
+  "lieu": "La Ruche",
+  "histoire": "Chevalier des vieux chênes de la Ruche, Cerf-Volantier croise ses mandibules comme des épées. Il connaît les coléoptères, le lucane, la coccinelle, le scarabée, le hanneton et les insectes les plus nombreux de la planète. Fourmidable l'aide ; Mante Shaolin le respecte.",
+  "liens": [
+   "fourmidable",
+   "mante-shaolin"
+  ]
+ },
+ {
+  "id": "moustiquetaire",
+  "pays": "sylvanie",
+  "lieu": "La Ruche",
+  "histoire": "Mousquetaire agaçant de la Ruche, Moustiquetaire attaque toujours la nuit, près de l'oreille. Il connaît les moustiques, les mouches, les tiques, les puces, les maladies qu'ils transmettent et comment s'en protéger. Abeillieutenant le chasse ; Quarantenaire le surveille.",
+  "liens": [
+   "abeillieutenant"
+  ]
+ },
+ {
+  "id": "fouillarde",
+  "pays": "sylvanie",
+  "lieu": "La Vallée Fossile",
+  "histoire": "Chercheuse de la Vallée Fossile, Fouillarde dégage un squelette entier avec un simple pinceau. Elle connaît Cuvier, Mary Anning, les chasseurs de dinosaures, les grands gisements de fossiles et la méthode des fouilles. Judocus pose pour elle ; Ammonitrice lui montre ses trouvailles.",
+  "liens": [
+   "judocus",
+   "ammonitrice"
+  ]
+ },
+ {
+  "id": "bucheronin",
+  "pays": "sylvanie",
+  "lieu": "La Forêt des Druides",
+  "histoire": "Ninja des clairières de la Forêt des Druides, Bûcheronin lit l'âge d'un arbre dans ses cernes. Il connaît le bois, les essences, les cernes, le liège, le papier, la charpente et les forêts gérées. Druidérable le surveille de près ; Séquoiaïkido lui interdit de le toucher.",
+  "liens": [
+   "druiderable",
+   "sequoiaikido"
+  ]
+ },
+ {
+  "id": "graintrepide",
+  "pays": "sylvanie",
+  "lieu": "La Prairie des Mille Fleurs",
+  "histoire": "Voyageur de la Prairie des Mille Fleurs, Graintrépide se laisse porter par le vent jusqu'à sa nouvelle maison. Il connaît les graines, la germination, les graines qui volent, flottent ou s'accrochent, et la banque mondiale de graines. Lavandière plante ses graines ; Escrimarguerite l'escorte.",
+  "liens": [
+   "lavandiere",
+   "escrimarguerite"
+  ]
+ },
+ {
+  "id": "mycorhizard",
+  "pays": "sylvanie",
+  "lieu": "Les Sous-bois de Mycélia",
+  "histoire": "Sorcier des Sous-bois de Mycélia, Mycorhizard relie tous les arbres de la forêt par un réseau secret. Il connaît le mycélium, les mycorhizes, les champignons géants, les échanges entre arbres et champignons. Champignomancien est son maître ; Séquoiaïkido lui doit beaucoup.",
+  "liens": [
+   "champignomancien",
+   "sequoiaikido"
+  ]
+ },
+ {
+  "id": "eolancier",
+  "pays": "sylvanie",
+  "lieu": "Darwinia",
+  "histoire": "Chevalier du vent de Darwinia, Éolancier tire sa force du soleil, du vent et de l'eau. Il connaît l'énergie solaire, éolienne, hydraulique, la géothermie et la différence entre énergies fossiles et renouvelables. Écolosse l'encourage ; Thermogre compte sur lui.",
+  "liens": [
+   "ecolosse",
+   "thermogre"
+  ]
+ },
+ {
+  "id": "metacarpion",
+  "pays": "anatomia",
+  "lieu": "Les Catacombes d'Ossuaria",
+  "histoire": "Champion des Catacombes d'Ossuaria, Métacarpion attrape une flèche au vol du bout des doigts. Il connaît les os de la main et du pied, les phalanges, le carpe, le métatarse et le plus petit os du corps. Zombos compte ses os ; Tibiathlète lui prête ses jambes.",
+  "liens": [
+   "zombos",
+   "tibiathlete"
+  ]
+ },
+ {
+  "id": "sprinterrible",
+  "pays": "anatomia",
+  "lieu": "Le Dojo des Muscles",
+  "histoire": "Coureur du Dojo des Muscles, Sprinterrible va du départ à l'arrivée avant qu'on ait cligné des yeux. Il connaît le sprint, le marathon, l'endurance, l'échauffement, la récupération et les records du corps humain. Biceptor le trouve trop maigre ; Tendonnerre l'aide à s'étirer.",
+  "liens": [
+   "biceptor",
+   "tendonnerre"
+  ]
+ },
+ {
+  "id": "microbiotank",
+  "pays": "anatomia",
+  "lieu": "Le Palais des Organes",
+  "histoire": "Blindé pacifique du Palais des Organes, Microbiotank transporte des milliards de petits alliés. Il connaît le microbiote, les bonnes bactéries, l'intestin grêle, le côlon et le lien entre le ventre et la santé. Estomage lui envoie ses repas ; Levurion lui envoie ses ferments.",
+  "liens": [
+   "estomage",
+   "levurion"
+  ]
+ },
+ {
+  "id": "laryngoliath",
+  "pays": "anatomia",
+  "lieu": "Le Palais des Organes",
+  "histoire": "Géant du Palais des Organes, Laryngoliath fait trembler les murs quand il parle. Il connaît le larynx, les cordes vocales, la mue de la voix, la déglutition, le hoquet et les records de la voix humaine. Poumonarque lui donne son souffle ; Divaillante le trouve un peu bruyant.",
+  "liens": [
+   "poumonarque",
+   "divaillante"
+  ]
+ },
+ {
+  "id": "ambidextor",
+  "pays": "anatomia",
+  "lieu": "Le Palais des Organes",
+  "histoire": "Gladiateur du Palais des Organes, Ambidextor frappe aussi bien de la main gauche que de la droite. Il connaît les gauchers, les droitiers, les deux hémisphères du cerveau, la main préférée et les sportifs gauchers. Hémisphérinx règle ses deux moitiés ; Réflexorciste teste ses réflexes.",
+  "liens": [
+   "hemispherinx",
+   "reflexorciste"
+  ]
+ },
+ {
+  "id": "brocalibur",
+  "pays": "anatomia",
+  "lieu": "Le Palais des Organes",
+  "histoire": "Chevalier savant du Palais des Organes, Brocalibur a cartographié chaque région du cerveau. Il connaît Broca, Ramón y Cajal, les neurones, les aires du langage, l'électroencéphalogramme et l'IRM du cerveau. Neuronin lui doit son nom ; Hémisphérinx lui ouvre ses archives.",
+  "liens": [
+   "neuronin",
+   "hemispherinx"
+  ]
+ },
+ {
+  "id": "funambulancier",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Acrobate de Cardiopolis, Funambulancier marche sur un fil sans jamais tomber. Il connaît l'équilibre, l'oreille interne, le vertige, le mal des transports et les astronautes en apesanteur. Écholocataire partage son oreille ; Cinq-Sensei dit qu'il a un sixième sens.",
+  "liens": [
+   "echolocataire",
+   "cinq-sensei"
+  ]
+ },
+ {
+  "id": "sixieme-sensei",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Maître secret de Cardiopolis, Sixième-Sensei sent ce que les humains ne perçoivent pas. Il connaît l'écholocation des chauves-souris, le champ magnétique perçu par les oiseaux, la vision infrarouge des serpents et l'électricité des requins. Cinq-Sensei est son frère ; Tactilancier l'envie.",
+  "liens": [
+   "cinq-sensei",
+   "tactilancier"
+  ]
+ },
+ {
+  "id": "hospitalion",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Chef de service de Cardiopolis, Hospitalion rugit pour réveiller les urgences. Il connaît l'hôpital, les urgences, le SAMU, les métiers de la santé, infirmiers, aides-soignants, pharmaciens et sages-femmes. Brancardinal lui amène les blessés ; Antibiotitan prépare les remèdes.",
+  "liens": [
+   "antibiotitan"
+  ]
+ },
+ {
+  "id": "surgelame",
+  "pays": "anatomia",
+  "lieu": "Le Palais des Organes",
+  "histoire": "Escrimeur du Palais des Organes, Surgelame garde chaque aliment frais pendant des mois. Il connaît la conserve d'Appert, la pasteurisation, le froid, la congélation, le séchage, le sel et les dates de péremption. Glucidragon pille ses réserves ; Légumage lui confie ses légumes.",
+  "liens": [
+   "glucidragon",
+   "legumage"
+  ]
+ },
+ {
+  "id": "helicorsaire",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Enquêteur de Cardiopolis, Hélicorsaire retrouve n'importe qui grâce à un seul cheveu. Il connaît l'ADN, les empreintes génétiques, les tests de paternité, la police scientifique et les ancêtres retrouvés grâce aux gènes. Chromosamouraï lui lit l'ADN ; Policier-Polar l'appelle souvent.",
+  "liens": [
+   "chromosamourai",
+   "policier-polar"
+  ]
+ },
+ {
+  "id": "capitalpiniste",
+  "pays": "mappemondie",
+  "lieu": "La Route des Capitales",
+  "histoire": "Grimpeur de la Route des Capitales, Capitalpiniste veut tout savoir des capitales extrêmes. Il connaît la plus haute, La Paz, la plus froide, Oulan-Bator, la plus peuplée, la plus petite et la plus au nord. Hakapitale l'emmène au bout du monde ; Afrodecapitator lui montre Addis-Abeba.",
+  "liens": [
+   "hakapitale",
+   "afrodecapitator"
+  ]
  }
 ]
