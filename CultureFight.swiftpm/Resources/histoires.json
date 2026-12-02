@@ -5666,5 +5666,355 @@
    "museomage",
    "picassassin"
   ]
+ },
+ {
+  "id": "faussairon",
+  "pays": "palettia",
+  "lieu": "Le Grand Musée de Pinceaurence",
+  "histoire": "Baron douteux du Grand Musée de Pinceaurence, Faussairon a toujours un chef-d'œuvre à vendre. Il connaît le vol de la Joconde en 1911, les faussaires célèbres, les tableaux disparus et les enquêtes de l'art. Louvre-Boîte le surveille ; Trésorcier ne lui fait pas confiance.",
+  "liens": [
+   "louvre-boite",
+   "tresorcier"
+  ]
+ },
+ {
+  "id": "vitraillant",
+  "pays": "palettia",
+  "lieu": "La Vallée des Monuments",
+  "histoire": "Chevalier de la Vallée des Monuments, Vitraillant illumine chaque cathédrale où il entre. Il connaît les vitraux de Chartres, la Sainte-Chapelle, le verre soufflé, Murano, Lalique et l'art du verre. Gargouillard lui ouvre les cathédrales ; Mosaïkido assemble ses morceaux.",
+  "liens": [
+   "gargouillard",
+   "mosaikido"
+  ]
+ },
+ {
+  "id": "joailleopard",
+  "pays": "palettia",
+  "lieu": "Le Grand Musée de Pinceaurence",
+  "histoire": "Félin du Grand Musée de Pinceaurence, Joailléopard brille de mille feux. Il connaît l'orfèvrerie, les joyaux de la Couronne, les œufs de Fabergé, les bijoux anciens et le travail de l'or et de l'argent. Diamanticore lui fournit ses pierres ; Céraminja lui préfère l'argile.",
+  "liens": [
+   "diamanticore",
+   "ceraminja"
+  ]
+ },
+ {
+  "id": "madelame",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Lectrice infatigable d'Homéropolis, Madelame se souvient de tout ce qu'elle a lu. Elle connaît Proust, Camus, Colette, Saint-Exupéry, Marguerite Yourcenar, Marguerite Duras et les grands romans du XXe siècle. Hugolem lui prête ses classiques ; Policier-Polar lui préfère les énigmes.",
+  "liens": [
+   "hugolem",
+   "policier-polar"
+  ]
+ },
+ {
+  "id": "lyriquerrier",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Poète guerrier d'Homéropolis, Lyriquerrier combat le cœur sur la main. Il connaît Lamartine, Musset, Vigny, Victor Hugo poète, Marceline Desbordes-Valmore et la poésie romantique. Rimbaudxeur le trouve démodé ; Haïkuirassier trouve ses poèmes trop longs.",
+  "liens": [
+   "rimbaudxeur",
+   "haikuirassier"
+  ]
+ },
+ {
+  "id": "tragedragon",
+  "pays": "fabulie",
+  "lieu": "La Bibliothèque des Légendes",
+  "histoire": "Dragon tragique de la Bibliothèque des Légendes, Tragédragon finit chaque combat en cinq actes. Il connaît Racine, Corneille, Phèdre, Le Cid, la règle des trois unités et la tragédie grecque. Cyrano de Bretteurac lui répond en vers ; Molièrator le fait rire malgré lui.",
+  "liens": [
+   "cyrano-de-bretteurac",
+   "molierator"
+  ]
+ },
+ {
+  "id": "brigadier",
+  "pays": "fabulie",
+  "lieu": "La Bibliothèque des Légendes",
+  "histoire": "Régisseur de la Bibliothèque des Légendes, Brigadier frappe les trois coups avant chaque combat. Il connaît les métiers du théâtre, le souffleur, les coulisses, la Comédie-Française, le festival d'Avignon et les superstitions des comédiens. Shakespirate monte sur sa scène ; Molièrator en est la vedette.",
+  "liens": [
+   "shakespirate",
+   "molierator"
+  ]
+ },
+ {
+  "id": "sabrazade",
+  "pays": "fabulie",
+  "lieu": "La Bibliothèque des Légendes",
+  "histoire": "Conteuse de la Bibliothèque des Légendes, Sabrazade sauve sa vie chaque soir avec une nouvelle histoire. Elle connaît les Mille et Une Nuits, Shéhérazade, Sinbad, Ali Baba, la lampe merveilleuse et Antoine Galland. Fablieutenant l'écoute ; Ogrimm lui raconte ses contes en échange.",
+  "liens": [
+   "fablieutenant",
+   "ogrimm"
+  ]
+ },
+ {
+  "id": "pantouflame",
+  "pays": "fabulie",
+  "lieu": "La Bibliothèque des Légendes",
+  "histoire": "Héroïne de la Bibliothèque des Légendes, Pantouflame doit finir chaque combat avant minuit. Elle connaît Charles Perrault, Cendrillon, le Petit Poucet, Barbe bleue, le Chat botté, la Belle au bois dormant et leurs versions anciennes. Ogrimm compare ses versions ; Chaperougeoise l'accompagne.",
+  "liens": [
+   "ogrimm",
+   "chaperougeoise"
+  ]
+ },
+ {
+  "id": "prometheros",
+  "pays": "fabulie",
+  "lieu": "Le Mont des Dieux",
+  "histoire": "Titan rebelle du Mont des Dieux, Prométhéros a volé le feu pour l'offrir aux humains. Il connaît les Titans, Chaos, Gaïa, Ouranos, Cronos, Atlas, Prométhée et les récits grecs de la création. Centaurolympe se méfie de lui ; Cerberserker garde son ancienne prison.",
+  "liens": [
+   "centaurolympe",
+   "cerberserker"
+  ]
+ },
+ {
+  "id": "frenetique",
+  "pays": "fabulie",
+  "lieu": "Le Mont des Dieux",
+  "histoire": "Gardien du grand arbre au Mont des Dieux, Frênétique s'agite dès qu'on touche à ses racines. Il connaît Yggdrasil, les neuf mondes, Asgard, Midgard, les Nornes, l'écureuil messager et le serpent des racines. Thor-Ticolis grimpe dans ses branches ; Lokiwi lui joue des tours.",
+  "liens": [
+   "thor-ticolis",
+   "lokiwi"
+  ]
+ },
+ {
+  "id": "sagaillard",
+  "pays": "fabulie",
+  "lieu": "Le Mont des Dieux",
+  "histoire": "Conteur viking du Mont des Dieux, Sagaillard raconte les exploits de ses ancêtres au coin du feu. Il connaît les sagas islandaises, les Eddas, Snorri Sturluson, les runes et les récits des explorateurs vikings. Valhallebardier lui ouvre ses portes ; Thor-Ticolis aime ses histoires.",
+  "liens": [
+   "valhallebardier",
+   "thor-ticolis"
+  ]
+ },
+ {
+  "id": "anubarbare",
+  "pays": "fabulie",
+  "lieu": "Le Mont des Dieux",
+  "histoire": "Juge sévère du Mont des Dieux, Anubarbare pèse les cœurs sur sa balance. Il connaît les dieux égyptiens, Rê, Osiris, Isis, Horus, Anubis, Thot, le Livre des morts et la pesée du cœur. Scarabattant lui rend visite ; Totemplier le présente aux autres dieux.",
+  "liens": [
+   "scarabattant",
+   "totemplier"
+  ]
+ },
+ {
+  "id": "korriganne",
+  "pays": "fabulie",
+  "lieu": "Le Mont des Dieux",
+  "histoire": "Lutine du Mont des Dieux, Korriganne danse la nuit autour des menhirs. Elle connaît les mythes celtes, les druides, le gui, les korrigans, Brocéliande, Merlin, la fée Morgane et les légendes d'Irlande. Menhircule dresse ses pierres ; Chaperougeoise lui raconte les légendes de France.",
+  "liens": [
+   "menhircule",
+   "chaperougeoise"
+  ]
+ },
+ {
+  "id": "absurdien",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Gardien d'Homéropolis, Absurdien pousse son rocher en souriant. Il connaît l'existentialisme, Sartre, Simone de Beauvoir, Camus, le mythe de Sisyphe, Hannah Arendt et les philosophes du XXe siècle. Descartouche discute avec lui ; Stoïcien le trouve trop inquiet.",
+  "liens": [
+   "descartouche",
+   "stoicien"
+  ]
+ },
+ {
+  "id": "virgulator",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Gladiateur d'Homéropolis, Virgulator place chaque virgule au bon endroit. Il connaît la ponctuation, le point-virgule, les guillemets, les majuscules, la typographie et les signes oubliés. Accentaure veille sur ses accents ; Conjugladiateur relit ses phrases.",
+  "liens": [
+   "accentaure",
+   "conjugladiateur"
+  ]
+ },
+ {
+  "id": "calembourrin",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Colosse farceur d'Homéropolis, Calembourrin frappe avec des jeux de mots. Il connaît les calembours, les palindromes, les anagrammes, les virelangues, les mots-valises et les jeux de lettres. Proverbaron lui répond par un dicton ; Accentaure grince des dents.",
+  "liens": [
+   "proverbaron",
+   "accentaure"
+  ]
+ },
+ {
+  "id": "motcassin",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Voyageur d'Homéropolis, Motcassin rapporte des mots du monde entier. Il connaît les mots français venus de l'arabe, de l'anglais, de l'italien, du japonais et des langues amérindiennes, comme algèbre, week-end ou chocolat. Latinquisiteur le trouve étranger ; Argotier lui échange des mots.",
+  "liens": [
+   "latinquisiteur",
+   "argotier"
+  ]
+ },
+ {
+  "id": "puissantor",
+  "pays": "calculie",
+  "lieu": "L'Arène des Tables",
+  "histoire": "Champion de l'Arène des Tables, Puissantor devient plus fort à chaque puissance. Il connaît les carrés, les cubes, les puissances de 10, les racines carrées et les grands nombres en calcul mental. Multiplicator l'entraîne ; Infinitor lui montre où ça finit.",
+  "liens": [
+   "multiplicator",
+   "infinitor"
+  ]
+ },
+ {
+  "id": "spiralame",
+  "pays": "calculie",
+  "lieu": "La Bibliothèque infinie",
+  "histoire": "Escrimeuse de la Bibliothèque infinie, Spiralame enchaîne ses coups selon une suite parfaite. Elle connaît la suite de Fibonacci, les suites logiques, les spirales du tournesol et de la coquille d'escargot. Ninjalgèbre l'admire ; Polynômade cherche sa formule.",
+  "liens": [
+   "ninjalgebre",
+   "polynomade"
+  ]
+ },
+ {
+  "id": "symetrion",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Lion de Pythagopolis, Symétrion se reflète dans chaque miroir. Il connaît les symétries, les axes, les rotations, les pavages, les mosaïques de l'Alhambra et les flocons de neige. Équerrier trace ses axes ; Mosaïkido pose ses carreaux.",
+  "liens": [
+   "equerrier",
+   "mosaikido"
+  ]
+ },
+ {
+  "id": "phidelite",
+  "pays": "calculie",
+  "lieu": "Les Portes du Reste",
+  "histoire": "Chevalier des Portes du Reste, Phidélité ne trahit jamais une proportion. Il connaît le nombre d'or, π, e, la racine de 2, les nombres irrationnels et les nombres remarquables. Pi-Rate est son cousin ; Spiralame lui trouve partout de l'harmonie.",
+  "liens": [
+   "pi-rate",
+   "spiralame"
+  ]
+ },
+ {
+  "id": "de-sabreur",
+  "pays": "calculie",
+  "lieu": "L'Arène des Tables",
+  "histoire": "Sabreur de l'Arène des Tables, Dé-Sabreur tire au sort chaque attaque. Il connaît les dés, pile ou face, les chances de gagner, les combinaisons et les surprises du hasard. Aléatoréador lui lance les dés ; Paradoxard lui pose des énigmes.",
+  "liens": [
+   "aleatoreador",
+   "paradoxard"
+  ]
+ },
+ {
+  "id": "moyennageux",
+  "pays": "calculie",
+  "lieu": "L'Arène des Tables",
+  "histoire": "Chevalier de l'Arène des Tables, Moyennâgeux calcule la moyenne de tout. Il connaît la moyenne, la médiane, les pourcentages, les graphiques, les sondages et les pièges des statistiques. Pourcentinelle l'aide ; Aléatoréador lui fournit des données.",
+  "liens": [
+   "pourcentinelle",
+   "aleatoreador"
+  ]
+ },
+ {
+  "id": "theoremite",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Ermite de Pythagopolis, Théorémite cherche la démonstration de chaque énigme. Il connaît Pascal, Fermat, Descartes, Galois, Poincaré, Sophie Germain et les grands mathématiciens français. Euclidator le respecte ; Hypatiare discute avec lui toute la nuit.",
+  "liens": [
+   "euclidator",
+   "hypatiare"
+  ]
+ },
+ {
+  "id": "moulinator",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Gladiateur de Pythagopolis, Moulinator a vu naître les premières grandes inventions. Il connaît la roue, le moulin à eau, la boussole, le papier, l'horloge mécanique, les lunettes et la poudre. Eurêkatana est son élève ; Gutenbaron lui doit ses livres.",
+  "liens": [
+   "eurekatana",
+   "gutenbaron"
+  ]
+ },
+ {
+  "id": "cryptogarde",
+  "pays": "calculie",
+  "lieu": "La Bibliothèque infinie",
+  "histoire": "Gardien des secrets de la Bibliothèque infinie, Cryptogarde ne laisse passer aucun message en clair. Il connaît le code de César, la machine Enigma, Turing, les mots de passe et le chiffrement. Bitking lui confie ses clés ; Morsaire lui envoie des messages codés.",
+  "liens": [
+   "bitking",
+   "morsaire"
+  ]
+ },
+ {
+  "id": "pistonnier",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Pionnier des routes de Pythagopolis, Pistonnier a conduit les toutes premières voitures. Il connaît Cugnot, Benz, Ford, le moteur à explosion, les voitures électriques, les grandes courses et l'histoire de l'automobile. Locomotaure le trouve lent ; Paquebosse lui prête un quai.",
+  "liens": [
+   "locomotaure",
+   "paquebosse"
+  ]
+ },
+ {
+  "id": "pedalladin",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Paladin de Pythagopolis, Pédalladin ne descend jamais de selle. Il connaît la draisienne, le grand-bi, le vélo moderne, le Tour de France, la moto, la trottinette et les deux-roues. Locomotaure le double ; Pistonnier lui envie son souffle.",
+  "liens": [
+   "locomotaure",
+   "pistonnier"
+  ]
+ },
+ {
+  "id": "allosaure",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Dinosaure de Pythagopolis, Allôsaure décroche à la première sonnerie. Il connaît Graham Bell, Antonio Meucci, le téléphone fixe, les standardistes, le premier téléphone portable et les smartphones. Morsaire lui préfère le télégraphe ; Satellitesse relaie ses appels.",
+  "liens": [
+   "morsaire",
+   "satellitesse"
+  ]
+ },
+ {
+  "id": "fibrillant",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Chevalier lumineux de Pythagopolis, Fibrillant fait passer les messages à la vitesse de la lumière. Il connaît la fibre optique, les câbles sous-marins, le premier câble transatlantique et le réseau qui relie Internet. Internautile lui doit tout ; Satellitesse lui fait concurrence.",
+  "liens": [
+   "internautile",
+   "satellitesse"
+  ]
+ },
+ {
+  "id": "eruptor",
+  "pays": "geonie",
+  "lieu": "Le Pic Brasier",
+  "histoire": "Vétéran du Pic Brasier, Éruptor a survécu à toutes les grandes éruptions. Il connaît Pompéi, le Krakatoa, le Tambora, la montagne Pelée et le Saint Helens. Lavalanche suit ses coulées ; Vésuvampire lui raconte Pompéi.",
+  "liens": [
+   "lavalanche",
+   "vesuvampire"
+  ]
+ },
+ {
+  "id": "volcanaute",
+  "pays": "geonie",
+  "lieu": "Le Pic Brasier",
+  "histoire": "Explorateur du Pic Brasier, Volcanaute s'approche des cratères plus près que quiconque. Il connaît les volcanologues comme Haroun Tazieff et les Krafft, les sismographes et la prévision des éruptions. Golemagma le laisse approcher ; Geysergent lui prête son eau.",
+  "liens": [
+   "golemagma",
+   "geysergent"
+  ]
+ },
+ {
+  "id": "ancrageur",
+  "pays": "geonie",
+  "lieu": "La Faille de Sismonde",
+  "histoire": "Bâtisseur de la Faille de Sismonde, Ancrageur construit des tours qui dansent sans tomber. Il connaît les règles parasismiques, les séismes en France, ceux des Pyrénées et des Alpes, et les bâtiments qui résistent. Sismogre le met à l'épreuve ; Plaquebuster le respecte.",
+  "liens": [
+   "sismogre",
+   "plaquebuster"
+  ]
+ },
+ {
+  "id": "loirenard",
+  "pays": "geonie",
+  "lieu": "Le Delta des Mille Fleuves",
+  "histoire": "Batelier rusé du Delta des Mille Fleuves, Loirenard a remonté chaque rivière de France. Il connaît la Loire, la Seine, la Garonne, le Rhône, leurs affluents et les villes qu'ils traversent. Seinturion est son voisin ; Deltaurus l'attend à l'embouchure.",
+  "liens": [
+   "seinturion",
+   "deltaurus"
+  ]
  }
 ]

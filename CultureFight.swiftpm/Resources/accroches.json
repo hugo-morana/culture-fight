@@ -3993,5 +3993,250 @@
   "blagues": [
    "Avant-Gardien a exposé un bouclier cassé ; c'est devenu une œuvre d'art."
   ]
+ },
+ {
+  "id": "faussairon",
+  "accroche": "Il copie les chefs-d'œuvre à s'y méprendre : vols et faux.",
+  "blagues": [
+   "Faussairon a signé un tableau de son nom ; personne n'a cru que c'était lui."
+  ]
+ },
+ {
+  "id": "vitraillant",
+  "accroche": "Il brille de mille couleurs : vitraux et art du verre.",
+  "blagues": [
+   "Vitraillant ne passe jamais inaperçu : le soleil le traverse."
+  ]
+ },
+ {
+  "id": "joailleopard",
+  "accroche": "Ses taches sont des pierres précieuses : orfèvrerie et bijoux.",
+  "blagues": [
+   "Joailléopard ne change pas ses taches, il les fait sertir."
+  ]
+ },
+ {
+  "id": "madelame",
+  "accroche": "Elle croise le fer avec les grands romans du XXe siècle.",
+  "blagues": [
+   "Madelame trempe une madeleine dans son thé ; elle se souvient de tout."
+  ]
+ },
+ {
+  "id": "lyriquerrier",
+  "accroche": "Il soupire face au lac : poésie romantique.",
+  "blagues": [
+   "Lyriquerrier a demandé au temps de suspendre son vol ; le temps a refusé."
+  ]
+ },
+ {
+  "id": "tragedragon",
+  "accroche": "Il crache des alexandrins : tragédie classique.",
+  "blagues": [
+   "Tragédragon finit toujours ses pièces au cinquième acte, en larmes."
+  ]
+ },
+ {
+  "id": "brigadier",
+  "accroche": "Il frappe les trois coups : métiers du théâtre.",
+  "blagues": [
+   "Brigadier frappe les trois coups, puis trois de plus pour être sûr."
+  ]
+ },
+ {
+  "id": "sabrazade",
+  "accroche": "Elle raconte une histoire chaque nuit : les Mille et Une Nuits.",
+  "blagues": [
+   "Sabrazade a raconté mille et une histoires ; la mille-et-deuxième est en préparation."
+  ]
+ },
+ {
+  "id": "pantouflame",
+  "accroche": "Elle perd sa pantoufle de verre au combat : contes de Perrault.",
+  "blagues": [
+   "Pantouflame doit rentrer avant minuit ; elle se bat donc très vite."
+  ]
+ },
+ {
+  "id": "prometheros",
+  "accroche": "Il a volé le feu aux dieux : Titans et origines du monde.",
+  "blagues": [
+   "Prométhéros n'a jamais besoin d'allumettes."
+  ]
+ },
+ {
+  "id": "frenetique",
+  "accroche": "Il grimpe l'arbre-monde : Yggdrasil et les neuf mondes.",
+  "blagues": [
+   "Frênétique a visité les neuf mondes ; il cherche encore le dixième."
+  ]
+ },
+ {
+  "id": "sagaillard",
+  "accroche": "Il raconte les sagas autour du feu : récits vikings.",
+  "blagues": [
+   "Sagaillard raconte sa saga depuis trois jours ; il n'en est qu'au début."
+  ]
+ },
+ {
+  "id": "anubarbare",
+  "accroche": "Il pèse ton cœur contre une plume : mythologie égyptienne.",
+  "blagues": [
+   "Anubarbare pèse aussi les fruits au marché ; il est très juste."
+  ]
+ },
+ {
+  "id": "korriganne",
+  "accroche": "Elle danse autour des menhirs : mythologie celtique.",
+  "blagues": [
+   "Korriganne te fera danser toute la nuit si tu passes près de sa lande."
+  ]
+ },
+ {
+  "id": "absurdien",
+  "accroche": "Il pousse son rocher sans fin : existentialisme.",
+  "blagues": [
+   "Absurdien pousse son rocher en souriant ; il faut l'imaginer heureux."
+  ]
+ },
+ {
+  "id": "virgulator",
+  "accroche": "Il frappe au point-virgule : ponctuation et typographie.",
+  "blagues": [
+   "Virgulator ne finit jamais ses phrases sans un point ; d'exclamation."
+  ]
+ },
+ {
+  "id": "calembourrin",
+  "accroche": "Il assomme à coups de calembours : jeux de mots.",
+  "blagues": [
+   "Calembourrin dit que la ponctuation, c'est capital ; personne n'a ri."
+  ]
+ },
+ {
+  "id": "motcassin",
+  "accroche": "Il ramène des mots de chaque voyage : mots venus d'ailleurs.",
+  "blagues": [
+   "Motcassin a rapporté le mot « safari » ; il ne savait pas où le ranger."
+  ]
+ },
+ {
+  "id": "puissantor",
+  "accroche": "Il soulève des cubes de marbre : carrés et puissances.",
+  "blagues": [
+   "Puissantor fait ses pompes au carré : 1, 4, 9, 16…"
+  ]
+ },
+ {
+  "id": "spiralame",
+  "accroche": "Elle tourne en spirale : suites et Fibonacci.",
+  "blagues": [
+   "Spiralame compte les graines de tournesol pour s'endormir."
+  ]
+ },
+ {
+  "id": "symetrion",
+  "accroche": "Il est parfaitement symétrique : symétries et pavages.",
+  "blagues": [
+   "Symétrion se regarde dans le miroir ; il ne voit aucune différence."
+  ]
+ },
+ {
+  "id": "phidelite",
+  "accroche": "Fidèle au nombre d'or : nombres remarquables.",
+  "blagues": [
+   "Phidélité trouve le nombre d'or partout, même dans sa soupe."
+  ]
+ },
+ {
+  "id": "de-sabreur",
+  "accroche": "Il joue chaque coup aux dés : calcul des chances.",
+  "blagues": [
+   "Dé-Sabreur a fait six six de suite ; il a été soupçonné de tricher."
+  ]
+ },
+ {
+  "id": "moyennageux",
+  "accroche": "Il calcule la moyenne de chaque bataille : statistiques.",
+  "blagues": [
+   "Moyennâgeux a une note moyenne de dix sur vingt ; il en est fier."
+  ]
+ },
+ {
+  "id": "theoremite",
+  "accroche": "Il démontre en silence : mathématiciens français.",
+  "blagues": [
+   "Théorémite a trouvé une démonstration merveilleuse ; la marge était trop petite."
+  ]
+ },
+ {
+  "id": "moulinator",
+  "accroche": "Il fait tourner la roue de l'histoire : inventions anciennes.",
+  "blagues": [
+   "Moulinator fait tourner son bouclier comme une roue de moulin."
+  ]
+ },
+ {
+  "id": "cryptogarde",
+  "accroche": "Il garde les messages secrets : cryptographie.",
+  "blagues": [
+   "Cryptogarde a oublié son propre mot de passe."
+  ]
+ },
+ {
+  "id": "pistonnier",
+  "accroche": "Il fait vrombir les premiers moteurs : histoire de l'automobile.",
+  "blagues": [
+   "Pistonnier a fait le premier accident de voiture ; il dit que c'était un test."
+  ]
+ },
+ {
+  "id": "pedalladin",
+  "accroche": "Il pédale jusqu'au sommet des cols : vélo et deux-roues.",
+  "blagues": [
+   "Pédalladin ne descend jamais de vélo, même pour dormir."
+  ]
+ },
+ {
+  "id": "allosaure",
+  "accroche": "Il décroche avant la première sonnerie : téléphones.",
+  "blagues": [
+   "Allôsaure a de trop petits bras pour tenir son téléphone : il utilise le haut-parleur."
+  ]
+ },
+ {
+  "id": "fibrillant",
+  "accroche": "Il voyage à la vitesse de la lumière : fibre optique.",
+  "blagues": [
+   "Fibrillant traverse l'océan en une fraction de seconde, sans se mouiller."
+  ]
+ },
+ {
+  "id": "eruptor",
+  "accroche": "Il explose de colère comme un volcan : grandes éruptions.",
+  "blagues": [
+   "Éruptor se réveille tous les cent ans, de très mauvaise humeur."
+  ]
+ },
+ {
+  "id": "volcanaute",
+  "accroche": "Il écoute le cœur des volcans : volcanologues.",
+  "blagues": [
+   "Volcanaute fait griller ses saucisses sur la coulée."
+  ]
+ },
+ {
+  "id": "ancrageur",
+  "accroche": "Il bâtit des tours qui ne tremblent pas : parasismique.",
+  "blagues": [
+   "Ancrageur dort tranquille pendant les séismes : sa maison est sur ressorts."
+  ]
+ },
+ {
+  "id": "loirenard",
+  "accroche": "Il navigue sur tous les fleuves de France.",
+  "blagues": [
+   "Loirenard remonte la Loire à la rame ; il est arrivé à la source épuisé."
+  ]
  }
 ]
