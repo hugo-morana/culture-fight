@@ -5190,5 +5190,215 @@
   "blagues": [
    "Urbanobile ne se perd jamais : il a dessiné le plan."
   ]
+ },
+ {
+  "id": "racineur",
+  "accroche": "Il écoute la sagesse des peuples autochtones.",
+  "blagues": [
+   "Racineur parle aux arbres ; certains lui répondent."
+  ]
+ },
+ {
+  "id": "arvernier",
+  "accroche": "Il défend les volcans d'Auvergne et les Alpes.",
+  "blagues": [
+   "Arvernier a escaladé le puy de Dôme avant le petit déjeuner."
+  ]
+ },
+ {
+  "id": "insolitaire",
+  "accroche": "Il collectionne les records les plus étranges des pays.",
+  "blagues": [
+   "Insolitaire a trouvé un lac rose ; il cherche maintenant un lac à pois."
+  ]
+ },
+ {
+  "id": "marmitaine",
+  "accroche": "Elle commande les plats nationaux de chaque pays.",
+  "blagues": [
+   "Marmitaine goûte chaque plat deux fois : pour être sûre."
+  ]
+ },
+ {
+  "id": "mie-lord",
+  "accroche": "Il règne sur les pains, les céréales et le riz.",
+  "blagues": [
+   "Mie-Lord a un trône en baguettes ; il le grignote quand il s'ennuie."
+  ]
+ },
+ {
+  "id": "petanquistador",
+  "accroche": "Il tire ou il pointe : jeux et sports traditionnels.",
+  "blagues": [
+   "Pétanquistador mesure chaque boule au millimètre, avec sa règle de poche."
+  ]
+ },
+ {
+  "id": "domptaurochs",
+  "accroche": "Il a apprivoisé les premiers animaux : débuts de l'agriculture.",
+  "blagues": [
+   "Domptaurochs a voulu apprivoiser un aurochs ; c'est l'aurochs qui l'a apprivoisé."
+  ]
+ },
+ {
+  "id": "louxorcier",
+  "accroche": "Il connaît chaque colonne des temples d'Égypte.",
+  "blagues": [
+   "Louxorcier a compté les colonnes de Karnak ; il recommence chaque matin."
+  ]
+ },
+ {
+  "id": "nilomaitre",
+  "accroche": "Il mesure la crue du Nil : agriculture égyptienne.",
+  "blagues": [
+   "Nilomaître lit le niveau du fleuve comme d'autres lisent l'heure."
+  ]
+ },
+ {
+  "id": "agorateur",
+  "accroche": "Il parle à l'Assemblée d'Athènes : démocratie antique.",
+  "blagues": [
+   "Agorateur a parlé si longtemps que la clepsydre s'est vidée."
+  ]
+ },
+ {
+  "id": "massalion",
+  "accroche": "Il garde le port de Massalia : colonies grecques.",
+  "blagues": [
+   "Massalion est arrivé en bateau il y a 2 600 ans ; il n'est jamais reparti."
+  ]
+ },
+ {
+  "id": "aurigeant",
+  "accroche": "Il mène son char à quatre chevaux : jeux du cirque.",
+  "blagues": [
+   "Aurigeant prend le virage si serré que ses chevaux en ont le tournis."
+  ]
+ },
+ {
+  "id": "drakkaporal",
+  "accroche": "Il débarque en drakkar : vikings et Normandie.",
+  "blagues": [
+   "Drakkaporal n'a jamais porté de casque à cornes : c'est une légende."
+  ]
+ },
+ {
+  "id": "caravelion",
+  "accroche": "Il navigue vers les terres inconnues : grandes découvertes.",
+  "blagues": [
+   "Caravelion a cherché les Indes ; il a trouvé l'Amérique."
+  ]
+ },
+ {
+  "id": "gabelou",
+  "accroche": "Il compte chaque grain de sel : Ancien Régime et impôts.",
+  "blagues": [
+   "Gabelou taxe même le sel de tes larmes."
+  ]
+ },
+ {
+  "id": "bonnetier",
+  "accroche": "Il porte le bonnet phrygien : symboles de la République.",
+  "blagues": [
+   "Bonnetier chante La Marseillaise à chaque victoire, en entier."
+  ]
+ },
+ {
+  "id": "plumier",
+  "accroche": "Il apprend à lire à toute la France : école de Jules Ferry.",
+  "blagues": [
+   "Plumier corrige les fautes même sur les panneaux de la rue."
+  ]
+ },
+ {
+  "id": "bismarquis",
+  "accroche": "Il assemble les royaumes en un seul pays : unités allemande et italienne.",
+  "blagues": [
+   "Bismarquis a cousu une carte de l'Europe ; il manque encore quelques boutons."
+  ]
+ },
+ {
+  "id": "resistancier",
+  "accroche": "Il écoute Radio Londres en secret : Résistance et Libération.",
+  "blagues": [
+   "Résistancier comprend tous les messages codés, même « les sanglots longs des violons »."
+  ]
+ },
+ {
+  "id": "abstractus",
+  "accroche": "Il peint en carrés et en éclaboussures : art abstrait.",
+  "blagues": [
+   "Abstractus a peint un carré rouge ; il dit que c'est un coucher de soleil."
+  ]
+ },
+ {
+  "id": "ebenard",
+  "accroche": "Il taille les masques d'Afrique et d'Océanie.",
+  "blagues": [
+   "Ébènard a sculpté un masque si beau que Picasso l'a copié."
+  ]
+ },
+ {
+  "id": "vasquier",
+  "accroche": "Il fait jaillir l'eau des jardins : fontaines.",
+  "blagues": [
+   "Vasquier arrose ses adversaires avant le combat."
+  ]
+ },
+ {
+  "id": "chaumier",
+  "accroche": "Il porte sa maison sur son dos : habitats traditionnels.",
+  "blagues": [
+   "Chaumier construit un igloo en hiver et une case en été."
+  ]
+ },
+ {
+  "id": "palatin",
+  "accroche": "Il visite chaque palais royal du monde.",
+  "blagues": [
+   "Palatin a des clés pour cent palais ; il ne sait jamais laquelle ouvre quoi."
+  ]
+ },
+ {
+  "id": "saisonnet",
+  "accroche": "Il joue les quatre saisons au violon : grandes œuvres classiques.",
+  "blagues": [
+   "Saisonnet joue l'hiver en été pour se rafraîchir."
+  ]
+ },
+ {
+  "id": "cancanard",
+  "accroche": "Il danse le french cancan : opéra français et opérette.",
+  "blagues": [
+   "Cancanard lève la patte plus haut que tout le corps de ballet."
+  ]
+ },
+ {
+  "id": "cornemusard",
+  "accroche": "Il souffle dans tous les instruments du monde.",
+  "blagues": [
+   "Cornemusard joue de la cornemuse ; les voisins jouent des boules Quies."
+  ]
+ },
+ {
+  "id": "galopographe",
+  "accroche": "Il photographie le galop du cheval : chronophotographie.",
+  "blagues": [
+   "Galopographe a prouvé que le cheval quitte le sol ; le cheval le savait déjà."
+  ]
+ },
+ {
+  "id": "bruitagent",
+  "accroche": "Il fait le bruit des chevaux avec des noix de coco : bruitage.",
+  "blagues": [
+   "Bruitagent a imité un orage si bien qu'on a sorti les parapluies."
+  ]
+ },
+ {
+  "id": "cartelier",
+  "accroche": "Il connaît le plan de tous les musées de France.",
+  "blagues": [
+   "Cartelier ne se perd jamais au Louvre ; il a mis trois ans à en faire le tour."
+  ]
  }
 ]

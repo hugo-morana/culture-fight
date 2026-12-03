@@ -7370,5 +7370,302 @@
    "cyclopolis",
    "boulevardier"
   ]
+ },
+ {
+  "id": "racineur",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "histoire": "Gardien du Grand Atlas, Racineur protège les traditions des premiers habitants de chaque terre. Il connaît les Inuits, les Sámis, les Aborigènes d'Australie, les Maoris, les Amérindiens et leurs langues. Nomadator voyage avec lui ; Recensabre l'écoute.",
+  "liens": [
+   "nomadator",
+   "recensabre"
+  ]
+ },
+ {
+  "id": "arvernier",
+  "pays": "mappemondie",
+  "lieu": "La Province d'Hexagonie",
+  "histoire": "Montagnard de la Province d'Hexagonie, Arvernier règne sur le cœur de la France. Il connaît l'Auvergne, le Centre-Val de Loire, la Bourgogne, Rhône-Alpes, leurs départements, leurs volcans et leurs spécialités. Région-Air lui trace les frontières ; Cigognard est son voisin.",
+  "liens": [
+   "region-air",
+   "cigognard"
+  ]
+ },
+ {
+  "id": "insolitaire",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "histoire": "Ermite du Grand Atlas, Insolitaire collectionne les pays étranges. Il connaît les pays sans armée, le pays qui a deux capitales, celui où le soleil ne se couche pas en été et les records surprenants des pays. Enclavalier lui ouvre ses frontières ; Arpentueur mesure ses records.",
+  "liens": [
+   "enclavalier",
+   "arpentueur"
+  ]
+ },
+ {
+  "id": "marmitaine",
+  "pays": "mappemondie",
+  "lieu": "Le Marché des Monnaies",
+  "histoire": "Capitaine des cuisines du Marché des Monnaies, Marmitaine sert un plat national à chaque escale. Elle connaît le couscous, la paella, la feijoada, le borscht, la pizza, le pot-au-feu et les plats nationaux du monde. Chefalier l'admire ; Épicerbère assaisonne ses plats.",
+  "liens": [
+   "chefalier",
+   "epicerbere"
+  ]
+ },
+ {
+  "id": "mie-lord",
+  "pays": "mappemondie",
+  "lieu": "Le Marché des Monnaies",
+  "histoire": "Seigneur des fours du Marché des Monnaies, Mie-Lord connaît chaque pain de la planète. Il sait tout de la baguette, du pain pita, du naan, des tortillas, du riz, du blé, du maïs et des céréales du monde. Pâtissabre lui emprunte sa farine ; Levurion fait lever sa pâte.",
+  "liens": [
+   "patissabre",
+   "levurion"
+  ]
+ },
+ {
+  "id": "petanquistador",
+  "pays": "mappemondie",
+  "lieu": "Capitalia",
+  "histoire": "Champion des places de Capitalia, Pétanquistador ne rate jamais le bouchon. Il connaît la pétanque, le sumo, la lutte bretonne, le polo, la pelote basque, le hurling et les jeux traditionnels du monde. Olympiade lui demande d'entrer aux Jeux ; Carnavaleureux joue avec lui.",
+  "liens": [
+   "olympiade",
+   "carnavaleureux"
+  ]
+ },
+ {
+  "id": "domptaurochs",
+  "pays": "chronie",
+  "lieu": "Le Quartier antique",
+  "histoire": "Dompteur du Quartier antique, Domptaurochs a été le premier à garder des bêtes près de sa maison. Il connaît la domestication du chien, des moutons et des vaches, les premiers champs de blé, le Croissant fertile et les premiers villages. Menhircule cultive avec lui ; Néandertalion chassait encore.",
+  "liens": [
+   "menhircule",
+   "neandertalion"
+  ]
+ },
+ {
+  "id": "louxorcier",
+  "pays": "chronie",
+  "lieu": "Le Quartier antique",
+  "histoire": "Gardien des temples du Quartier antique, Louxorcier connaît chaque colonne de Karnak. Il sait tout de Louxor, Karnak, Abou Simbel, Philae, Deir el-Bahari et du sauvetage des temples de Nubie. Pyramidator a bâti à côté ; Scribouillard grave ses murs.",
+  "liens": [
+   "pyramidator",
+   "scribouillard"
+  ]
+ },
+ {
+  "id": "nilomaitre",
+  "pays": "chronie",
+  "lieu": "Le Quartier antique",
+  "histoire": "Sage du Quartier antique, Nilomaître mesure chaque année la crue du Nil. Il connaît la crue, le limon fertile, le nilomètre, le chadouf, le calendrier égyptien et la vie des paysans d'Égypte. Gangester lui parle des autres fleuves ; Scarabattant travaille ses champs.",
+  "liens": [
+   "gangester",
+   "scarabattant"
+  ]
+ },
+ {
+  "id": "agorateur",
+  "pays": "chronie",
+  "lieu": "Le Quartier antique",
+  "histoire": "Tribun du Quartier antique, Agorateur convainc l'assemblée en un seul discours. Il connaît la démocratie athénienne, Clisthène, Périclès, l'ecclésia, l'ostracisme, l'agora et qui avait le droit de voter. Parthénombre l'écoute ; Platonnerre le critique.",
+  "liens": [
+   "parthenombre",
+   "platonnerre"
+  ]
+ },
+ {
+  "id": "massalion",
+  "pays": "chronie",
+  "lieu": "Le Quartier antique",
+  "histoire": "Navigateur du Quartier antique, Massalion a fondé des villes tout autour de la Méditerranée. Il connaît les colonies grecques, Massalia devenue Marseille, Nice, Antibes, la Grande-Grèce et les Phocéens. Trirèmeur rame avec lui ; Lutécien l'accueille à Marseille.",
+  "liens": [
+   "triremeur",
+   "lutecien"
+  ]
+ },
+ {
+  "id": "aurigeant",
+  "pays": "chronie",
+  "lieu": "Le Quartier antique",
+  "histoire": "Champion du Quartier antique, Aurigeant fait sept tours de piste sans jamais tomber. Il connaît le Colisée, le Circus Maximus, les gladiateurs, les rétiaires, les courses de chars et « du pain et des jeux ». Néronin le regarde ; Légionel parie sur lui.",
+  "liens": [
+   "neronin"
+  ]
+ },
+ {
+  "id": "drakkaporal",
+  "pays": "chronie",
+  "lieu": "La Citadelle médiévale",
+  "histoire": "Navigateur redouté de la Citadelle médiévale, Drakkaporal remonte les fleuves sur son drakkar. Il connaît les Vikings, le siège de Paris, Rollon, la Normandie, Leif Erikson et le casque viking sans cornes. Sagaillard raconte ses exploits ; Donjonnier ferme ses portes.",
+  "liens": [
+   "sagaillard",
+   "donjonnier"
+  ]
+ },
+ {
+  "id": "caravelion",
+  "pays": "chronie",
+  "lieu": "Le Palais des Temps modernes",
+  "histoire": "Navigateur du Palais des Temps modernes, Caravelion sait trouver sa route sans carte. Il connaît la caravelle, la boussole, l'astrolabe, le quadrant, la latitude, Henri le Navigateur et l'école de Sagres. Magellame lui emprunte son navire ; Boussolat sa boussole.",
+  "liens": [
+   "magellame",
+   "boussolat"
+  ]
+ },
+ {
+  "id": "gabelou",
+  "pays": "chronie",
+  "lieu": "Le Palais des Temps modernes",
+  "histoire": "Collecteur redouté du Palais des Temps modernes, Gabelou taxe même le sel. Il connaît la gabelle, la taille, la dîme, les trois ordres, les privilèges, les cahiers de doléances et les impôts de l'Ancien Régime. Bourbonze l'envoie ; Sans-Culottier le chasse.",
+  "liens": [
+   "bourbonze",
+   "sans-culottier"
+  ]
+ },
+ {
+  "id": "bonnetier",
+  "pays": "chronie",
+  "lieu": "Le Palais des Temps modernes",
+  "histoire": "Militant du Palais des Temps modernes, Bonnetier distribue des bonnets phrygiens. Il connaît Marianne, la devise « Liberté, Égalité, Fraternité », le drapeau tricolore, La Marseillaise, le 14 Juillet et le coq gaulois. Grenadéclaration est son ami ; Hymnotaure chante avec lui.",
+  "liens": [
+   "grenadeclaration",
+   "hymnotaure"
+  ]
+ },
+ {
+  "id": "plumier",
+  "pays": "chronie",
+  "lieu": "Le Quartier contemporain",
+  "histoire": "Maître d'école du Quartier contemporain, Plumier fait la dictée à toute la République. Il connaît la IIIe République, Jules Ferry, l'école gratuite, laïque et obligatoire, le certificat d'études et les hussards noirs. Belle-Époquetaire l'applaudit ; Conjugladiateur corrige ses copies.",
+  "liens": [
+   "belle-epoquetaire",
+   "conjugladiateur"
+  ]
+ },
+ {
+  "id": "bismarquis",
+  "pays": "chronie",
+  "lieu": "Le Palais des Temps modernes",
+  "histoire": "Stratège du Palais des Temps modernes, Bismarquis a vu naître deux nouveaux pays. Il connaît Bismarck, l'unité allemande, la guerre de 1870, Garibaldi, l'unité italienne et le Risorgimento. Boulevardier l'a combattu ; Poilutteur connaît la suite.",
+  "liens": [
+   "boulevardier",
+   "poilutteur"
+  ]
+ },
+ {
+  "id": "resistancier",
+  "pays": "chronie",
+  "lieu": "Le Quartier contemporain",
+  "histoire": "Combattant de l'ombre du Quartier contemporain, Résistancier transmet des messages secrets à la radio. Il connaît la Résistance, Jean Moulin, l'appel du 18 Juin, les maquis, le Débarquement et la Libération de Paris. Poilutteur est son aîné ; Présidentaïkido lui doit beaucoup.",
+  "liens": [
+   "poilutteur",
+   "presidentaikido"
+  ]
+ },
+ {
+  "id": "abstractus",
+  "pays": "palettia",
+  "lieu": "La Galerie des Maîtres",
+  "histoire": "Centurion de la Galerie des Maîtres, Abstractus ne peint jamais ce qu'il voit. Il connaît Kandinsky, Mondrian, Malevitch, Pollock, Soulages, Sonia Delaunay et l'art abstrait. Picassassin l'a précédé ; Aquarellame mélange ses couleurs.",
+  "liens": [
+   "picassassin",
+   "aquarellame"
+  ]
+ },
+ {
+  "id": "ebenard",
+  "pays": "palettia",
+  "lieu": "La Galerie des Maîtres",
+  "histoire": "Sculpteur de la Galerie des Maîtres, Ébènard fait naître des visages dans le bois. Il connaît les masques d'Afrique, l'art du Bénin, les bronzes d'Ifé, les sculptures d'Océanie et leur influence sur Picasso. Ciselator l'admire ; Picassassin lui doit beaucoup.",
+  "liens": [
+   "ciselator",
+   "picassassin"
+  ]
+ },
+ {
+  "id": "vasquier",
+  "pays": "palettia",
+  "lieu": "La Vallée des Monuments",
+  "histoire": "Sculpteur des jardins de la Vallée des Monuments, Vasquier fait danser l'eau. Il connaît la fontaine de Trevi, les fontaines de Versailles, la fontaine Stravinsky, les jardins à la française et les jeux d'eau. Castelame l'invite ; Versaillard admire ses bassins.",
+  "liens": [
+   "castelame",
+   "versaillard"
+  ]
+ },
+ {
+  "id": "chaumier",
+  "pays": "palettia",
+  "lieu": "La Vallée des Monuments",
+  "histoire": "Bâtisseur de la Vallée des Monuments, Chaumier construit avec ce qu'il trouve. Il connaît la chaumière, l'igloo, la yourte, le tipi, la case, la maison sur pilotis et la maison à colombages. Gratte-Sabre le trouve petit ; Nomadator emporte sa yourte.",
+  "liens": [
+   "gratte-sabre",
+   "nomadator"
+  ]
+ },
+ {
+  "id": "palatin",
+  "pays": "palettia",
+  "lieu": "La Vallée des Monuments",
+  "histoire": "Gouverneur des palais de la Vallée des Monuments, Palatin a dormi dans chaque château royal. Il connaît Versailles, la Cité interdite, l'Alhambra, Schönbrunn, Buckingham, le palais de Topkapi et le Kremlin. Versaillard lui montre la galerie des Glaces ; Castelame l'accompagne.",
+  "liens": [
+   "versaillard",
+   "castelame"
+  ]
+ },
+ {
+  "id": "saisonnet",
+  "pays": "palettia",
+  "lieu": "L'Opéra de Pinceaurence",
+  "histoire": "Barde de l'Opéra de Pinceaurence, Saisonnet raconte l'histoire derrière chaque chef-d'œuvre. Il connaît Les Quatre Saisons, la Neuvième Symphonie, la Lettre à Élise, le Boléro, le Requiem et l'histoire des œuvres célèbres. Mozartilleur lui confie ses secrets ; Symphonaute les dirige.",
+  "liens": [
+   "mozartilleur",
+   "symphonaute"
+  ]
+ },
+ {
+  "id": "cancanard",
+  "pays": "palettia",
+  "lieu": "L'Opéra de Pinceaurence",
+  "histoire": "Vedette de l'Opéra de Pinceaurence, Cancanard lève la patte plus haut que tout le monde. Il connaît Carmen, Offenbach, l'opérette, Gounod, Massenet, l'Opéra-Comique et le french cancan. Ténorc chante avec lui ; Divaillante le trouve trop léger.",
+  "liens": [
+   "tenorc",
+   "divaillante"
+  ]
+ },
+ {
+  "id": "cornemusard",
+  "pays": "palettia",
+  "lieu": "L'Opéra de Pinceaurence",
+  "histoire": "Musicien voyageur de l'Opéra de Pinceaurence, Cornemusard joue un instrument de chaque pays. Il connaît la cornemuse, le didgeridoo, le sitar, le balafon, la kora, la flûte de Pan et le biniou breton. Percussionnaire lui donne le rythme ; Bretonnerre joue du biniou avec lui.",
+  "liens": [
+   "percussionnaire",
+   "bretonnerre"
+  ]
+ },
+ {
+  "id": "galopographe",
+  "pays": "palettia",
+  "lieu": "Le Grand Musée de Pinceaurence",
+  "histoire": "Cavalier du Grand Musée de Pinceaurence, Galopographe a prouvé qu'un cheval au galop décolle les quatre sabots. Il connaît Muybridge, Étienne-Jules Marey, la chronophotographie, la photo ultra-rapide et les débuts du cinéma. Muetadore lui doit ses films ; Polaroïdeur règle sa vitesse.",
+  "liens": [
+   "polaroideur"
+  ]
+ },
+ {
+  "id": "bruitagent",
+  "pays": "palettia",
+  "lieu": "Pinceaurence",
+  "histoire": "Agent discret des studios de Pinceaurence, Bruitagent fait galoper des chevaux avec des noix de coco. Il connaît le bruitage, la musique de film, les grands compositeurs de cinéma, le doublage et le son au cinéma. Réalisabre l'appelle ; Muetadore se passe de lui.",
+  "liens": [
+   "realisabre"
+  ]
+ },
+ {
+  "id": "cartelier",
+  "pays": "palettia",
+  "lieu": "Le Grand Musée de Pinceaurence",
+  "histoire": "Chevalier du Grand Musée de Pinceaurence, Cartelier lit chaque étiquette à voix haute. Il connaît le Louvre, Orsay, le Centre Pompidou, le musée du quai Branly, le Mucem, le Louvre-Lens et les musées de France. Louvre-Boîte est son voisin ; Muséomage l'invite.",
+  "liens": [
+   "louvre-boite",
+   "museomage"
+  ]
  }
 ]
