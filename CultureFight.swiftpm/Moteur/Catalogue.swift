@@ -98,7 +98,12 @@ enum Catalogue {
     /// Les combattants jouables, avec les stats de base de leur profil (Tank, Équilibré, Canon de verre).
     static let prototype: [ModeleCombattant] = bruts.map(ProfilStats.appliquer)
 
-    private static let bruts: [ModeleCombattant] = [
+    private static let bruts: [ModeleCombattant] = {
+        let lots: [[ModeleCombattant]] = [lot1(), lot2(), lot3(), lot4(), lot5(), lot6(), lot7(), lot8(), lot9(), lot10(), lot11(), lot12(), lot13(), recents]
+        return lots.flatMap { $0 }
+    }()
+    private static func lot1() -> [ModeleCombattant] {
+        [
         ModeleCombattant(
             id: "multiplicator", nom: "Multiplicator", style: "Gladiateur", familleStyle: .guerriersLourds,
             specialite: multiplications, rarete: .rare,
@@ -173,7 +178,6 @@ enum Catalogue {
             apparence: "Vieux sorcier à longue barbe blanche en robe bleu nuit brodée de « in », « mi » et « lb », chapeau en verre doseur et bâton orné d'une balance.",
             questions: "Conversions d'unités : longueurs, masses, volumes et durées (km, kg, L, h…).",
             generateur: GenerateurConversions(specialite: conversions)),
-
         // Combattants à fiche (illustrations fournies)
         aFiche(id: "orquebusier", nom: "Orquebusier", style: "Arquebusier", familleStyle: .tireurs,
                specialite: "Cétacés", famille: "Mammifères", domaine: "Vivant", fiche: "cetaces",
@@ -381,6 +385,10 @@ enum Catalogue {
                specialite: "Présidents de la République", famille: "XXe siècle", domaine: "Histoire", fiche: "presidents-republique",
                apparence: "Maître d'aïkido en hakama noir, veste de costume et cravate, écharpe tricolore en ceinture, pupitre « RF » sous le bras.",
                questions: "Présidents de la République, de la IIIe à la Ve : ordre, mandats, élections et faits marquants."),
+        ]
+    }
+    private static func lot2() -> [ModeleCombattant] {
+        [
         aFiche(id: "matignator", nom: "Matignator", style: "Gladiateur", familleStyle: .guerriersLourds,
                specialite: "Gouvernements de la Ve République", famille: "XXe siècle", domaine: "Histoire", fiche: "gouvernements-ve",
                apparence: "Gladiateur en habit brodé « PM », casque à plumet tricolore, filet tissé de textes de loi et trident doré, projets de loi sous le bras.",
@@ -634,6 +642,10 @@ enum Catalogue {
                specialite: "Lentilles et optique", famille: "Lumière et ondes", domaine: "Matière", fiche: "lentilles-optique",
                apparence: "Loup-garou à lunettes rondes et gilet de savant, qui observe à travers une grande loupe, entouré de lentilles, de télescopes et de fioles.",
                questions: "Lentilles et optique : loupe, foyer, réfraction, miroirs, lunettes de vue, microscope et télescope."),
+        ]
+    }
+    private static func lot3() -> [ModeleCombattant] {
+        [
         // Vague 6 (outils/vague6)
         aFiche(id: "decibarbare", nom: "Décibarbare", style: "Barbare", familleStyle: .guerriersLourds,
                specialite: "Son et acoustique", famille: "Lumière et ondes", domaine: "Matière", fiche: "son-acoustique",
@@ -877,6 +889,10 @@ enum Catalogue {
                specialite: "Neptune", famille: "Système solaire", domaine: "Univers", fiche: "neptune",
                apparence: "Rétiaire musclé à l'épaulière ornée d'un coquillage, qui lance un filet constellé d'étoiles, un trident doré à la main, devant une Neptune d'un bleu profond.",
                questions: "Neptune : découverte par le calcul, vents records, Triton, Grande Tache sombre et anneaux."),
+        ]
+    }
+    private static func lot4() -> [ModeleCombattant] {
+        [
         aFiche(id: "lunarcher", nom: "Lunarcher", style: "Archer", familleStyle: .tireurs,
                specialite: "Lunes du système solaire", famille: "Lunes et petits corps", domaine: "Univers", fiche: "lunes-systeme-solaire",
                apparence: "Archère aux cheveux argentés et à l'armure d'argent, qui bande un arc en croissant de lune criblé de cratères. Sa cape grise porte les noms Io, Titan et Phobos.",
@@ -1118,6 +1134,10 @@ enum Catalogue {
                specialite: "Astronautes célèbres", famille: "Astronautes", domaine: "Univers", fiche: "astronautes-celebres",
                apparence: "Catcheur masqué au masque argenté étoilé, combinaison spatiale aux manches arrachées et cape orange, ceinture de champion en forme de station spatiale, qui bondit au-dessus de la Terre.",
                questions: "Les astronautes célèbres : Armstrong, Aldrin, Collins, Lovell, Poliakov, Hadfield, Scott Kelly, Peggy Whitson, leurs missions et records."),
+        ]
+    }
+    private static func lot5() -> [ModeleCombattant] {
+        [
         aFiche(id: "gagarinja", nom: "Gagarinja", style: "Ninja", familleStyle: .ombres,
                specialite: "Premiers humains dans l'espace", famille: "Astronautes", domaine: "Univers", fiche: "premiers-humains-espace",
                apparence: "Ninja en combinaison orange marquée CCCP, casque à visière et masque noir, qui se glisse en apesanteur dans une vieille capsule à hublot.",
@@ -1362,6 +1382,10 @@ enum Catalogue {
                specialite: "XIXe siècle et Belle Époque", famille: "XIXe siècle", domaine: "Histoire", fiche: "xixe-belle-epoque",
                apparence: "Mousquetaire en haut-de-forme et redingote brodée, moustache cirée, rapière dont la garde est une tour Eiffel. Une locomotive à vapeur fume derrière lui.",
                questions: "Le XIXe siècle et la Belle Époque : inventions, expositions universelles, grands événements et vie quotidienne."),
+        ]
+    }
+    private static func lot6() -> [ModeleCombattant] {
+        [
         aFiche(id: "cleopatronne", nom: "Cléopâtronne", style: "Reine guerrière", familleStyle: .guerriersLourds,
                specialite: "Pharaons et reines d'Égypte", famille: "Égypte ancienne", domaine: "Histoire", fiche: "pharaons-reines",
                apparence: "Reine guerrière au khôl appuyé et à la coiffe de cobra doré, robe de lin plissé et collier de turquoises. Elle tient un khépesh et un sceptre en crochet, un guépard à ses pieds.",
@@ -1604,6 +1628,10 @@ enum Catalogue {
                specialite: "Chaînes de montagnes du monde", famille: "Montagnes", domaine: "Terre", fiche: "chaines-montagnes",
                apparence: "Yakuza aux lunettes de glacier et au chignon, doudoune rouge à col de fourrure ouverte sur un torse tatoué de montagnes. Il brandit un sabre de glace devant les sommets enneigés et les drapeaux de prière.",
                questions: "Les chaînes de montagnes du monde : Himalaya, Andes, Alpes, Rocheuses… formation, âge, longueur et sommets."),
+        ]
+    }
+    private static func lot7() -> [ModeleCombattant] {
+        [
         aFiche(id: "atolladin", nom: "Atolladin", style: "Paladine", familleStyle: .chevaliers,
                specialite: "Atolls et îles coralliennes", famille: "Îles", domaine: "Terre", fiche: "atolls-coraux",
                apparence: "Paladine en armure de corail rose et de coquillages, fleur d'hibiscus au casque, trident à la main. Son bouclier rond représente un atoll et son lagon turquoise.",
@@ -1846,6 +1874,10 @@ enum Catalogue {
                specialite: "Conifères et forêts du Nord", famille: "Arbres", domaine: "Vivant", fiche: "coniferes-taiga",
                apparence: "Inquisiteur à la robe vert sombre en aiguilles de pin, capuche en forme de cône, crosse en branche de mélèze couverte de neige.",
                questions: "Les conifères et les forêts du Nord : pins, sapins, épicéas, mélèzes, résine, pommes de pin et forêt boréale."),
+        ]
+    }
+    private static func lot8() -> [ModeleCombattant] {
+        [
         aFiche(id: "cactussassin", nom: "Cactussassin", style: "Assassin", familleStyle: .ombres,
                specialite: "Cactus et plantes du désert", famille: "Fleurs et plantes", domaine: "Vivant", fiche: "cactus-plantes-desert",
                apparence: "Assassin vert couvert d'épines, chapeau à large bord en forme de fleur de cactus, dagues en aiguilles.",
@@ -2087,6 +2119,10 @@ enum Catalogue {
                specialite: "Fractions, pourcentages et proportions", famille: "Calcul mental", domaine: "Maths et techniques", fiche: "fractions-pourcentages-et-proportions",
                apparence: "Missionnaire à la robe découpée en parts de tarte colorées, crosse en forme de barre de fraction.",
                questions: "Fractions, pourcentages et proportions : les fractions, les pourcentages, les proportions, les règles de trois et les astuces de calcul."),
+        ]
+    }
+    private static func lot9() -> [ModeleCombattant] {
+        [
         aFiche(id: "inconnuel", nom: "Inconnuel", style: "Duelliste masqué", familleStyle: .bretteurs,
                specialite: "Équations du quotidien et problèmes", famille: "Algèbre", domaine: "Maths et techniques", fiche: "equations-du-quotidien-et-problemes",
                apparence: "Duelliste au masque noir marqué d'un grand x, cape couverte d'équations, rapière en forme de signe égal.",
@@ -2329,6 +2365,10 @@ enum Catalogue {
                specialite: "Gaule et Gaule romaine", famille: "Rome antique", domaine: "Histoire", fiche: "gaule-et-gaule-romaine",
                apparence: "Guerrier gaulois aux longues moustaches, torque d'or, épée longue et bouclier ovale peint, toge romaine pliée sur l'épaule.",
                questions: "Gaule et Gaule romaine : les Gaulois, Vercingétorix, Alésia, Gergovie, la Gaule romaine et ses villes."),
+        ]
+    }
+    private static func lot10() -> [ModeleCombattant] {
+        [
         aFiche(id: "donjonnier", nom: "Donjonnier", style: "Châtelain guerrier", familleStyle: .chevaliers,
                specialite: "Châteaux forts et chevalerie", famille: "Moyen Âge", domaine: "Histoire", fiche: "chateaux-forts-et-chevalerie",
                apparence: "Châtelain guerrier dont l'armure dessine les créneaux d'un donjon, trousseau de grosses clés, bouclier en forme de pont-levis.",
@@ -2571,6 +2611,10 @@ enum Catalogue {
                specialite: "Ours et animaux polaires", famille: "Mammifères", domaine: "Vivant", fiche: "ours-et-animaux-polaires",
                apparence: "Ours blanc berserker en armure de glace, hache double, peau épaisse couverte de givre, griffes immenses.",
                questions: "Ours et animaux polaires : les ours, l'ours polaire, le grizzly, le phoque, le morse, le renard arctique et la vie au pôle."),
+        ]
+    }
+    private static func lot11() -> [ModeleCombattant] {
+        [
         aFiche(id: "zebrigand", nom: "Zébrigand", style: "Brigand", familleStyle: .ombres,
                specialite: "Animaux de la savane", famille: "Mammifères", domaine: "Vivant", fiche: "animaux-de-la-savane",
                apparence: "Zèbre brigand au foulard rayé, cimeterre courbe, bottes de cuir et besace pleine d'herbes de savane.",
@@ -2813,6 +2857,10 @@ enum Catalogue {
                specialite: "Romans de science-fiction", famille: "Romans", domaine: "Lettres et mythes", fiche: "romans-de-science-fiction",
                apparence: "Missionnaire en combinaison spatiale rétro, casque rond en verre, pistolet à rayons transformé en plume, livres qui flottent autour de lui.",
                questions: "Romans de science-fiction : H. G. Wells, Barjavel, Asimov, Huxley, Orwell, Ray Bradbury et les grands romans d'anticipation."),
+        ]
+    }
+    private static func lot12() -> [ModeleCombattant] {
+        [
         aFiche(id: "marque-pageot", nom: "Marque-Pageot", style: "Page", familleStyle: .bretteurs,
                specialite: "Littérature jeunesse", famille: "Romans", domaine: "Lettres et mythes", fiche: "litterature-jeunesse",
                apparence: "Jeune page en livrée colorée, épée en forme de marque-page, sac rempli de livres illustrés.",
@@ -3054,6 +3102,10 @@ enum Catalogue {
                specialite: "Grands médicaments et leurs découvertes", famille: "Grands médecins", domaine: "Corps humain", fiche: "grands-medicaments",
                apparence: "Magicien en blouse verte, chapeau pointu orné d'une croix de pharmacie, baguette qui fait apparaître des pilules.",
                questions: "Grands médicaments et leurs découvertes : l'aspirine tirée du saule, la pénicilline de Fleming, l'insuline, la morphine et l'histoire des médicaments."),
+        ]
+    }
+    private static func lot13() -> [ModeleCombattant] {
+        [
         aFiche(id: "touristador", nom: "Touristador", style: "Matador", familleStyle: .bretteurs,
                specialite: "Capitales et leurs monuments", famille: "Capitales", domaine: "Pays et cultures", fiche: "capitales-monuments",
                apparence: "Matador à l'habit brodé de monuments, appareil photo autour du cou, cape rouge couverte de cartes postales.",
@@ -3199,5 +3251,8 @@ enum Catalogue {
                specialite: "Musées de France", famille: "Musées et chefs-d'œuvre", domaine: "Arts", fiche: "musees-de-france",
                apparence: "Chevalier à l'armure couverte de petites étiquettes de musée, plan de visite en guise de bouclier, audioguide à l'oreille.",
                questions: "Musées de France : le Louvre, Orsay, le Centre Pompidou, le musée du quai Branly, le Mucem, le Louvre-Lens et les musées de France."),
+        ]
+    }
+    private static let recents: [ModeleCombattant] = [
     ]
 }
