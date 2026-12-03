@@ -88,6 +88,7 @@ def main():
                               "histoire": c["histoire"], "liens": c["liens"]})
     json.dump(histoires, open(chemin, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"{len(COMBATTANTS)} combattants ajoutés au jeu.")
+    os.system(f"python3 {os.path.join(os.path.dirname(ICI), 'decouper_catalogue.py')}")
 
 
 if __name__ == "__main__":
