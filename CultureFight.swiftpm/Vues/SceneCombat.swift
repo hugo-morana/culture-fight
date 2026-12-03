@@ -546,40 +546,56 @@ private struct ImpactScene: View {
 
     var body: some View {
         Canvas { ctx, taille in
-            guard t >= 0, t < 0.9 else { return }
-            let c = CGPoint(x: taille.width / 2, y: taille.height / 2)
-            let p = Courbe.sortie(Courbe.p(t, 0, 0.5))
-            // Onde de choc.
-            for (i, retard) in [0.0, 0.08].enumerated() {
-                let q = Courbe.sortie(Courbe.p(t, retard, retard + 0.5))
-                let r = 20 + 150 * q
-                let anneau = Path(ellipseIn: CGRect(x: c.x - r, y: c.y - r * 0.8, width: 2 * r, height: 1.6 * r))
-                ctx.stroke(anneau, with: .color((i == 0 ? couleur : .white).opacity(0.9 * (1 - q))), lineWidth: 6 * (1 - q) + 1)
-            }
-            // Rayons.
-            for i in 0..<14 {
-                let angle = Double(i) / 14 * 2 * .pi + 0.3
-                let debut = 18 + 40 * p, longueur = 30 + 70 * p
-                var rayon = Path()
-                rayon.move(to: CGPoint(x: c.x + cos(angle) * debut, y: c.y + sin(angle) * debut))
-                rayon.addLine(to: CGPoint(x: c.x + cos(angle) * (debut + longueur), y: c.y + sin(angle) * (debut + longueur)))
-                ctx.stroke(rayon, with: .color(couleur.opacity(1 - Courbe.p(t, 0.05, 0.45))), lineWidth: i % 2 == 0 ? 4 : 2)
-            }
-            // Étincelles qui retombent.
-            for i in 0..<22 {
-                let graine = Double(i) * 12.9898
-                let angle = (sin(graine) * 0.5 + 0.5) * 2 * .pi
-                let vitesse = 160 + 220 * (cos(graine * 1.3) * 0.5 + 0.5)
-                let x = c.x + cos(angle) * vitesse * t
-                let y = c.y + sin(angle) * vitesse * t + 380 * t * t
-                let rayon = 3.5 * (1 - Courbe.p(t, 0.2, 0.85))
-                ctx.fill(Path(ellipseIn: CGRect(x: x - rayon, y: y - rayon, width: 2 * rayon, height: 2 * rayon)),
-                         with: .color((i % 3 == 0 ? Color.white : couleur).opacity(1 - Courbe.p(t, 0.3, 0.85))))
-            }
+            Self.dessiner(dans: &ctx, taille: taille, t: t, couleur: couleur)
         }
         .frame(width: 420, height: 420)
         .blendMode(.plusLighter)
         .allowsHitTesting(false)
+    }
+}
+
+extension ImpactScene {
+    static func dessiner(dans ctx: inout GraphicsContext, taille: CGSize, t: Double, couleur: Color) {
+        guard t >= 0, t < 0.9 else { return }
+        let cx: Double = Double(taille.width) / 2
+        let cy: Double = Double(taille.height) / 2
+        let p: Double = Courbe.sortie(Courbe.p(t, 0, 0.5))
+        // Onde de choc.
+        let retards: [Double] = [0, 0.08]
+        for i in 0..<retards.count {
+            let q: Double = Courbe.sortie(Courbe.p(t, retards[i], retards[i] + 0.5))
+            let r: Double = 20 + 150 * q
+            let cadre = CGRect(x: cx - r, y: cy - r * 0.8, width: 2 * r, height: 1.6 * r)
+            let teinte: Color = i == 0 ? couleur : .white
+            let epaisseur: Double = 6 * (1 - q) + 1
+            ctx.stroke(Path(ellipseIn: cadre), with: .color(teinte.opacity(0.9 * (1 - q))), lineWidth: CGFloat(epaisseur))
+        }
+        // Rayons.
+        let opaciteRayons: Double = 1 - Courbe.p(t, 0.05, 0.45)
+        for i in 0..<14 {
+            let angle: Double = Double(i) / 14 * 2 * Double.pi + 0.3
+            let debut: Double = 18 + 40 * p
+            let fin: Double = debut + 30 + 70 * p
+            var rayon = Path()
+            rayon.move(to: CGPoint(x: cx + cos(angle) * debut, y: cy + sin(angle) * debut))
+            rayon.addLine(to: CGPoint(x: cx + cos(angle) * fin, y: cy + sin(angle) * fin))
+            let epaisseur: CGFloat = i % 2 == 0 ? 4 : 2
+            ctx.stroke(rayon, with: .color(couleur.opacity(opaciteRayons)), lineWidth: epaisseur)
+        }
+        // Étincelles qui retombent.
+        let opaciteEtincelles: Double = 1 - Courbe.p(t, 0.3, 0.85)
+        let rayonEtincelle: Double = 3.5 * (1 - Courbe.p(t, 0.2, 0.85))
+        for i in 0..<22 {
+            let graine: Double = Double(i) * 12.9898
+            let angle: Double = (sin(graine) * 0.5 + 0.5) * 2 * Double.pi
+            let vitesse: Double = 160 + 220 * (cos(graine * 1.3) * 0.5 + 0.5)
+            let x: Double = cx + cos(angle) * vitesse * t
+            let y: Double = cy + sin(angle) * vitesse * t + 380 * t * t
+            let cadre = CGRect(x: x - rayonEtincelle, y: y - rayonEtincelle,
+                               width: 2 * rayonEtincelle, height: 2 * rayonEtincelle)
+            let teinte: Color = i % 3 == 0 ? .white : couleur
+            ctx.fill(Path(ellipseIn: cadre), with: .color(teinte.opacity(opaciteEtincelles)))
+        }
     }
 }
 
