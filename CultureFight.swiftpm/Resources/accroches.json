@@ -4686,5 +4686,383 @@
   "blagues": [
    "Zoomeur a attendu un héron toute la nuit ; il s'est endormi au moment du cliché."
   ]
+ },
+ {
+  "id": "argentyrant",
+  "accroche": "Il règne dans la chambre noire : photographie argentique.",
+  "blagues": [
+   "Argentyrant développe ses photos dans le noir ; il se cogne souvent."
+  ]
+ },
+ {
+  "id": "realisabre",
+  "accroche": "Il crie « Action ! » avant chaque attaque : métiers du cinéma.",
+  "blagues": [
+   "Réalisabre refait chaque coup dix fois : la première prise n'est jamais la bonne."
+  ]
+ },
+ {
+  "id": "festivalkyrie",
+  "accroche": "Elle monte les marches sous les flashs : festivals de cinéma.",
+  "blagues": [
+   "Festivalkyrie a gagné la Palme ; elle l'a utilisée comme éventail."
+  ]
+ },
+ {
+  "id": "curiositan",
+  "accroche": "Il collectionne tout ce que la nature invente : muséums.",
+  "blagues": [
+   "Curiositan a rangé un squelette de dinosaure dans son tiroir à chaussettes."
+  ]
+ },
+ {
+  "id": "commodore",
+  "accroche": "Il commande à la commode et au fauteuil : styles décoratifs.",
+  "blagues": [
+   "Commodore ne s'assoit que sur du Louis XV."
+  ]
+ },
+ {
+  "id": "fictionnaire",
+  "accroche": "Il flotte entre les étoiles et les livres : science-fiction.",
+  "blagues": [
+   "Fictionnaire a lu le futur ; il refuse de dire comment ça finit."
+  ]
+ },
+ {
+  "id": "marque-pageot",
+  "accroche": "Il garde la page de tous les livres d'enfants.",
+  "blagues": [
+   "Marque-Pageot n'oublie jamais où il s'est arrêté."
+  ]
+ },
+ {
+  "id": "albatrossaire",
+  "accroche": "Ses ailes de géant l'empêchent de marcher : Baudelaire.",
+  "blagues": [
+   "Albatrossaire vole très bien, mais il trébuche sur le pont."
+  ]
+ },
+ {
+  "id": "globe-rimeur",
+  "accroche": "Il fait rimer tous les pays : poésie du monde.",
+  "blagues": [
+   "Globe-Rimeur écrit des haïkus en trois langues à la fois."
+  ]
+ },
+ {
+  "id": "rhinocerosier",
+  "accroche": "Il résiste quand tout le monde change : théâtre de l'absurde.",
+  "blagues": [
+   "Rhinocérosier attend Godot ; il est en retard, comme d'habitude."
+  ]
+ },
+ {
+  "id": "fontainier",
+  "accroche": "Il tire la morale de chaque histoire : fables.",
+  "blagues": [
+   "Fontainier a parié sur la tortue ; il a gagné."
+  ]
+ },
+ {
+  "id": "narcissabre",
+  "accroche": "Il ne quitte pas son reflet des yeux : métamorphoses grecques.",
+  "blagues": [
+   "Narcissabre a perdu son duel : il se regardait dans la lame."
+  ]
+ },
+ {
+  "id": "ragnarockeur",
+  "accroche": "Il joue le dernier concert avant la fin du monde.",
+  "blagues": [
+   "Ragnarockeur a joué si fort que le loup Fenrir s'est mis à hurler avec lui."
+  ]
+ },
+ {
+  "id": "yokaido",
+  "accroche": "Elle danse avec les esprits : créatures des légendes d'Asie.",
+  "blagues": [
+   "Yokaïdo a neuf queues ; elle ne sait jamais laquelle remuer."
+  ]
+ },
+ {
+  "id": "dialectigre",
+  "accroche": "Il démonte chaque argument : logique et sophismes.",
+  "blagues": [
+   "Dialectigre a prouvé qu'il avait raison ; puis qu'il avait tort."
+  ]
+ },
+ {
+  "id": "vocabulion",
+  "accroche": "Sa crinière est faite de mots rares.",
+  "blagues": [
+   "Vocabulion rugit des mots si rares que personne ne sait s'il a peur."
+  ]
+ },
+ {
+  "id": "prenomade",
+  "accroche": "Elle connaît l'histoire de chaque prénom.",
+  "blagues": [
+   "Prénomade connaît ton prénom avant que tu le dises."
+  ]
+ },
+ {
+  "id": "eponymphe",
+  "accroche": "Elle transforme les noms en mots : éponymes.",
+  "blagues": [
+   "Éponymphe a donné son nom à un mot ; elle ne dira pas lequel."
+  ]
+ },
+ {
+  "id": "arrondissabre",
+  "accroche": "Il arrondit tout, même ses coups : ordres de grandeur.",
+  "blagues": [
+   "Arrondissabre a mangé 2,9 parts de gâteau ; il dit trois."
+  ]
+ },
+ {
+  "id": "parenthesar",
+  "accroche": "Il règne sur les priorités : calcul et parenthèses.",
+  "blagues": [
+   "Parenthésar commence toujours par les parenthèses, même au petit déjeuner."
+  ]
+ },
+ {
+  "id": "polygonaute",
+  "accroche": "Il navigue sur un bateau à huit côtés : polygones.",
+  "blagues": [
+   "Polygonaute compte les côtés de tout ce qu'il croise."
+  ]
+ },
+ {
+  "id": "impairial",
+  "accroche": "Il règne sur les pairs et les impairs.",
+  "blagues": [
+   "Impairial ne mange jamais un nombre impair de bonbons."
+  ]
+ },
+ {
+  "id": "labyrinthier",
+  "accroche": "Il ne se perd jamais grâce à son fil : graphes et labyrinthes.",
+  "blagues": [
+   "Labyrinthier a trouvé la sortie du labyrinthe ; il a perdu son fil."
+  ]
+ },
+ {
+  "id": "archimedon",
+  "accroche": "Il soulève le monde avec un levier : mathématiques antiques.",
+  "blagues": [
+   "Archimédon a crié « Eurêka » dans son bain ; les voisins ont sursauté."
+  ]
+ },
+ {
+  "id": "gaussaire",
+  "accroche": "Il trace la courbe de chaque trésor : mathématiciens modernes.",
+  "blagues": [
+   "Gaussaire a additionné les nombres de 1 à 100 avant la fin de la question."
+  ]
+ },
+ {
+  "id": "montgolfieros",
+  "accroche": "Elle s'élève au-dessus de toutes les inventions françaises.",
+  "blagues": [
+   "Montgolfiéros a mis un mouton dans sa nacelle ; il a eu le vertige."
+  ]
+ },
+ {
+  "id": "processeigneur",
+  "accroche": "Il règne sur les machines à calculer : histoire des ordinateurs.",
+  "blagues": [
+   "Processeigneur a un trône en cartes perforées ; il crisse quand il s'assoit."
+  ]
+ },
+ {
+  "id": "bugladiateur",
+  "accroche": "Il attrape chaque bug dans son filet : programmation.",
+  "blagues": [
+   "Bugladiateur a corrigé un bug ; deux nouveaux sont apparus."
+  ]
+ },
+ {
+  "id": "metronaute",
+  "accroche": "Elle connaît chaque ligne de métro.",
+  "blagues": [
+   "Métronaute ne sort jamais à la bonne station : elle aime trop le trajet."
+  ]
+ },
+ {
+  "id": "postillon",
+  "accroche": "Il porte le courrier au galop : poste et timbres.",
+  "blagues": [
+   "Postillon parle si vite qu'il éclabousse ses lettres."
+  ]
+ },
+ {
+  "id": "basaltier",
+  "accroche": "Son armure est faite de colonnes de basalte.",
+  "blagues": [
+   "Basaltier a marché sur la Chaussée des Géants ; elle était à sa taille."
+  ]
+ },
+ {
+  "id": "noyaurion",
+  "accroche": "Il porte le cœur de la Terre sur son bouclier.",
+  "blagues": [
+   "Noyaurion a creusé jusqu'au noyau ; il a dû rentrer : il faisait trop chaud."
+  ]
+ },
+ {
+  "id": "strategolem",
+  "accroche": "Chaque couche de son corps raconte un âge de la Terre.",
+  "blagues": [
+   "Strategolem a 4,5 milliards d'années ; il ne les fait pas."
+  ]
+ },
+ {
+  "id": "ecluseigneur",
+  "accroche": "Il fait monter et descendre les péniches : canaux et écluses.",
+  "blagues": [
+   "Écluseigneur fait patienter les bateaux, mais toujours poliment."
+  ]
+ },
+ {
+  "id": "craterine",
+  "accroche": "Elle croise le fer au bord des lacs de cratère.",
+  "blagues": [
+   "Cratérine nage dans un ancien volcan ; elle vérifie qu'il dort bien."
+  ]
+ },
+ {
+  "id": "chalutteur",
+  "accroche": "Il tire ses filets et récolte le sel : ressources de la mer.",
+  "blagues": [
+   "Chalutteur a pêché une botte ; il cherche encore l'autre."
+  ]
+ },
+ {
+  "id": "slalomurai",
+  "accroche": "Il descend entre les portes à toute allure : sports d'hiver.",
+  "blagues": [
+   "Slalomuraï a gagné le slalom ; il a oublié de s'arrêter."
+  ]
+ },
+ {
+  "id": "sahelancier",
+  "accroche": "Il plante des arbres contre le désert : sécheresses.",
+  "blagues": [
+   "Sahélancier plante un arbre à chaque victoire ; il a déjà une forêt."
+  ]
+ },
+ {
+  "id": "atlantitan",
+  "accroche": "Il remonte des terres englouties : îles légendaires.",
+  "blagues": [
+   "Atlantitan cherche l'Atlantide ; il est assis dessus."
+  ]
+ },
+ {
+  "id": "balearmure",
+  "accroche": "Il saute d'île en île : îles d'Europe.",
+  "blagues": [
+   "Baléarmure a une île préférée par saison."
+  ]
+ },
+ {
+  "id": "houillard",
+  "accroche": "Il remonte du charbon des profondeurs : énergies fossiles.",
+  "blagues": [
+   "Houillard ressort de la mine tout noir ; il dit que c'est du maquillage."
+  ]
+ },
+ {
+  "id": "equinoxard",
+  "accroche": "Il porte les quatre saisons sur lui : solstices et équinoxes.",
+  "blagues": [
+   "Équinoxard change de tenue quatre fois par an, à la date près."
+  ]
+ },
+ {
+  "id": "pipistrellame",
+  "accroche": "Elle chasse à l'oreille dans la nuit : chauves-souris.",
+  "blagues": [
+   "Pipistrellame dort la tête en bas ; elle se bat la tête en haut."
+  ]
+ },
+ {
+  "id": "autrucharge",
+  "accroche": "Il charge sur la plus rapide des montures à plumes : records d'oiseaux.",
+  "blagues": [
+   "Autrucharge ne met jamais la tête dans le sable : c'est une légende."
+  ]
+ },
+ {
+  "id": "caimandarin",
+  "accroche": "Il garde le sourire et les dents : crocodiles et caïmans.",
+  "blagues": [
+   "Caïmandarin verse des larmes de crocodile après chaque victoire."
+  ]
+ },
+ {
+  "id": "iguanoble",
+  "accroche": "Il prend le soleil sur les rochers des Galápagos.",
+  "blagues": [
+   "Iguanoble éternue du sel ; c'est très noble, dit-il."
+  ]
+ },
+ {
+  "id": "crustassin",
+  "accroche": "Il frappe de ses pinces : crustacés et coquillages.",
+  "blagues": [
+   "Crustassin recule toujours ; ça ne l'empêche pas de gagner."
+  ]
+ },
+ {
+  "id": "libellance",
+  "accroche": "Elle file sur l'étang à toute vitesse : libellules et criquets.",
+  "blagues": [
+   "Libellance a quatre ailes ; elle n'en utilise que deux pour se battre."
+  ]
+ },
+ {
+  "id": "plumosaure",
+  "accroche": "Ses plumes rappellent que les oiseaux sont des dinosaures.",
+  "blagues": [
+   "Plumosaure ne vole pas, mais il a de très belles plumes."
+  ]
+ },
+ {
+  "id": "chlorofilou",
+  "accroche": "Il vit du soleil comme les feuilles : photosynthèse.",
+  "blagues": [
+   "Chlorofilou change de couleur chaque automne."
+  ]
+ },
+ {
+  "id": "bamboucanier",
+  "accroche": "Il pousse aussi vite qu'un bambou : plantes tropicales.",
+  "blagues": [
+   "Bamboucanier a grandi d'un mètre pendant la sieste."
+  ]
+ },
+ {
+  "id": "florilegionnaire",
+  "accroche": "Elle parle le langage des fleurs.",
+  "blagues": [
+   "Florilégionnaire offre des roses rouges à ses adversaires ; ça les déconcentre."
+  ]
+ },
+ {
+  "id": "diatomage",
+  "accroche": "Elle règne sur le plancton et les algues.",
+  "blagues": [
+   "Diatomage est minuscule, mais elle nourrit tout l'océan."
+  ]
+ },
+ {
+  "id": "maillon-fort",
+  "accroche": "Il forge chaque maillon de la chaîne alimentaire.",
+  "blagues": [
+   "Maillon-Fort est toujours tout en haut de la chaîne, jusqu'au prochain."
+  ]
  }
 ]
