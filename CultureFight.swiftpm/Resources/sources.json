@@ -33843,5 +33843,883 @@
     "url": "https://en.wikipedia.org/wiki/The_Madwoman_of_Chaillot"
    }
   ]
+ },
+ {
+  "id": "calories-energie-aliments",
+  "sources": [
+   {
+    "titre": "Métabolisme de base (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/M%C3%A9tabolisme_de_base"
+   },
+   {
+    "titre": "Équivalent métabolique (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89quivalent_m%C3%A9tabolique"
+   },
+   {
+    "titre": "Calorie (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Kcal"
+   },
+   {
+    "titre": "Théorie du calorique (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_du_calorique"
+   },
+   {
+    "titre": "Calorimètre (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Calorim%C3%A8tre"
+   },
+   {
+    "titre": "Tissu adipeux brun (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Tissu_adipeux_brun"
+   },
+   {
+    "titre": "Chaleur corporelle (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Chaleur_corporelle"
+   },
+   {
+    "titre": "Thermogenèse (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Thermogen%C3%A8se"
+   },
+   {
+    "titre": "Ration alimentaire (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Ration_alimentaire"
+   },
+   {
+    "titre": "Information nutritionnelle (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Valeur_nutritionnelle"
+   },
+   {
+    "titre": "Énergie (physique) (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_(physique)"
+   },
+   {
+    "titre": "Activité physique (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Exercice_physique"
+   },
+   {
+    "titre": "Confort thermique (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Confort_thermique"
+   }
+  ]
+ },
+ {
+  "id": "capitales-monuments",
+  "sources": [
+   {
+    "titre": "Big Ben (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Big_Ben"
+   },
+   {
+    "titre": "Kremlin stars (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kremlin_stars"
+   },
+   {
+    "titre": "Tsar Cannon (Musées du Kremlin de Moscou)",
+    "url": "https://kremlin-architectural-ensemble.kreml.ru/en-Us/artillery-guns/view/tsar-pushka-moskovskogo-kremlya"
+   },
+   {
+    "titre": "Bells of the Moscow Kremlin (Musées du Kremlin de Moscou)",
+    "url": "https://ivan-the-great-bell-tower.kreml.ru/en-Us/bells/view"
+   },
+   {
+    "titre": "10 Things You Didn't Know About The Kremlin (Culture Trip)",
+    "url": "https://theculturetrip.com/europe/russia/moscow/articles/10-things-you-didnt-know-about-the-kremlin"
+   },
+   {
+    "titre": "Forbidden City (Encyclopædia Britannica)",
+    "url": "https://www.britannica.com/topic/Forbidden-City"
+   },
+   {
+    "titre": "Forbidden City (New World Encyclopedia)",
+    "url": "https://newworldencyclopedia.org/entry/Forbidden_City"
+   },
+   {
+    "titre": "Emperors ruled from China's Forbidden City for nearly 5 centuries (National Geographic)",
+    "url": "https://www.nationalgeographic.com/history/history-magazine/article/emperors-ruled-from-chinas-forbidden-city-for-nearly-5-centuries"
+   },
+   {
+    "titre": "10 Things You May Not Know About the Eiffel Tower (History.com)",
+    "url": "https://www.history.com/articles/10-things-you-may-not-know-about-the-eiffel-tower"
+   },
+   {
+    "titre": "9 anecdotes about the Eiffel Tower (France.fr)",
+    "url": "https://www.france.fr/en/article/9-anecdotes-revealing-all-you-need-to-know-about-the-eiffel-tower/"
+   }
+  ]
+ },
+ {
+  "id": "cartilage-croissance-taille",
+  "sources": [
+   {
+    "titre": "Cartilage (Kenhub)",
+    "url": "https://www.kenhub.com/fr/library/anatomie/cartilage-fr"
+   },
+   {
+    "titre": "Cartilage (Encyclopædia Britannica)",
+    "url": "https://www.britannica.com/science/cartilage"
+   },
+   {
+    "titre": "Cartilage (Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/divers/cartilage/31119"
+   },
+   {
+    "titre": "Stature (Techno-Science)",
+    "url": "https://www.techno-science.net/glossaire-definition/Stature.html"
+   },
+   {
+    "titre": "Stature (Vikidia)",
+    "url": "https://fr.vikidia.org/wiki/Stature"
+   },
+   {
+    "titre": "Robert Wadlow: Tallest man ever (Guinness World Records)",
+    "url": "https://www.guinnessworldrecords.com/records/hall-of-fame/robert-wadlow-tallest-man-ever.html"
+   },
+   {
+    "titre": "Croissance et puberté, variations séculaires (Académie nationale de médecine)",
+    "url": "https://www.academie-medecine.fr/?p=1000031014"
+   },
+   {
+    "titre": "Is it true we are taller in the morning? (New Zealand Herald)",
+    "url": "https://www.nzherald.co.nz/nz/ithe-big-questioni-people-are-taller-in-the-morning/Z6M4RQSTPCJH6RRTA5XPP4AVI4"
+   },
+   {
+    "titre": "Présentation des fractures (Manuel MSD)",
+    "url": "https://www.msdmanuals.com/fr/accueil/lésions-et-intoxications/fractures/présentation-des-fractures"
+   }
+  ]
+ },
+ {
+  "id": "coeurs-des-animaux-records",
+  "sources": [
+   {
+    "titre": "Le cœur d'une baleine écouté pour la première fois (Futura, 2019)",
+    "url": "https://www.futura-sciences.com/planete/breves/baleine-coeur-baleine-ecoute-premiere-fois-1574/"
+   },
+   {
+    "titre": "Lettre du Centre scientifique de Monaco, juin 2020",
+    "url": "https://www.centrescientifique.mc/uploads/documents/fr_2020-06.pdf"
+   },
+   {
+    "titre": "How does a giraffe's heart work? (Giraffe Conservation Foundation)",
+    "url": "https://giraffeconservation.org/facts-about-giraffe/how-does-a-giraffes-heart-work/"
+   },
+   {
+    "titre": "Girafe (Futura)",
+    "url": "https://www.futura-sciences.com/planete/definitions/zoologie-girafe-13396/"
+   },
+   {
+    "titre": "Les cœurs étranges des animaux (Daily Geek Show)",
+    "url": "https://dailygeekshow.com/coeurs-etranges-animaux/2/"
+   },
+   {
+    "titre": "10 animaux qui possèdent un (ou plusieurs) cœurs très atypiques (Neozone)",
+    "url": "https://www.neozone.org/animaux/10-animaux-possedent-coeurs-atypiques"
+   },
+   {
+    "titre": "Les musaraignes ont un cœur qui bat à 1 000 à l'heure (Futura, 2022)",
+    "url": "https://www.futura-sciences.com/planete/breves/mammifere-etrangete-vivant-coeur-1000-heure-musaraignes-5953/"
+   },
+   {
+    "titre": "Ces animaux nous ouvrent leur cœur (Futura)",
+    "url": "https://www.futura-sciences.com/planete/actualites/animaux-betes-science-ces-animaux-nous-ouvrent-leur-coeur-92701/"
+   },
+   {
+    "titre": "Resting Heart Rates (MSD Veterinary Manual)",
+    "url": "https://www.msdvetmanual.com/multimedia/table/resting-heart-rates"
+   },
+   {
+    "titre": "How Do Hearts Work in Animals of Different Sizes? (Frontiers for Young Minds)",
+    "url": "https://kids.frontiersin.org/articles/10.3389/frym.2020.540440"
+   },
+   {
+    "titre": "Dossier cœur (académie de Versailles, physique-chimie)",
+    "url": "https://phychim.ac-versailles.fr/IMG/pdf/dossier_coeur"
+   }
+  ]
+ },
+ {
+  "id": "drapeaux-regions-villes",
+  "sources": [
+   {
+    "titre": "Flag of Brittany (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Brittany"
+   },
+   {
+    "titre": "Brittany (France) : Gwenn ha Du (Flags of the World)",
+    "url": "https://crwflags.com/FOTW/flags/fr-bz.html"
+   },
+   {
+    "titre": "Corsica (France) (Flags of the World)",
+    "url": "https://crwflags.com/FOTW/flags/fr-co.html"
+   },
+   {
+    "titre": "Pourquoi les drapeaux de la Corse et de la Sardaigne se ressemblent-ils tant ? (Corse Net Infos)",
+    "url": "https://www.corsenetinfos.corsica/Pourquoi-les-drapeaux-de-la-Corse-et-de-la-Sardaigne-se-ressemblent-ils-tant_a78299.html"
+   },
+   {
+    "titre": "La Catalogne en symboles : la senyera, le drapeau catalan (Equinox Magazine)",
+    "url": "https://www.equinoxmagazine.fr/?p=156186"
+   },
+   {
+    "titre": "Flag of the Basque Country (Wikiwand, d'après Wikipedia)",
+    "url": "https://wikiwand.com/en/articles/Ikurrina"
+   },
+   {
+    "titre": "Basque Country (Spain) (Flags of the World)",
+    "url": "https://crwflags.com/FOTW/flags/es-pv.html"
+   },
+   {
+    "titre": "Flags of the U.S. states and territories (Wikipedia, copie IPFS)",
+    "url": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Flags_of_the_U.S._states_and_territories"
+   },
+   {
+    "titre": "List of US state flags (Wikiwand)",
+    "url": "https://www.wikiwand.com/en/List_of_US_state_flags"
+   },
+   {
+    "titre": "List of US state flags and territories (Ballotpedia)",
+    "url": "https://ballotpedia.org/List_of_US_state_flags_and_territories"
+   },
+   {
+    "titre": "Flag of Chicago (Wikiwand, d'après Wikipedia)",
+    "url": "https://www.wikiwand.com/en/Flag_of_Chicago"
+   },
+   {
+    "titre": "Top city flags in the US (Ville de Cedar Rapids)",
+    "url": "https://cedar-rapids.org/discover_cedar_rapids/city_flag/top_city_flags_in_the_us.php"
+   }
+  ]
+ },
+ {
+  "id": "fractures-platres",
+  "sources": [
+   {
+    "titre": "Fracture (Larousse médical)",
+    "url": "https://www.larousse.fr/encyclopedie/medical/fracture/13195"
+   },
+   {
+    "titre": "Plâtre (Larousse médical)",
+    "url": "https://www.larousse.fr/encyclopedie/medical/pl%C3%A2tre/3393"
+   },
+   {
+    "titre": "Présentation des fractures (Manuel MSD, grand public)",
+    "url": "https://www.msdmanuals.com/fr/accueil/lésions-et-intoxications/fractures/présentation-des-fractures"
+   },
+   {
+    "titre": "Revue générale des fractures (Manuel MSD, professionnels)",
+    "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/fractures/revue-générale-des-fractures"
+   },
+   {
+    "titre": "The Historical Background of Plaster Cast (Szostakowski et al., 2017, PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5420179"
+   },
+   {
+    "titre": "Antonius Mathijsen (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Antonius_Mathijsen"
+   },
+   {
+    "titre": "Fractures, Treatments and Devices (Encyclopedia.com)",
+    "url": "https://encyclopedia.com/medicine/medical-journals/fractures-treatments-and-devices"
+   },
+   {
+    "titre": "Plaster of Paris (History of Physiotherapy)",
+    "url": "https://history.physio/plaster-of-paris/"
+   },
+   {
+    "titre": "Radiographie (Vikidia)",
+    "url": "https://fr.vikidia.org/wiki/Radiographie"
+   },
+   {
+    "titre": "Fracture (Techno-Science)",
+    "url": "https://techno-science.net/glossaire-definition/Fracture.html"
+   },
+   {
+    "titre": "Imagerie des traumatismes de la cheville (SFMU, Urgences 2014)",
+    "url": "https://sfmu.org/upload/70_formation/02_eformation/02_congres/Urgences/urgences2014/donnees/pdf/044.pdf"
+   },
+   {
+    "titre": "Fracture ou entorse aux urgences (RTBF, 2023)",
+    "url": "https://www.rtbf.be/article/fracture-ou-entorse-comment-fonctionne-la-prise-en-charge-des-patients-aux-urgences-11156014"
+   }
+  ]
+ },
+ {
+  "id": "genetique-plantes-animaux",
+  "sources": [
+   {
+    "titre": "Histoire de la sélection végétale (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_s%C3%A9lection_v%C3%A9g%C3%A9tale"
+   },
+   {
+    "titre": "Maïs (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Ma%C3%AFs"
+   },
+   {
+    "titre": "Hétérosis (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/H%C3%A9t%C3%A9rosis"
+   },
+   {
+    "titre": "Castration du maïs (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Castration_du_ma%C3%AFs"
+   },
+   {
+    "titre": "Hybride (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Hybride"
+   },
+   {
+    "titre": "Chien (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Chiens"
+   },
+   {
+    "titre": "Félin hybride (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/F%C3%A9lin_hybride"
+   },
+   {
+    "titre": "Chien-loup tchécoslovaque (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Chien-loup_tch%C3%A9coslovaque"
+   },
+   {
+    "titre": "Chien-loup de Saarloos (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Saarlinois_wolfdog"
+   },
+   {
+    "titre": "Lois de Mendel (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Lois_de_Mendel"
+   },
+   {
+    "titre": "Histoire de la génétique (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_g%C3%A9n%C3%A9tique"
+   },
+   {
+    "titre": "Pois cultivé (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Pois_cultiv%C3%A9"
+   },
+   {
+    "titre": "Hérédité par mélange (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/H%C3%A9r%C3%A9dit%C3%A9_par_m%C3%A9lange"
+   },
+   {
+    "titre": "Coyloup (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Coyloup"
+   }
+  ]
+ },
+ {
+  "id": "grands-medicaments",
+  "sources": [
+   {
+    "titre": "Acide acétylsalicylique (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Acide_ac%C3%A9tylsalicylique"
+   },
+   {
+    "titre": "Pénicilline (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/P%C3%A9nicilline"
+   },
+   {
+    "titre": "Morphine (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Morphinomane"
+   },
+   {
+    "titre": "Histoire du pavot somnifère (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_du_pavot_somnif%C3%A8re"
+   },
+   {
+    "titre": "Insuline (médicament) (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Insuline_(m%C3%A9dicament)"
+   },
+   {
+    "titre": "Frederick Banting (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Frederick_Grant_Banting"
+   },
+   {
+    "titre": "John James Rickard Macleod (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/John_James_Rickard_Macleod"
+   },
+   {
+    "titre": "Journée mondiale du diabète (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Journ%C3%A9e_mondiale_du_diab%C3%A8te"
+   },
+   {
+    "titre": "Antibiotique sulfamidé (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Antibiotique_sulfamid%C3%A9"
+   },
+   {
+    "titre": "Antibiotique (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Antibiotiques"
+   },
+   {
+    "titre": "Industrie pharmaceutique (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Industrie_pharmaceutique"
+   },
+   {
+    "titre": "Bayer (entreprise) (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Bayer_(entreprise)"
+   },
+   {
+    "titre": "Histoire des essais cliniques contrôlés et randomisés (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_des_essais_cliniques_contr%C3%B4l%C3%A9s_et_randomis%C3%A9s"
+   },
+   {
+    "titre": "Histoire de la médecine (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_m%C3%A9decine"
+   }
+  ]
+ },
+ {
+  "id": "greffes-dons-d-organes",
+  "sources": [
+   {
+    "titre": "Les transplantations d'organes : quelques dates clés (Arcagy, InfoCancer)",
+    "url": "https://arcagy.org/infocancer/uploads/pdf/les-transplantations-d-organes-quelques-dates-clés-8951.pdf"
+   },
+   {
+    "titre": "Organ Transplants: A Brief History (History.com)",
+    "url": "https://www.history.com/articles/organ-transplants-a-brief-history"
+   },
+   {
+    "titre": "Historia de los trasplantes : avances (gouvernement argentin)",
+    "url": "https://www.argentina.gob.ar/donar-organos/historia/avances"
+   },
+   {
+    "titre": "Question écrite n° 7173 et réponse sur le registre des refus (Assemblée nationale, 2007)",
+    "url": "https://questions.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE7173.pdf"
+   },
+   {
+    "titre": "Question écrite n° 5036 et réponse sur le don d'organes (Assemblée nationale, 2007)",
+    "url": "https://www.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE5036.pdf"
+   },
+   {
+    "titre": "Don d'organes : le donneur et le receveur doivent-ils être compatibles ? (Santé.fr)",
+    "url": "https://www.sante.fr/don-dorganes-le-donneur-et-le-receveur-doivent-ils-etre-compatibles"
+   },
+   {
+    "titre": "Présentation de la transplantation (Manuel MSD)",
+    "url": "https://www.msdmanuals.com/fr/accueil/troubles-immunitaires/transplantation/présentation-de-la-transplantation"
+   },
+   {
+    "titre": "Greffe (Larousse médical)",
+    "url": "https://www.larousse.fr/encyclopedie/medical/greffe/13410"
+   }
+  ]
+ },
+ {
+  "id": "maladies-tropicales",
+  "sources": [
+   {
+    "titre": "Paludisme (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Paludisme"
+   },
+   {
+    "titre": "Fièvre jaune (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Fi%C3%A8vre_jaune"
+   },
+   {
+    "titre": "Arbovirose (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Arbovirose"
+   },
+   {
+    "titre": "Entomologie médicale (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Entomologie_m%C3%A9dicale"
+   },
+   {
+    "titre": "Prix Unesco Carlos J. Finlay pour la microbiologie (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Prix_Unesco_Carlos_J._Finlay_pour_la_microbiologie"
+   },
+   {
+    "titre": "Rue du Docteur-Finlay (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Rue_du_Docteur-Finlay"
+   },
+   {
+    "titre": "Armoise annuelle (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Armoise_annuelle"
+   },
+   {
+    "titre": "Épidémiologie du paludisme (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9miologie_du_paludisme"
+   },
+   {
+    "titre": "Expédition de Morée (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_de_Mor%C3%A9e"
+   },
+   {
+    "titre": "Plasmoquine (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Plasmoquine"
+   },
+   {
+    "titre": "Dengue fever (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dengue_fever"
+   },
+   {
+    "titre": "Neglected tropical diseases (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Neglected_tropical_diseases"
+   }
+  ]
+ },
+ {
+  "id": "methodes-de-memoire-palais-mental",
+  "sources": [
+   {
+    "titre": "Moyen mnémotechnique (Vikidia)",
+    "url": "https://fr.vikidia.org/wiki/Moyen_mnémotechnique"
+   },
+   {
+    "titre": "Mais où est donc Ornicar? (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mais_o%C3%B9_est_donc_Ornicar%3F"
+   },
+   {
+    "titre": "Inside France's strange and memorable school mnemonics (Connexion France)",
+    "url": "https://www.connexionfrance.com/magazine/mais-o-est-donc-ornicar-inside-frances-strange-and-memorable-school-mnemonics/789425"
+   },
+   {
+    "titre": "Dire, Ne pas dire : « Mais où est donc Ornicar ? » (Académie française)",
+    "url": "https://dictionnaire-academie.fr/article/DNP0580"
+   },
+   {
+    "titre": "The Art of Memory and the Growth of the Scientific Method (arXiv)",
+    "url": "https://ar5iv.arxiv.org/html/1307.0254"
+   },
+   {
+    "titre": "Frances Yates, The Art of Memory (Warburg Institute)",
+    "url": "https://resources.warburg.sas.ac.uk/mnemosyne/fq/yates_memory.pdf"
+   },
+   {
+    "titre": "Background : rappel actif et répétition espacée (manuel d'Anki)",
+    "url": "https://docs.ankiweb.net/background.html"
+   },
+   {
+    "titre": "Spaced Repetition Explained (Taskade)",
+    "url": "https://www.taskade.com/blog/spaced-repetition-explained.md"
+   },
+   {
+    "titre": "The Leitner system (Academic Info)",
+    "url": "https://buttondown.com/academicinfo/archive/infographic-of-the-leitner-system-and-spaced/"
+   }
+  ]
+ },
+ {
+  "id": "monnaies-anciennes",
+  "sources": [
+   {
+    "titre": "Rai stones (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Rai_stones"
+   },
+   {
+    "titre": "Anagumang (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anagumang"
+   },
+   {
+    "titre": "Yap Island's stone-cold cash (Smithsonian, Re:Collections)",
+    "url": "https://apa.si.edu/recollections/rai/"
+   },
+   {
+    "titre": "Stone wheels of Yap (Citéco, Cité de l'économie)",
+    "url": "https://www.citeco.fr/en/stone-wheels-yap"
+   },
+   {
+    "titre": "Münze des Monats, mai 2021 : la monnaie de pierre de Yap (Université de Münster)",
+    "url": "https://www.uni-muenster.de/Numismatik/muenzedesmonats/archiv_2021/05.html"
+   },
+   {
+    "titre": "Shell money (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Shell_money"
+   },
+   {
+    "titre": "Monetaria moneta (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Monetaria_moneta"
+   },
+   {
+    "titre": "How Underwater Shells Became the First Global Money (TheCollector)",
+    "url": "https://www.thecollector.com/cowrie-shells-global-currency/"
+   },
+   {
+    "titre": "Shell money (Conchological Society of Great Britain & Ireland)",
+    "url": "https://conchsoc.org/node/2030"
+   },
+   {
+    "titre": "Chocolate in Mesoamerica (World History Encyclopedia)",
+    "url": "https://www.worldhistory.org/Chocolate_in_Mesoamerica/.md"
+   },
+   {
+    "titre": "How Ancient American Economies Rejected Gold and Ran on Beans (TheCollector)",
+    "url": "https://www.thecollector.com/ancient-americas-commodity-currency-economy/"
+   }
+  ]
+ },
+ {
+  "id": "mots-intraduisibles",
+  "sources": [
+   {
+    "titre": "Turkish bird language (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Turkish_bird_language"
+   },
+   {
+    "titre": "Silbo Gomero, langage sifflé de l'île de La Gomera (UNESCO, patrimoine culturel immatériel)",
+    "url": "https://ich.unesco.org/en/RL/silbo-gomero-whistled-language-of-la-gomera-canary-islands-spain-00172"
+   },
+   {
+    "titre": "Whistled Languages Around The World (Babbel Magazine)",
+    "url": "https://www.babbel.com/en/magazine/whistled-languages-around-the-world"
+   },
+   {
+    "titre": "12 of The Longest Words in The World (Omniglot)",
+    "url": "https://www.omniglot.com/language/articles/longestwords.htm"
+   },
+   {
+    "titre": "Longest words (Journée européenne des langues, Conseil de l'Europe, CELV)",
+    "url": "https://edl.ecml.at/Fun/Longest-words"
+   },
+   {
+    "titre": "Longest English word (Wikiwand, d'après Wikipedia)",
+    "url": "https://www.wikiwand.com/en/articles/Longest_English_word"
+   },
+   {
+    "titre": "Words that can't be translated into English (Pearson Languages)",
+    "url": "https://www.pearson.com/languages/en-au/community/blogs/untranslatable-words-2-25.html"
+   },
+   {
+    "titre": "Beautiful Words That Don't Translate: 30 Untranslatable Phrases (Remitly)",
+    "url": "https://www.remitly.com/blog/lifestyle-culture/beautiful-words-that-dont-translate/"
+   }
+  ]
+ },
+ {
+  "id": "muscles-des-jambes-marche",
+  "sources": [
+   {
+    "titre": "Quadriceps (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Quadriceps"
+   },
+   {
+    "titre": "Muscle quadriceps fémoral (Kenhub)",
+    "url": "https://www.kenhub.com/fr/library/anatomie/muscle-quadriceps-femoral"
+   },
+   {
+    "titre": "Quadriceps (Futura)",
+    "url": "https://www.futura-sciences.com/sante/definitions/corps-humain-quadriceps-15168/"
+   },
+   {
+    "titre": "Muscles ischio-jambiers (Techno-Science)",
+    "url": "https://www.techno-science.net/fr/definitions/muscles-ischio-jambiers"
+   },
+   {
+    "titre": "Ischio-jambier (Futura)",
+    "url": "https://www.futura-sciences.com/sante/definitions/corps-humain-ischio-jambier-15257/"
+   },
+   {
+    "titre": "Élongation des ischio-jambiers (Manuel MSD)",
+    "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/l%C3%A9sions-li%C3%A9es-au-sport/%C3%A9longation-des-ischio-jambiers"
+   },
+   {
+    "titre": "La locomotion humaine (cours de kinésiologie, UQAM)",
+    "url": "https://www.rigalrobert.uqam.ca/Docs_KIN2000_PDF/locomotion.pdf"
+   },
+   {
+    "titre": "Qu'est-ce que le cycle de la foulée ? (Asics)",
+    "url": "https://www.asics.com/be/fr-be/asics-advice/what-is-gait-cycle/"
+   },
+   {
+    "titre": "Muscle triceps sural (Kenhub)",
+    "url": "https://www.kenhub.com/fr/library/anatomie/muscle-triceps-sural"
+   },
+   {
+    "titre": "Muscle soléaire (Techno-Science)",
+    "url": "https://www.techno-science.net/fr/definitions/muscle-soleaire"
+   },
+   {
+    "titre": "Muscle gastrocnémien (Techno-Science)",
+    "url": "https://www.techno-science.net/fr/definitions/muscle-gastrocnemien"
+   },
+   {
+    "titre": "Muscles de la jambe (Kenhub)",
+    "url": "https://www.kenhub.com/fr/library/anatomie/muscles-de-la-jambe"
+   },
+   {
+    "titre": "Mollet (Elsan)",
+    "url": "https://www.elsan.care/fr/pathologie-et-traitement/glossaire-medical/anatomie/mollet"
+   }
+  ]
+ },
+ {
+  "id": "odeurs-parfums-nez",
+  "sources": [
+   {
+    "titre": "Odorat du chien (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Odorat_du_chien"
+   },
+   {
+    "titre": "Glossaire de la parfumerie (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Glossaire_de_la_parfumerie"
+   },
+   {
+    "titre": "Olfaction (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Olfaction"
+   },
+   {
+    "titre": "Organe voméronasal (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Organe_vom%C3%A9ronasal"
+   },
+   {
+    "titre": "Nerf olfactif (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Nerf_olfactif"
+   },
+   {
+    "titre": "Bulbe olfactif (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Lobe_olfactif"
+   },
+   {
+    "titre": "Parfumerie à Grasse (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Parfumerie_%C3%A0_Grasse"
+   },
+   {
+    "titre": "Histoire de Grasse (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_de_Grasse"
+   },
+   {
+    "titre": "Parfumerie (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Parfumerie"
+   },
+   {
+    "titre": "Parfumeur (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Maison_de_parfum"
+   },
+   {
+    "titre": "Jean Marie Farina (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Jean_Marie_Farina"
+   },
+   {
+    "titre": "Liste de parfums (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Liste_de_parfums"
+   },
+   {
+    "titre": "Bergamote (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Bergamote"
+   }
+  ]
+ },
+ {
+  "id": "regimes-alimentaires",
+  "sources": [
+   {
+    "titre": "Régime méditerranéen (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9gime_m%C3%A9diterran%C3%A9en"
+   },
+   {
+    "titre": "Serge Renaud (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Serge_Renaud"
+   },
+   {
+    "titre": "Végétarisme (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/V%C3%A9g%C3%A9tarisme"
+   },
+   {
+    "titre": "Végétalisme (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/V%C3%A9g%C3%A9talisme"
+   },
+   {
+    "titre": "Véganisme (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/V%C3%A9ganisme"
+   },
+   {
+    "titre": "Liste de pratiques alimentaires (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Liste_de_pratiques_alimentaires"
+   },
+   {
+    "titre": "Religion et alimentation (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Religion_et_alimentation"
+   },
+   {
+    "titre": "Tabou alimentaire (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Tabou_alimentaire"
+   },
+   {
+    "titre": "Végétarisme hindou (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/V%C3%A9g%C3%A9tarisme_hindou"
+   },
+   {
+    "titre": "Hippophagie (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Hippophagie"
+   },
+   {
+    "titre": "Histoire de la cuisine japonaise (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_cuisine_japonaise"
+   },
+   {
+    "titre": "Cuisine japonaise (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Cuisine_japonaise"
+   },
+   {
+    "titre": "Nattō (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Natt%C5%8D"
+   }
+  ]
+ },
+ {
+  "id": "symboles-couleurs-drapeaux",
+  "sources": [
+   {
+    "titre": "Nordic cross (Wikiwand, d'après Wikipedia)",
+    "url": "https://wikiwand.com/en/Nordic_cross"
+   },
+   {
+    "titre": "Flag of the Faroe Islands (Wikiwand, d'après Wikipedia)",
+    "url": "https://wikiwand.com/en/articles/Flag_of_the_Faroe_Islands"
+   },
+   {
+    "titre": "Nordic Cross: The Flags of Scandinavia & Beyond (Life in Norway)",
+    "url": "https://www.lifeinnorway.net/scandinavian-flags/"
+   },
+   {
+    "titre": "Pan-Arab colours (Wikiwand, d'après Wikipedia)",
+    "url": "https://www.wikiwand.com/en/Pan-Arab_Colours"
+   },
+   {
+    "titre": "Flag of the Arab Revolt (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_the_Arab_Revolt"
+   },
+   {
+    "titre": "Arab Flags: Colors and Symbols (Arabic Without Walls, UC Davis)",
+    "url": "https://arabicwithoutwalls.ucdavis.edu/chapter13/didyouknow.html"
+   },
+   {
+    "titre": "Sun of May (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sun_of_May"
+   },
+   {
+    "titre": "Flag of Uruguay (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Uruguay"
+   }
+  ]
+ },
+ {
+  "id": "urbanisme-plans-des-villes",
+  "sources": [
+   {
+    "titre": "Planned community / New town (Wikiwand, d'après Wikipedia)",
+    "url": "https://www.wikiwand.com/en/New_town"
+   },
+   {
+    "titre": "Commissioners' Plan of 1811 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Commissioners%27_Plan_of_1811"
+   },
+   {
+    "titre": "10 Modern Cities Influenced by Ancient Hippodamian Urban Planning (The Archaeologist)",
+    "url": "https://www.thearchaeologist.org/blog/10-modern-cities-influenced-by-ancient-hippodamian-urban-planning"
+   },
+   {
+    "titre": "The Surprising History of Manhattan's Grid (Time)",
+    "url": "https://time.com/4101793/manhattan-grid-history/"
+   },
+   {
+    "titre": "Planned cities : Palmanova, Karlsruhe, Eixample, Letchworth, Brasília (SlideShare)",
+    "url": "https://www.slideshare.net/slideshow/planned-cities-team/16465141"
+   },
+   {
+    "titre": "Planning for isolation? Urban form and mobility in Brasília (arXiv, 2026)",
+    "url": "https://arxiv.org/pdf/2603.10657"
+   },
+   {
+    "titre": "6 Politically Motivated Cities Built From Scratch (ArchDaily)",
+    "url": "https://www.archdaily.com/614257/6-politically-motivated-cities-built-from-scratch"
+   }
+  ]
  }
 ]

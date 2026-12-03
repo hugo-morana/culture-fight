@@ -1,0 +1,202 @@
+"""Fiche « Cœurs des animaux et records » (Cardiorque).
+Déjà posés ailleurs et évités : poids du cœur de la baleine bleue (600 kg), colibri à 1 200 battements,
+cœur à trois cavités des amphibiens, cœur du crocodile à quatre cavités (coeur-sang) ; colibri à 600
+battements (oiseaux-migrateurs) ; rôle des trois cœurs de la pieuvre et arrêt du cœur principal à la
+nage (cephalopodes) ; cinq « cœurs » du ver de terre (sols-compost) ; tortue endormie (tortues) ;
+fréquences au repos de la baleine, du chien, du chat et de la souris (battements-coeur-tension) ;
+roussettes (chauves-souris) ; grenouille des bois congelée (amphibiens) ; myoglobine (muscles-sport).
+Points délicats : Neozone donne 180 kg pour le cœur de la baleine bleue, Futura 600 kg ; on ne cite
+aucun poids. Les fréquences des animaux viennent de sources différentes : chaque question nomme la
+sienne quand les chiffres pourraient varier."""
+from ajouts_vivant import q, rel
+
+FB = "https://www.futura-sciences.com/planete/breves/baleine-coeur-baleine-ecoute-premiere-fois-1574/"
+CSM = "https://www.centrescientifique.mc/uploads/documents/fr_2020-06.pdf"
+GC = "https://giraffeconservation.org/facts-about-giraffe/how-does-a-giraffes-heart-work/"
+FG = "https://www.futura-sciences.com/planete/definitions/zoologie-girafe-13396/"
+DG = "https://dailygeekshow.com/coeurs-etranges-animaux/2/"
+NZO = "https://www.neozone.org/animaux/10-animaux-possedent-coeurs-atypiques"
+FM = ("https://www.futura-sciences.com/planete/breves/mammifere-etrangete-vivant-coeur-1000-heure-"
+      "musaraignes-5953/")
+FA = ("https://www.futura-sciences.com/planete/actualites/animaux-betes-science-ces-animaux-nous-ouvrent-"
+      "leur-coeur-92701/")
+MV = "https://www.msdvetmanual.com/multimedia/table/resting-heart-rates"
+FY = "https://kids.frontiersin.org/articles/10.3389/frym.2020.540440"
+AV = "https://phychim.ac-versailles.fr/IMG/pdf/dossier_coeur"
+
+SOURCES_GENERALES = [
+    ("Le cœur d'une baleine écouté pour la première fois (Futura, 2019)", FB),
+    ("Lettre du Centre scientifique de Monaco, juin 2020", CSM),
+    ("How does a giraffe's heart work? (Giraffe Conservation Foundation)", GC),
+    ("Girafe (Futura)", FG),
+    ("Les cœurs étranges des animaux (Daily Geek Show)", DG),
+    ("10 animaux qui possèdent un (ou plusieurs) cœurs très atypiques (Neozone)", NZO),
+    ("Les musaraignes ont un cœur qui bat à 1 000 à l'heure (Futura, 2022)", FM),
+    ("Ces animaux nous ouvrent leur cœur (Futura)", FA),
+    ("Resting Heart Rates (MSD Veterinary Manual)", MV),
+    ("How Do Hearts Work in Animals of Different Sizes? (Frontiers for Young Minds)", FY),
+    ("Dossier cœur (académie de Versailles, physique-chimie)", AV),
+]
+
+FICHE = {"id": "coeurs-des-animaux-records", "relations": [
+    # 0 — fréquences au repos (Manuel vétérinaire MSD)
+    rel("Combien de fois par minute bat au repos le cœur de {x}, selon le Manuel vétérinaire MSD ?",
+        "{x} : {y} par minute.",
+        [("l'éléphant", "de 25 à 35 fois", "C'est le cœur le plus lent du tableau du Manuel vétérinaire MSD.", MV),
+         ("la vache laitière", "de 48 à 84 fois", "Le bœuf affiche un rythme proche, de 36 à 60 battements.", MV),
+         ("la chèvre", "de 70 à 80 fois", "Le mouton a exactement la même fourchette.", MV),
+         ("le lapin", "de 180 à 350 fois", "Le cobaye bat de 200 à 300 fois par minute.", MV),
+         ("le poussin", "de 350 à 450 fois", "Adulte, la poule descend à 250 à 300 battements.", MV)],
+        inverse="Quel animal a, au repos, un cœur qui bat {y} par minute, selon le Manuel vétérinaire MSD ?"),
+    # 1 — animaux et records
+    rel("Quel animal est connu pour ceci : {x} ?", "{x} : c'est {y}.",
+        [("le plus gros cœur du règne animal", "la baleine bleue",
+          "Elle peut atteindre 30 m de long et 170 tonnes.", NZO),
+         ("le cœur le plus rapide du règne animal, d'après Neozone", "la musaraigne pygmée",
+          "Il battrait environ 1 000 fois par minute, soit 16 fois par seconde.", NZO),
+         ("le seul vertébré dont le sang ne contient pas d'hémoglobine", "la grande-gueule ocellée",
+          "Ce poisson de l'Antarctique a un cœur cinq fois plus puissant que celui de ses cousins.", NZO),
+         ("un cœur capable de se régénérer", "le poisson zèbre",
+          "Neozone le range parmi dix animaux aux cœurs très étonnants.", NZO),
+         ("un liquide circulant sans oxygène, poussé sans vrai battement", "le cafard",
+          "Il respire par la surface de son corps.", NZO),
+         ("le cœur le plus puissant du règne animal, d'après Neozone", "la girafe",
+          "Il pèse 11 kg et peut pomper jusqu'à 60 litres de sang par minute.", NZO),
+         ("un cœur qui passe de 84 à 19 battements par minute pendant l'hibernation", "le grizzly",
+          "En général, plus un animal est grand, plus son cœur bat lentement.", FY),
+         ("un cœur qui ne bat que 1 à 8 fois par minute à 10 °C", "le crocodile",
+          "À 28 °C, son cœur monte à 24 à 40 battements par minute.", FY),
+         ("un cœur qui passe de 140 à 20 battements par minute en plongée", "le phoque",
+          "Ce ralentissement, le réflexe d'immersion, économise l'oxygène.", CSM),
+         ("un cœur qui grimpe de 84 à 157 battements par minute pendant une bagarre", "l'oie cendrée",
+          "Regarder des congénères se battre accélère aussi son cœur.", FA)],
+        inverse="Quelle particularité du cœur distingue {y} ?"),
+], "questions": [
+    # Baleine bleue
+    q("Combien de fois par minute bat environ le cœur d'une baleine bleue en plongée ?", "Environ 4",
+      ["Environ 40", "Environ 100", "Environ 400"],
+      "Au fond, quand elle se nourrit, il remonte jusqu'à 8 battements.", source=FB),
+    q("Jusqu'à quel rythme le cœur d'une baleine bleue remonte-t-il une fois en surface ?",
+      "30 à 35 battements par minute", ["1 battement par minute", "200 battements par minute",
+                                         "1 000 battements par minute"],
+      "Il accélère peu à peu pendant la remontée.", source=FB),
+    q("Quelle université a enregistré pour la première fois le cœur d'une baleine bleue ?", "Stanford",
+      ["Oxford", "La Sorbonne", "Harvard"], "L'étude a paru en 2019 dans la revue PNAS.", source=FB),
+    q("Quelle taille avait le capteur posé sur la baleine bleue pour écouter son cœur ?",
+      "Celle d'une boîte à chaussures", ["Celle d'un grain de riz", "Celle d'une voiture",
+                                         "Celle d'un timbre-poste"],
+      "Équipé d'une caméra, il était fixé près de la nageoire.", source=FB),
+    q("Pourquoi, selon les chercheurs, un animal plus grand que la baleine bleue serait-il impossible ?",
+      "Son cœur ne pourrait plus irriguer tous ses organes", ["Il coulerait", "Il n'aurait pas assez de krill",
+                                                              "Ses os casseraient"],
+      "Le cœur de la baleine bleue fonctionne déjà à plein régime.", source=FB),
+    q("Pendant combien de temps a-t-on suivi l'électrocardiogramme d'une baleine bleue en liberté ?",
+      "8 h 30", ["5 minutes", "3 jours", "Un an"],
+      "C'était un jeune mâle d'une quinzaine d'années.", source=CSM),
+    q("Jusqu'à quel minimum le cœur de la baleine bleue peut-il ralentir en plongée ?",
+      "2 battements par minute", ["20 battements par minute", "60 battements par minute",
+                                  "Il ne ralentit jamais"],
+      "Il baisse d'environ 80 % par rapport à la surface.", source=CSM),
+    q("Combien de temps a duré la plus longue apnée de la baleine bleue suivie en 2019 ?", "16 min 30 s",
+      ["30 secondes", "2 heures", "1 journée"], "Elle est descendue jusqu'à 184 m de profondeur.", source=CSM),
+    q("Jusqu'à quel rythme les meilleurs apnéistes humains peuvent-ils abaisser leur cœur ?",
+      "6 battements par minute", ["60 battements par minute", "1 battement par heure",
+                                  "120 battements par minute"],
+      "Comme chez la baleine, ce ralentissement économise l'oxygène.", source=CSM),
+    # Girafe
+    q("Combien pèse le cœur d'une girafe ?", "Environ 11 kg", ["Environ 1 kg", "Environ 110 kg",
+                                                             "Environ 600 kg"],
+      "Il a à peu près la taille d'un ballon de basket.", source=GC),
+    q("Sur quelle hauteur le cœur de la girafe doit-il pousser le sang jusqu'au cerveau ?", "Environ 2 m",
+      ["Environ 20 cm", "Environ 10 m", "Environ 50 m"],
+      "La girafe a la tension la plus élevée de tous les animaux terrestres.", source=GC),
+    q("Quelle partie du cœur de la girafe possède une paroi musculaire exceptionnellement épaisse ?",
+      "Le ventricule gauche", ["L'oreillette droite", "Le ventricule droit", "L'aorte"],
+      "C'est lui qui envoie le sang vers le cerveau, tout là-haut.", source=GC),
+    q("Quel réseau de vaisseaux du haut du cou protège le cerveau de la girafe quand elle baisse la tête ?",
+      "Le rete mirabile", ["Le plexus solaire", "La veine porte", "Le faisceau de His"],
+      "Des valves dans les jugulaires empêchent aussi le sang de refluer.", source=GC),
+    q("Quelle agence a étudié la circulation de la girafe pour concevoir des combinaisons ?", "La NASA",
+      ["L'OMS", "L'UNESCO", "Interpol"],
+      "La peau tendue des pattes de la girafe agit comme un vêtement de compression.", source=GC),
+    q("Qu'est-ce qui empêche le liquide de s'accumuler dans le bas des pattes de la girafe ?",
+      "Une peau épaisse et très tendue", ["Des plumes", "Une couche de graisse", "Des écailles"],
+      "On la compare à la combinaison anti-g d'un pilote de chasse.", source=GC),
+    q("Combien de valvules de la jugulaire retiennent le sang quand la girafe boit, selon Futura ?", "Neuf",
+      ["Une", "Trois", "Cinquante"], "Ses muscles annulaires du cou aident aussi le sang à monter.", source=FG),
+    q("Combien de fois la tension artérielle de la girafe dépasse-t-elle celle de l'humain ?", "Deux fois",
+      ["Dix fois", "Cent fois", "Elle est plus basse"],
+      "Son cœur peut pomper 60 litres de sang par minute.", source=FG),
+    q("Qu'est-ce qui protège le cœur de la girafe contre la fibrose ?", "Des mutations génétiques",
+      ["Un régime d'épines", "Le froid de la nuit", "Une carapace osseuse"],
+      "Son cœur doit supporter en permanence une très forte pression.", source=DG),
+    q("Quelle particularité du cœur de la girafe lui fait pomper plus de sang à chaque battement ?",
+      "Un rythme électrique prolongé", ["Un cinquième ventricule", "Un cœur en double",
+                                        "Une absence de valves"],
+      "Sa tension très élevée l'oblige à envoyer assez de sang au cerveau.", source=DG),
+    q("Jusqu'à quel rythme bat le cœur d'une girafe qui court, d'après Frontiers for Young Minds ?",
+      "Jusqu'à 170 battements par minute", ["Jusqu'à 17", "Jusqu'à 1 700", "Jusqu'à 17 000"],
+      "Au repos, il bat de 40 à 90 fois par minute.", source=FY),
+    # Musaraignes et petits animaux
+    q("Quelle forme a le cœur des musaraignes du genre Sorex ?", "Allongée, avec de très grands ventricules",
+      ["Ronde comme une bille", "En forme de spirale", "Divisée en deux cœurs séparés"],
+      "Leurs artères coronaires sont aussi très grosses pour leur taille.", source=FM),
+    q("En combien de temps le sang fait-il le tour du corps d'une musaraigne ?", "En quelques secondes",
+      ["En une heure", "En une journée", "En une semaine"],
+      "Son cœur peut dépasser 1 000 battements par minute.", source=FM),
+    q("Quel record de fréquence cardiaque a-t-on mesuré chez la musaraigne étrusque ?",
+      "1 511 battements par minute", ["151 battements par minute", "15 battements par minute",
+                                      "15 110 battements par minute"],
+      "C'est le record pour un animal à sang chaud.", source=FY),
+    q("Quelle part du poids de la musaraigne étrusque son cœur représente-t-il ?", "Environ 1,2 %",
+      ["Environ 0,01 %", "Environ 12 %", "Environ 50 %"],
+      "Cette minuscule musaraigne pèse environ 2 g pour 4 cm.", source=FY),
+    q("Que fait le cœur de la musaraigne étrusque quand il fait froid ?", "Il rétrécit",
+      ["Il double de volume", "Il s'arrête", "Il change de couleur"],
+      "Elle a ainsi besoin de moins de nourriture.", source=FY),
+    q("Quelle part du poids d'un animal son cœur représente-t-il en général ?", "Environ 0,6 %",
+      ["Environ 6 %", "Environ 20 %", "Environ 60 %"],
+      "Chez le chien et le loup, c'est plutôt 0,8 %, chez le chat 0,35 %.", source=FY),
+    q("Combien de fois par minute bat environ le cœur d'une grande limace ?", "Environ 55",
+      ["Environ 5", "Environ 550", "Il ne bat pas"],
+      "Les espèces de limaces plus petites montent vers 90 battements.", source=FY),
+    q("Combien de fois un cœur humain bat-il environ au cours d'une vie, selon Frontiers ?",
+      "Environ 2,21 milliards", ["Environ 2 millions", "Environ 22 000", "Environ 2 000 milliards"],
+      "Le cœur d'un adulte pèse à peu près le poids d'un poing.", source=FY),
+    q("Combien de battements compte environ une vie de mammifère, selon un dossier de l'académie de "
+      "Versailles ?", "Environ 800 millions", ["Environ 8 000", "Environ 8 millions",
+                                               "Environ 800 milliards"],
+      "Le cœur humain bat en moyenne 100 000 fois par jour.", source=AV),
+    q("Pourquoi le cœur d'un petit animal bat-il plus vite, d'après le dossier de Versailles ?",
+      "Il est moins lourd à faire travailler", ["Il est plus froid", "Il a plus de cavités",
+                                                "Il est plus vieux"],
+      "Le sang y parcourt aussi moins de chemin entre deux battements.", source=AV),
+    # Émotions et cœur
+    q("Avec qui un chien peut-il synchroniser son rythme cardiaque ?", "Avec son maître",
+      ["Avec la Lune", "Avec les oiseaux", "Avec la marée"],
+      "La présence du maître rassure aussi les chiens effrayés par les feux d'artifice.", source=FA),
+    q("Que révèle le cœur d'un ours noir survolé par un drone ?", "Un stress qu'on ne voit pas de l'extérieur",
+      ["Une grande joie", "Un sommeil profond", "Rien du tout"],
+      "Le chat peut lui aussi être stressé par certaines caresses sans le montrer.", source=FA),
+    q("Que fait le cœur d'une oie cendrée quand un proche risque de perdre une bagarre ?",
+      "Il accélère encore davantage", ["Il s'arrête", "Il ralentit fortement", "Il ne change pas"],
+      "Les chercheurs parlent de contagion émotionnelle.", source=FA),
+    q("Quel animal domestique voit son cœur accélérer pendant un apprentissage, comme le cheval ?",
+      "La chèvre", ["Le poisson rouge", "Le canari", "La tortue"],
+      "Le rythme cardiaque sert à mesurer les émotions des animaux.", source=FA),
+    q("Lequel de ces animaux a le cœur le plus rapide au repos, d'après le Manuel vétérinaire MSD ?",
+      "Le hamster", ["Le cheval", "La vache", "La chèvre"],
+      "Son cœur bat de 300 à 600 fois par minute.", source=MV),
+    q("Quel animal de ferme a, au repos, un cœur battant de 28 à 40 fois par minute, selon le Manuel "
+      "vétérinaire MSD ?", "Le cheval", ["Le lapin", "Le poussin", "Le hamster"],
+      "Le bœuf bat un peu plus vite, de 36 à 60 fois par minute.", source=MV),
+    q("Quelle espérance de vie le Centre scientifique de Monaco donne-t-il à la baleine bleue ?",
+      "Environ 80 ans", ["Environ 8 ans", "Environ 300 ans", "Environ 1 000 ans"],
+      "Le mâle dont on a enregistré le cœur avait une quinzaine d'années.", source=CSM),
+    q("Combien de litres de sang sortent environ du cœur humain chaque jour ?", "Plus de 7 000",
+      ["Environ 7", "Environ 70", "Plus de 7 millions"],
+      "Cela fait environ 5 litres par minute.", source=AV),
+    q("Dans quelles régions vit la musaraigne pygmée, d'après Futura ?", "Les régions montagneuses d'Eurasie",
+      ["Les déserts d'Australie", "La banquise arctique", "Les forêts d'Amazonie"],
+      "Son nom scientifique est Sorex minutus.", source=FM),
+]}

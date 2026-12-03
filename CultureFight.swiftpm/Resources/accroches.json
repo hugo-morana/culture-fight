@@ -5064,5 +5064,131 @@
   "blagues": [
    "Maillon-Fort est toujours tout en haut de la chaîne, jusqu'au prochain."
   ]
+ },
+ {
+  "id": "fracturier",
+  "accroche": "Il a tout cassé, et tout réparé : fractures et radios.",
+  "blagues": [
+   "Fracturier fait signer son plâtre par chacun de ses adversaires."
+  ]
+ },
+ {
+  "id": "cartilegionnaire",
+  "accroche": "Il grandit à chaque combat : cartilage et croissance.",
+  "blagues": [
+   "Cartilégionnaire mesure un centimètre de plus le matin que le soir."
+  ]
+ },
+ {
+  "id": "quadricepteur",
+  "accroche": "Il gravit chaque marche d'un bond : muscles des jambes.",
+  "blagues": [
+   "Quadricepteur monte les escaliers quatre à quatre, même pour descendre."
+  ]
+ },
+ {
+  "id": "greffier",
+  "accroche": "Il inscrit chaque don dans son grand registre : greffes.",
+  "blagues": [
+   "Greffier a la plus belle écriture du tribunal, et le plus grand cœur."
+  ]
+ },
+ {
+  "id": "locimancien",
+  "accroche": "Il range chaque souvenir dans une pièce de son palais mental.",
+  "blagues": [
+   "Locimancien n'oublie jamais rien, sauf où il a posé sa clé."
+  ]
+ },
+ {
+  "id": "cardiorque",
+  "accroche": "Elle fait battre les cœurs de l'océan : cœurs des animaux.",
+  "blagues": [
+   "Cardiorque a un cœur gros comme ça ; et chez l'orque, c'est vrai."
+  ]
+ },
+ {
+  "id": "narinja",
+  "accroche": "Il te sent venir avant de te voir : odeurs et parfums.",
+  "blagues": [
+   "Narinja reconnaît chaque adversaire à son parfum."
+  ]
+ },
+ {
+  "id": "quinquinator",
+  "accroche": "Il chasse les moustiques et leurs fièvres : maladies tropicales.",
+  "blagues": [
+   "Quinquinator dort toujours sous sa moustiquaire, même en plein combat."
+  ]
+ },
+ {
+  "id": "regimental",
+  "accroche": "Il goûte la cuisine de chaque pays : régimes du monde.",
+  "blagues": [
+   "Régimental fait le salut militaire à chaque plat qu'on lui sert."
+  ]
+ },
+ {
+  "id": "calorifere",
+  "accroche": "Il forge l'énergie des aliments : calories.",
+  "blagues": [
+   "Calorifère compte les calories de son marteau : il en brûle beaucoup."
+  ]
+ },
+ {
+  "id": "croiseur",
+  "accroche": "Il croise les petits pois et les races : génétique.",
+  "blagues": [
+   "Croiseur a croisé un pois lisse et un pois ridé ; il a trouvé Mendel."
+  ]
+ },
+ {
+  "id": "pharmagicien",
+  "accroche": "Il fait apparaître les grands remèdes de l'histoire.",
+  "blagues": [
+   "Pharmagicien a trouvé un remède en oubliant une boîte de Petri."
+  ]
+ },
+ {
+  "id": "touristador",
+  "accroche": "Il agite les cartes postales de toutes les capitales.",
+  "blagues": [
+   "Touristador a visité chaque capitale ; il en a envoyé une carte à chacune."
+  ]
+ },
+ {
+  "id": "symbolame",
+  "accroche": "Elle connaît le sens de chaque étoile et de chaque couleur des drapeaux.",
+  "blagues": [
+   "Symbolame compte les étoiles des drapeaux pour s'endormir."
+  ]
+ },
+ {
+  "id": "gonfanonnier",
+  "accroche": "Il porte la bannière de chaque région et de chaque ville.",
+  "blagues": [
+   "Gonfanonnier a plus de bannières que de bras."
+  ]
+ },
+ {
+  "id": "caurisaire",
+  "accroche": "Elle paie en coquillages, en sel et en cacao : monnaies anciennes.",
+  "blagues": [
+   "Caurisaire a voulu payer en coquillages au supermarché ; ça n'a pas marché."
+  ]
+ },
+ {
+  "id": "polyglouton",
+  "accroche": "Il dévore les mots que personne ne sait traduire.",
+  "blagues": [
+   "Polyglouton a mangé un mot japonais ; il n'a pas su dire si c'était bon."
+  ]
+ },
+ {
+  "id": "urbanobile",
+  "accroche": "Il dessine des villes entières sur un plateau : urbanisme.",
+  "blagues": [
+   "Urbanobile ne se perd jamais : il a dessiné le plan."
+  ]
  }
 ]

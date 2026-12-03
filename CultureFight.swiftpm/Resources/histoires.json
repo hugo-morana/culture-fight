@@ -7190,5 +7190,185 @@
    "ecolosse",
    "compostueur"
   ]
+ },
+ {
+  "id": "fracturier",
+  "pays": "anatomia",
+  "lieu": "Les Catacombes d'Ossuaria",
+  "histoire": "Chevalier des Catacombes d'Ossuaria, Fracturier s'est cassé presque tous les os et revient toujours plus solide. Il connaît les fractures, le plâtre, les attelles, la radiographie, la consolidation des os et les entorses. Zombos le recolle ; Stéthosabre lui fait passer des radios.",
+  "liens": [
+   "zombos",
+   "stethosabre"
+  ]
+ },
+ {
+  "id": "cartilegionnaire",
+  "pays": "anatomia",
+  "lieu": "Les Catacombes d'Ossuaria",
+  "histoire": "Soldat des Catacombes d'Ossuaria, Cartilégionnaire grandit un peu plus chaque année. Il connaît le cartilage, les cartilages de croissance, la taille, les ménisques, le nez et les oreilles qui ne sont pas en os. Tibiathlète mesure ses jambes ; Crânedalier son crâne.",
+  "liens": [
+   "tibiathlete",
+   "cranedalier"
+  ]
+ },
+ {
+  "id": "quadricepteur",
+  "pays": "anatomia",
+  "lieu": "Le Dojo des Muscles",
+  "histoire": "Collecteur infatigable du Dojo des Muscles, Quadricepteur parcourt le royaume à pied. Il connaît le quadriceps, les ischio-jambiers, les mollets, le fessier, les muscles de la marche et du saut. Sprinterrible lui envie ses cuisses ; Tendonnerre surveille ses tendons.",
+  "liens": [
+   "sprinterrible",
+   "tendonnerre"
+  ]
+ },
+ {
+  "id": "greffier",
+  "pays": "anatomia",
+  "lieu": "Le Palais des Organes",
+  "histoire": "Greffier du Palais des Organes, il inscrit chaque organe qui change de corps. Il connaît les greffes, le don d'organes, la première greffe du cœur, la compatibilité, le rejet et la carte de donneur. Foiemplier le consulte ; Chirurgéant opère avec lui.",
+  "liens": [
+   "foiemplier",
+   "chirurgeant"
+  ]
+ },
+ {
+  "id": "locimancien",
+  "pays": "anatomia",
+  "lieu": "Le Palais des Organes",
+  "histoire": "Mage du Palais des Organes, Locimancien range chaque souvenir dans une pièce de son palais intérieur. Il connaît la méthode des loci, Simonide de Céos, les moyens mnémotechniques, les champions de mémoire et la répétition espacée. Hémisphérinx l'a formé ; Sommeilleur fixe ses souvenirs.",
+  "liens": [
+   "hemispherinx",
+   "sommeilleur"
+  ]
+ },
+ {
+  "id": "cardiorque",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Géante de Cardiopolis, Cardiorque a un cœur aussi lourd qu'un humain. Elle connaît le cœur de la baleine bleue, celui du colibri, la pieuvre à trois cœurs, la girafe et la vitesse du cœur chez les animaux. Globulancier la visite ; Orquebusier est son cousin.",
+  "liens": [
+   "globulancier",
+   "orquebusier"
+  ]
+ },
+ {
+  "id": "narinja",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Ninja de Cardiopolis, Narinja reconnaît chaque adversaire à son odeur. Il connaît le nez, l'odorat, les milliers d'odeurs, les parfums, Grasse, les nez de parfumerie et le flair des chiens. Papillogre goûte, lui renifle ; Cinq-Sensei l'a formé.",
+  "liens": [
+   "papillogre",
+   "cinq-sensei"
+  ]
+ },
+ {
+  "id": "quinquinator",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Gladiateur de Cardiopolis, Quinquinator combat les maladies des pays chauds. Il connaît le paludisme, la quinine, la fièvre jaune, la dengue, la moustiquaire et les médecins qui les ont étudiées. Moustiquetaire est son ennemi juré ; Vaccinquisiteur l'aide.",
+  "liens": [
+   "moustiquetaire",
+   "vaccinquisiteur"
+  ]
+ },
+ {
+  "id": "regimental",
+  "pays": "anatomia",
+  "lieu": "Le Palais des Organes",
+  "histoire": "Officier du Palais des Organes, Régimental a goûté les menus du monde entier. Il connaît le régime méditerranéen, le régime végétarien, la cuisine japonaise, les interdits alimentaires et ce que mangent les centenaires. Légumage le conseille ; Protéinator compare ses assiettes.",
+  "liens": [
+   "legumage",
+   "proteinator"
+  ]
+ },
+ {
+  "id": "calorifere",
+  "pays": "anatomia",
+  "lieu": "Le Palais des Organes",
+  "histoire": "Forgeron du Palais des Organes, Calorifère transforme chaque repas en chaleur. Il connaît les calories, l'énergie des aliments, les besoins du corps, le métabolisme et les dépenses du sport. Glucidragon lui fournit du sucre ; Sprinterrible brûle tout.",
+  "liens": [
+   "glucidragon",
+   "sprinterrible"
+  ]
+ },
+ {
+  "id": "croiseur",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Capitaine de Cardiopolis, Croiseur mélange les variétés comme il croise les mers. Il connaît Mendel et ses petits pois, les races de chiens, la sélection des plantes, les hybrides et le maïs. Chromosamouraï lit ses cartes ; Pommandant greffe ses arbres.",
+  "liens": [
+   "chromosamourai",
+   "pommandant"
+  ]
+ },
+ {
+  "id": "pharmagicien",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Magicien de Cardiopolis, Pharmagicien fait sortir des remèdes de son chapeau. Il connaît l'aspirine tirée du saule, la pénicilline de Fleming, l'insuline, la morphine et l'histoire des médicaments. Antibiotitan est son élève ; Pasteurion son maître.",
+  "liens": [
+   "antibiotitan",
+   "pasteurion"
+  ]
+ },
+ {
+  "id": "touristador",
+  "pays": "mappemondie",
+  "lieu": "La Route des Capitales",
+  "histoire": "Voyageur de la Route des Capitales, Touristador a visité chaque monument des capitales. Il connaît la tour Eiffel, le Colisée, Big Ben, le Kremlin, la Cité interdite et les monuments de chaque capitale. Eurodecapitator lui sert de guide ; Asiadecapitator l'emmène à Pékin.",
+  "liens": [
+   "eurodecapitator",
+   "asiadecapitator"
+  ]
+ },
+ {
+  "id": "symbolame",
+  "pays": "mappemondie",
+  "lieu": "La Place des Drapeaux",
+  "histoire": "Escrimeur de la Place des Drapeaux, Symbolame explique chaque couleur et chaque dessin. Il connaît les étoiles, les croissants, les croix nordiques, les soleils, les couleurs panafricaines et leur sens. Drapolancier lève ses couleurs ; Blasonneur décrit ses symboles.",
+  "liens": [
+   "drapolancier",
+   "blasonneur"
+  ]
+ },
+ {
+  "id": "gonfanonnier",
+  "pays": "mappemondie",
+  "lieu": "La Place des Drapeaux",
+  "histoire": "Porte-bannière de la Place des Drapeaux, Gonfanonnier défile avec les couleurs de chaque région. Il connaît les drapeaux de la Bretagne, de la Corse, de la Catalogne, des États américains, des villes et des provinces. Blasonneur décrit ses armoiries ; Bretonnerre agite le Gwenn ha du.",
+  "liens": [
+   "blasonneur",
+   "bretonnerre"
+  ]
+ },
+ {
+  "id": "caurisaire",
+  "pays": "mappemondie",
+  "lieu": "Le Marché des Monnaies",
+  "histoire": "Corsaire du Marché des Monnaies, Caurisaire paie avec des coquillages. Il connaît les cauris, le sel des salaires, les fèves de cacao des Aztèques, la monnaie de pierre de Yap et les premières monnaies. Troquemitaine fait affaire avec lui ; Numismage étudie ses trésors.",
+  "liens": [
+   "troquemitaine",
+   "numismage"
+  ]
+ },
+ {
+  "id": "polyglouton",
+  "pays": "mappemondie",
+  "lieu": "La Tour des Langues",
+  "histoire": "Ogre gourmand de la Tour des Langues, Polyglouton dévore des mots de toutes les langues. Il connaît les mots intraduisibles, les langues les plus longues, les langues sifflées, les mots les plus difficiles à prononcer et les records des langues. Babelgarde le nourrit ; Créolancier lui offre des mots.",
+  "liens": [
+   "babelgarde",
+   "creolancier"
+  ]
+ },
+ {
+  "id": "urbanobile",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "histoire": "Architecte du Grand Atlas, Urbanobile dessine les villes avant qu'on les construise. Il connaît les plans en damier, Brasília, Canberra, les villes nouvelles, les parcs urbains et les rues les plus longues. Cyclopolis habite ses villes ; Boulevardier admire ses avenues.",
+  "liens": [
+   "cyclopolis",
+   "boulevardier"
+  ]
  }
 ]
