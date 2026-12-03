@@ -493,9 +493,10 @@ struct CarteCollectionProfil: View {
 struct CarteReglagesSon: View {
     @AppStorage(ServiceAudio.cleMusique) private var musique = true
     @AppStorage(ServiceSons.cleEffets) private var effets = true
+    @AppStorage(SceneCombat.cleReglage) private var scenes = true
 
     var body: some View {
-        CarteFiche(titre: "Son", icone: "speaker.wave.2.fill", accent: Charte.or) {
+        CarteFiche(titre: "Son et animations", icone: "speaker.wave.2.fill", accent: Charte.or) {
             VStack(alignment: .leading, spacing: 6) {
                 Toggle(isOn: $musique) {
                     Label("Musique", systemImage: "music.note")
@@ -505,6 +506,13 @@ struct CarteReglagesSon: View {
                     Label("Effets sonores", systemImage: "speaker.wave.1")
                 }
                 .tint(Charte.or)
+                Toggle(isOn: $scenes) {
+                    Label("Scènes de combat", systemImage: "figure.martial.arts")
+                }
+                .tint(Charte.or)
+                TexteFiche(texte: "Les scènes de combat montrent chaque coup et chaque esquive en grand ; "
+                           + "un toucher les passe. Elles sont remplacées par des animations sobres "
+                           + "si « Réduire les animations » est activé dans les réglages de l'iPhone.")
                 TexteFiche(texte: "Le son se coupe aussi quand l'iPhone est en mode silencieux "
                            + "ou, pour la musique, quand vous écoutez déjà la vôtre.")
             }

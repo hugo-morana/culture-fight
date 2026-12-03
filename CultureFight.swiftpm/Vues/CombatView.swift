@@ -20,6 +20,10 @@ struct CombatView: View {
     @State private var esquives = [0, 0]
     @State private var touches = [0, 0]
     @Environment(\.accessibilityReduceMotion) private var mouvementReduit
+    /// Scène plein écran jouée après chaque réponse (coup, esquive, Contre), si le réglage est actif.
+    @State private var scene: SceneJouee?
+    @State private var scenesJouees = 0
+    @AppStorage(SceneCombat.cleReglage) private var scenesActives = true
     /// Présentation des deux équipes avec le « VS », puis pile ou face, avant la première question.
     @State private var presentation = true
     @State private var pileOuFace = false
@@ -87,6 +91,15 @@ struct CombatView: View {
             guard let id = attaque?.id else { return }
             try? await Task.sleep(for: .seconds(TempsAttaque.duree))
             if attaque?.id == id { attaque = nil }
+        }
+        .overlay {
+            if let scene {
+                SceneCombat(scene: scene) {
+                    withAnimation(.easeOut(duration: 0.25)) { self.scene = nil }
+                }
+                .id(scene.id)
+                .transition(.opacity)
+            }
         }
         .overlay {
             if controleur.estFini && controleur.estVictoire {
@@ -189,6 +202,10 @@ struct CombatView: View {
         case .question:
             elans[controleur.combat.attaquant] += 1
         case .resultat(let resultat):
+            if !mouvementReduit, scenesActives, let nouvelle = sceneDuResultat(resultat) {
+                scene = nouvelle
+                return
+            }
             animerLesIllustrations(resultat)
             guard let vise = campVise(resultat) else { return }
             let tireur = 1 - vise
@@ -205,6 +222,30 @@ struct CombatView: View {
         default:
             break
         }
+    }
+
+    /// La scène plein écran du tour qui vient d'être résolu : coup qui touche, esquive ou Contre.
+    private func sceneDuResultat(_ resultat: ResultatTour) -> SceneJouee? {
+        let defenseur = resultat.defenseurEstJoueur ? 0 : 1
+        let attaquant = 1 - defenseur
+        let att = controleur.combat.camps[attaquant].actif
+        let def = controleur.combat.camps[defenseur].actif
+        let issue: SceneJouee.Issue
+        if resultat.correct {
+            issue = resultat.degatsContre > 0 ? .contre(degats: resultat.degatsContre) : .esquive
+        } else {
+            issue = .touche(degats: resultat.degatsDefenseur, absorbes: resultat.degatsAbsorbes, ko: resultat.koDefenseur)
+        }
+        scenesJouees += 1
+        return SceneJouee(
+            id: scenesJouees,
+            attaquant: att.modele, defenseur: def.modele,
+            nomAttaquant: att.nom, nomDefenseur: def.nom,
+            attaquantEnBas: attaquant == 0,
+            issue: issue,
+            vitesse: resultat.vitesse,
+            pvAttaquant: (avant: att.pv + resultat.degatsContre, apres: att.pv, max: att.pvMax),
+            pvDefenseur: (avant: def.pv + resultat.degatsDefenseur, apres: def.pv, max: def.pvMax))
     }
 
     private var entete: some View {
