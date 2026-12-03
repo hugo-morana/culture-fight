@@ -6354,5 +6354,302 @@
    "hakapitale",
    "afrodecapitator"
   ]
+ },
+ {
+  "id": "oriflammeur",
+  "pays": "mappemondie",
+  "lieu": "La Place des Drapeaux",
+  "histoire": "Porte-drapeau de la Place des Drapeaux, Oriflammeur connaît les drapeaux les plus étonnants. Il sait tout des drapeaux d'Océanie, de la Croix du Sud, du drapeau non rectangulaire du Népal et des drapeaux les plus anciens. Drapeautomate le trouve original ; Vexillobarde chante ses couleurs.",
+  "liens": [
+   "drapeautomate",
+   "vexillobarde"
+  ]
+ },
+ {
+  "id": "infleau",
+  "pays": "mappemondie",
+  "lieu": "Le Marché des Monnaies",
+  "histoire": "Marchand redouté du Marché des Monnaies, Infléau fait grimper les prix à chaque coup. Il connaît l'inflation, le pouvoir d'achat, le prix de la baguette au fil du temps, l'hyperinflation et le rôle des banques centrales. Bourselame le surveille ; Dollarbalète compte ses pièces.",
+  "liens": [
+   "bourselame",
+   "dollarbalete"
+  ]
+ },
+ {
+  "id": "patoisard",
+  "pays": "mappemondie",
+  "lieu": "La Tour des Langues",
+  "histoire": "Voyageur de la Tour des Langues, Patoisard dit bonjour de dix façons sans quitter la France. Il connaît le breton, l'occitan, le basque, le corse, l'alsacien, le créole et les langues régionales. Bretonnerre l'écoute ; Babelgarde note ses mots.",
+  "liens": [
+   "bretonnerre",
+   "babelgarde"
+  ]
+ },
+ {
+  "id": "signalame",
+  "pays": "mappemondie",
+  "lieu": "La Tour des Langues",
+  "histoire": "Messagère silencieuse de la Tour des Langues, Signalame parle avec les mains. Elle connaît la langue des signes, l'abbé de l'Épée, le braille, le sémaphore, les signaux de fumée et le langage des gestes. Alphabarbare apprend ses signes ; Morsaire lui répond en morse.",
+  "liens": [
+   "alphabarbare",
+   "morsaire"
+  ]
+ },
+ {
+  "id": "lutecien",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "histoire": "Citadin du Grand Atlas, Lutécien a vécu dans chaque grande ville de France. Il connaît Paris, Lyon, Marseille, Toulouse, Lille, Bordeaux, leurs surnoms, leurs monuments et leurs anciens noms. Cyclopolis le trouve chauvin ; Shérifecture vérifie ses préfectures.",
+  "liens": [
+   "cyclopolis",
+   "sherifecture"
+  ]
+ },
+ {
+  "id": "campagnator",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "histoire": "Gladiateur du Grand Atlas, Campagnator a vu les villages se vider et les villes grandir. Il connaît l'exode rural, l'urbanisation, les mégapoles, la part des urbains dans le monde et les villages qui revivent. Hordemographe compte les habitants ; Nomadator préfère bouger.",
+  "liens": [
+   "hordemographe",
+   "nomadator"
+  ]
+ },
+ {
+  "id": "cigognard",
+  "pays": "mappemondie",
+  "lieu": "La Province d'Hexagonie",
+  "histoire": "Chevalier des terres du nord de la Province d'Hexagonie, Cigognard revient chaque printemps sur son clocher. Il connaît l'Alsace, la Lorraine, la Champagne, les Hauts-de-France, leurs départements, leurs beffrois et leurs spécialités. Bretonnerre est son voisin ; Cigalier lui envie la neige.",
+  "liens": [
+   "bretonnerre",
+   "cigalier"
+  ]
+ },
+ {
+  "id": "toponymage",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "histoire": "Archiviste du Grand Atlas, Toponymage se souvient de tous les anciens noms. Il connaît la Perse devenue Iran, Ceylan devenu Sri Lanka, le Siam devenu Thaïlande, la Birmanie et les pays qui ont changé de nom. Frontiero met ses cartes à jour ; Décolonel lui dicte les dates.",
+  "liens": [
+   "frontiero",
+   "decolonel"
+  ]
+ },
+ {
+  "id": "theieros",
+  "pays": "mappemondie",
+  "lieu": "Le Marché des Monnaies",
+  "histoire": "Héros du Marché des Monnaies, Théiéros ne combat jamais sans une boisson chaude. Il connaît le thé, sa cérémonie au Japon, le café et son origine en Éthiopie, le cacao des Mayas et le chocolat. Épicerbère lui vend sa cannelle ; Pâtissabre lui sert les gâteaux.",
+  "liens": [
+   "epicerbere",
+   "patissabre"
+  ]
+ },
+ {
+  "id": "hanamiral",
+  "pays": "mappemondie",
+  "lieu": "Capitalia",
+  "histoire": "Amiral des fêtes de Capitalia, Hanamiral suit les saisons d'un port à l'autre. Il connaît le hanami des cerisiers, Holi et ses couleurs, Thanksgiving, les vendanges, les fêtes des moissons et du printemps. Calendragon fixe ses dates ; Carnavaleureux défile avec lui.",
+  "liens": [
+   "calendragon",
+   "carnavaleureux"
+  ]
+ },
+ {
+  "id": "australopitheros",
+  "pays": "chronie",
+  "lieu": "Le Quartier antique",
+  "histoire": "Ancêtre du Quartier antique, Australopithéros est le premier à s'être tenu debout. Il connaît Lucy, Toumaï, les australopithèques, Homo habilis, Homo erectus, Homo sapiens et le berceau africain de l'humanité. Néandertalion est son lointain cousin ; Lascauxboy peint son portrait.",
+  "liens": [
+   "neandertalion",
+   "lascauxboy"
+  ]
+ },
+ {
+  "id": "embaumerang",
+  "pays": "chronie",
+  "lieu": "Le Quartier antique",
+  "histoire": "Gardien des tombes du Quartier antique, Embaumerang revient toujours, comme son boomerang. Il connaît la momification, les bandelettes, les vases canopes, les sarcophages, la Vallée des Rois et la malédiction de Toutânkhamon. Momiephis est son maître ; Scarabattant veille sur lui.",
+  "liens": [
+   "momiephis",
+   "scarabattant"
+  ]
+ },
+ {
+  "id": "triremeur",
+  "pays": "chronie",
+  "lieu": "Le Quartier antique",
+  "histoire": "Rameur infatigable du Quartier antique, Trirèmeur a fait reculer la flotte perse. Il connaît les guerres médiques, Marathon, Salamine, la trirème, Thémistocle et Darius. Thermopyl-ou-Face tient la passe ; Parthénombre lui offre une couronne.",
+  "liens": [
+   "thermopyl-ou-face",
+   "parthenombre"
+  ]
+ },
+ {
+  "id": "louvetier",
+  "pays": "chronie",
+  "lieu": "Le Quartier antique",
+  "histoire": "Gardien des sept collines du Quartier antique, Louvetier raconte comment tout a commencé. Il connaît Romulus et Rémus, la louve, 753 avant J.-C., les rois de Rome et la naissance de la République. Sénatorc lui doit sa ville ; Légionel garde ses collines.",
+  "liens": [
+   "senatorc"
+  ]
+ },
+ {
+  "id": "centanaire",
+  "pays": "chronie",
+  "lieu": "La Citadelle médiévale",
+  "histoire": "Vieux chevalier de la Citadelle médiévale, Centanaire a combattu plus de cent ans. Il connaît la guerre de Cent Ans, Jeanne d'Arc, Orléans, Crécy, Du Guesclin et le sacre de Charles VII à Reims. Azincourt-Circuit se souvient de sa défaite ; Hugues Cape-et-Épée est son ancêtre.",
+  "liens": [
+   "azincourt-circuit",
+   "hugues-cape-et-epee"
+  ]
+ },
+ {
+  "id": "mananticore",
+  "pays": "chronie",
+  "lieu": "La Citadelle médiévale",
+  "histoire": "Bête de la Citadelle médiévale, Mananticore a la queue d'un monstre mais la vie d'un paysan. Elle connaît la vie des serfs, les foires, les corporations, les moulins, la dîme, les fêtes et la nourriture au Moyen Âge. Donjonnier est son seigneur ; Moinéclair note ses récoltes.",
+  "liens": [
+   "donjonnier"
+  ]
+ },
+ {
+  "id": "panacheros",
+  "pays": "chronie",
+  "lieu": "Le Palais des Temps modernes",
+  "histoire": "Héros du Palais des Temps modernes, Panachéros rallie ses troupes autour de son panache blanc. Il connaît les guerres de Religion, la Saint-Barthélemy, Henri IV, l'édit de Nantes, Sully et la poule au pot. Chambordeur l'a précédé ; Bourbonze est son héritier.",
+  "liens": [
+   "chambordeur",
+   "bourbonze"
+  ]
+ },
+ {
+  "id": "perruquetaire",
+  "pays": "chronie",
+  "lieu": "Le Palais des Temps modernes",
+  "histoire": "Courtisan du Palais des Temps modernes, Perruquetaire a vu la fin de la monarchie. Il connaît Louis XV, Louis XVI, Marie-Antoinette, le Petit Trianon, la guerre de Sept Ans et la crise financière d'avant 1789. Versaillard lui ouvre ses salons ; Grenadéclaration annonce la suite.",
+  "liens": [
+   "versaillard",
+   "grenadeclaration"
+  ]
+ },
+ {
+  "id": "bicornard",
+  "pays": "chronie",
+  "lieu": "Le Palais des Temps modernes",
+  "histoire": "Vétéran du Palais des Temps modernes, Bicornard a suivi Bonaparte des Alpes jusqu'aux pyramides. Il connaît les campagnes d'Italie, Arcole, la campagne d'Égypte, les savants de l'expédition et la pierre de Rosette. Napoléonin le commande ; Scribouillard lui traduit les hiéroglyphes.",
+  "liens": [
+   "scribouillard"
+  ]
+ },
+ {
+  "id": "brousseur",
+  "pays": "chronie",
+  "lieu": "Le Palais des Temps modernes",
+  "histoire": "Voyageur du Palais des Temps modernes, Brousseur a rempli les blancs des cartes. Il connaît Livingstone, Stanley, René Caillié à Tombouctou, la source du Nil et les grandes expéditions du XIXe siècle. Boussolat l'a inspiré ; Australame part vers les pôles.",
+  "liens": [
+   "boussolat",
+   "australame"
+  ]
+ },
+ {
+  "id": "schengendarme",
+  "pays": "chronie",
+  "lieu": "Le Quartier contemporain",
+  "histoire": "Gardien des frontières ouvertes du Quartier contemporain, Schengendarme laisse passer tout le monde en souriant. Il connaît la CECA, le traité de Rome, l'euro, l'espace Schengen, Robert Schuman, Simone Veil et le Parlement européen. Diplomage signe ses traités ; Douanier-Rouge le trouve trop gentil.",
+  "liens": [
+   "diplomage",
+   "douanier-rouge"
+  ]
+ },
+ {
+  "id": "neoclassabre",
+  "pays": "palettia",
+  "lieu": "La Galerie des Maîtres",
+  "histoire": "Bretteur de la Galerie des Maîtres, Néoclassabre peint des batailles sur des toiles immenses. Il connaît Poussin, David, Ingres, Delacroix, Géricault, Courbet et la grande peinture française. Chevalier Renoir lui succède ; Da Vincible le trouve bien sérieux.",
+  "liens": [
+   "chevalier-renoir",
+   "da-vincible"
+  ]
+ },
+ {
+  "id": "aquarellame",
+  "pays": "palettia",
+  "lieu": "Les Jardins impressionnistes",
+  "histoire": "Peintre des Jardins impressionnistes, Aquarellame mélange les couleurs en un éclair. Elle connaît les couleurs primaires, les pigments, la fresque, la peinture à l'huile, l'aquarelle, la gouache et le bleu outremer. Pointilleux lui emprunte ses couleurs ; Picassassin les mélange.",
+  "liens": [
+   "pointilleux",
+   "picassassin"
+  ]
+ },
+ {
+  "id": "colossarde",
+  "pays": "palettia",
+  "lieu": "La Vallée des Monuments",
+  "histoire": "Géante de la Vallée des Monuments, Colossarde regarde les autres statues de haut. Elle connaît la statue de la Liberté, le Christ Rédempteur de Rio, les moaïs de l'île de Pâques, le colosse de Rhodes et le Sphinx. Bronzeur l'a coulée ; Statuminator la trouve immense.",
+  "liens": [
+   "bronzeur",
+   "statuminator"
+  ]
+ },
+ {
+  "id": "colonnel",
+  "pays": "palettia",
+  "lieu": "La Vallée des Monuments",
+  "histoire": "Officier de la Vallée des Monuments, Colonnel commande des rangées de colonnes au garde-à-vous. Il connaît les ordres dorique, ionique et corinthien, le Parthénon, le Panthéon de Rome, les temples et les frontons. Pyramidragon le salue ; Aquéductor lui doit ses arches.",
+  "liens": [
+   "pyramidragon",
+   "aqueductor"
+  ]
+ },
+ {
+  "id": "casse-noisetier",
+  "pays": "palettia",
+  "lieu": "L'Opéra de Pinceaurence",
+  "histoire": "Soldat de l'Opéra de Pinceaurence, Casse-Noisetier s'anime chaque soir de Noël. Il connaît Tchaïkovski, Rachmaninov, Stravinsky, Moussorgski, Rimski-Korsakov et les ballets russes. Pointe-Lame danse avec lui ; Symphonaute dirige ses ballets.",
+  "liens": [
+   "pointe-lame",
+   "symphonaute"
+  ]
+ },
+ {
+  "id": "breakdancelot",
+  "pays": "palettia",
+  "lieu": "L'Opéra de Pinceaurence",
+  "histoire": "Chevalier des rues de l'Opéra de Pinceaurence, Breakdancelot gagne ses duels en battle. Il connaît le hip-hop, le breakdance, le popping, la danse contemporaine et l'entrée du breaking aux Jeux olympiques. Salsabre le défie ; Pointe-Lame découvre ses pas.",
+  "liens": [
+   "salsabre",
+   "pointe-lame"
+  ]
+ },
+ {
+  "id": "guitarbare",
+  "pays": "palettia",
+  "lieu": "L'Opéra de Pinceaurence",
+  "histoire": "Barbare musicien de l'Opéra de Pinceaurence, Guitarbare fait trembler la salle d'un seul accord. Il connaît la guitare, la harpe, le luth, la mandoline, le banjo, la guitare électrique et ses grands virtuoses. Violoncelte l'accompagne ; Percussionnaire tient le rythme.",
+  "liens": [
+   "violoncelte",
+   "percussionnaire"
+  ]
+ },
+ {
+  "id": "stradivarion",
+  "pays": "palettia",
+  "lieu": "L'Opéra de Pinceaurence",
+  "histoire": "Artisan de l'Opéra de Pinceaurence, Stradivarion fabrique des violons qui chantent pendant des siècles. Il connaît Stradivarius, la lutherie, les bois de résonance, Mirecourt, la fabrication des pianos et des cuivres. Violoncelte lui doit son violoncelle ; Saxofaune son saxophone.",
+  "liens": [
+   "violoncelte",
+   "saxofaune"
+  ]
+ },
+ {
+  "id": "zoomeur",
+  "pays": "palettia",
+  "lieu": "Le Grand Musée de Pinceaurence",
+  "histoire": "Photographe du Grand Musée de Pinceaurence, Zoomeur attend des heures pour l'image parfaite. Il connaît la photographie animalière, le téléobjectif, l'affût, les grands photographes de nature et Yann Arthus-Bertrand. Polaroïdeur lui prête du matériel ; Clichéros admire ses clichés.",
+  "liens": [
+   "polaroideur",
+   "clicheros"
+  ]
  }
 ]
