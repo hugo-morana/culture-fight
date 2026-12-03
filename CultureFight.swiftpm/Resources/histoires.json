@@ -7667,5 +7667,634 @@
    "louvre-boite",
    "museomage"
   ]
+ },
+ {
+  "id": "restaurator",
+  "pays": "palettia",
+  "lieu": "Le Grand Musée de Pinceaurence",
+  "histoire": "Gladiateur patient du Grand Musée de Pinceaurence, Restaurator rend leurs couleurs aux chefs-d'œuvre. Il connaît la restauration des tableaux, le nettoyage des vernis, la chapelle Sixtine, Notre-Dame de Paris restaurée et la conservation des œuvres. Faussairon le craint ; Louvre-Boîte lui confie ses trésors.",
+  "liens": [
+   "faussairon",
+   "louvre-boite"
+  ]
+ },
+ {
+  "id": "couturion",
+  "pays": "palettia",
+  "lieu": "Les Jardins impressionnistes",
+  "histoire": "Couturier des Jardins impressionnistes, Couturion habille chaque époque. Il connaît la toge, la crinoline, le corset, la haute couture, Coco Chanel, la petite robe noire et l'histoire du costume. Tapissacre lui fournit les tissus ; Perruquetaire pose pour lui.",
+  "liens": [
+   "tapissacre",
+   "perruquetaire"
+  ]
+ },
+ {
+  "id": "quichotteur",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Chevalier d'Homéropolis, Quichotteur combat les moulins à vent qu'il prend pour des géants. Il connaît Cervantès, Tolstoï, Dickens, Dostoïevski, Jane Austen, Melville et les grands romans du monde. Dumasquetaire est son ami ; Hugolem lui prête ses livres.",
+  "liens": [
+   "dumasquetaire",
+   "hugolem"
+  ]
+ },
+ {
+  "id": "comptinja",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Petit ninja d'Homéropolis, Comptinja attaque en chantant des comptines. Il connaît les comptines, les berceuses, les jeux de doigts, Robert Desnos, Maurice Carême, Jacques Prévert pour enfants et les rondes. Slameur lui prête son micro ; Rimbaudxeur trouve ça trop sage.",
+  "liens": [
+   "slameur",
+   "rimbaudxeur"
+  ]
+ },
+ {
+  "id": "arlesabre",
+  "pays": "fabulie",
+  "lieu": "La Bibliothèque des Légendes",
+  "histoire": "Farceur de la Bibliothèque des Légendes, Arlesabre improvise chaque combat. Il connaît la commedia dell'arte, Arlequin, Polichinelle, Colombine, Pantalon, les masques de théâtre et Goldoni. Molièrator s'en est inspiré ; Brigadier lui ouvre la scène.",
+  "liens": [
+   "molierator",
+   "brigadier"
+  ]
+ },
+ {
+  "id": "ficellier",
+  "pays": "fabulie",
+  "lieu": "La Bibliothèque des Légendes",
+  "histoire": "Montreur de la Bibliothèque des Légendes, Ficellier fait combattre ses marionnettes pour lui. Il connaît les marionnettes à fils, Guignol à Lyon, le bunraku japonais, le théâtre d'ombres et les marionnettes géantes. Arlesabre joue dans ses spectacles ; Fablieutenant le regarde.",
+  "liens": [
+   "arlesabre",
+   "fablieutenant"
+  ]
+ },
+ {
+  "id": "palabreur",
+  "pays": "fabulie",
+  "lieu": "La Bibliothèque des Légendes",
+  "histoire": "Conteur de la Bibliothèque des Légendes, Palabreur réunit tout le village sous l'arbre à palabres. Il connaît les griots, Anansi l'araignée, Leuk le lièvre, les contes d'Afrique, des Antilles et d'Amérique. Sabrazade échange ses histoires ; Baobabarbare lui prête son ombre.",
+  "liens": [
+   "sabrazade",
+   "baobabarbare"
+  ]
+ },
+ {
+  "id": "feeroce",
+  "pays": "fabulie",
+  "lieu": "La Bibliothèque des Légendes",
+  "histoire": "Fée de la Bibliothèque des Légendes, Féeroce est gentille jusqu'à ce qu'on la contrarie. Elle connaît les fées, les marraines, les lutins, les sorcières, les elfes, les farfadets et leur rôle dans les contes. Korriganne est sa cousine ; Pantouflame lui doit sa robe.",
+  "liens": [
+   "korriganne",
+   "pantouflame"
+  ]
+ },
+ {
+  "id": "obolier",
+  "pays": "fabulie",
+  "lieu": "Le Mont des Dieux",
+  "histoire": "Passeur du Mont des Dieux, Obolier demande une pièce à chaque voyageur. Il connaît Hadès, le Styx, Charon, Cerbère, les Champs Élysées, le Tartare, Perséphone et les héros descendus aux Enfers. Cerberserker garde sa rive ; Narcissabre lui raconte Orphée.",
+  "liens": [
+   "cerberserker",
+   "narcissabre"
+  ]
+ },
+ {
+  "id": "runelame",
+  "pays": "fabulie",
+  "lieu": "Le Mont des Dieux",
+  "histoire": "Magicienne du Mont des Dieux, Runelame écrit des sorts sur sa lame. Elle connaît les runes, le futhark, les pierres runiques, Odin qui les découvrit, les seidr et les sorcières nordiques. Sagaillard lit ses inscriptions ; Paléolinguard les déchiffre.",
+  "liens": [
+   "sagaillard",
+   "paleolinguard"
+  ]
+ },
+ {
+  "id": "ziggourageux",
+  "pays": "fabulie",
+  "lieu": "Le Mont des Dieux",
+  "histoire": "Héros du Mont des Dieux, Ziggourageux a cherché le secret de la vie éternelle. Il connaît l'épopée de Gilgamesh, Enkidu, le Déluge mésopotamien, Ishtar, Babylone et les ziggourats. Anubarbare est son voisin ; Totemplier l'invite à table.",
+  "liens": [
+   "anubarbare",
+   "totemplier"
+  ]
+ },
+ {
+  "id": "taoisabre",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Sage guerrier d'Homéropolis, Taoïsabre gagne sans presque combattre. Il connaît Confucius, Lao-tseu, le Tao, le yin et le yang, Sun Tzu et l'Art de la guerre, et les grandes sagesses d'Asie. Stoïcien partage son calme ; Dialectigre débat avec lui.",
+  "liens": [
+   "stoicien",
+   "dialectigre"
+  ]
+ },
+ {
+  "id": "ockhaman",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Penseur d'Homéropolis, Ockhaman tranche toujours en faveur de l'explication la plus simple. Il connaît le rasoir d'Ockham, Francis Bacon, la méthode expérimentale, Karl Popper, le doute et la différence entre croire et savoir. Descartouche partage son doute ; Dialectigre ses arguments.",
+  "liens": [
+   "descartouche",
+   "dialectigre"
+  ]
+ },
+ {
+  "id": "homonymoine",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Moine copiste d'Homéropolis, Homonymoine ne confond jamais un ver, un verre et un vert. Il connaît les homonymes, les homophones, les paronymes, les faux amis et les pièges du français. Accentaure l'aide ; Calembourrin en fait des blagues.",
+  "liens": [
+   "accentaure",
+   "calembourrin"
+  ]
+ },
+ {
+  "id": "semainier",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Chevalier d'Homéropolis, Semainier sait pourquoi lundi s'appelle lundi. Il connaît l'origine des jours de la semaine, des mois, des planètes et des fêtes, de la Lune à Mars et de Janus à Auguste. Latinquisiteur lui donne les racines ; Calendragon les dates.",
+  "liens": [
+   "latinquisiteur",
+   "calendragon"
+  ]
+ },
+ {
+  "id": "minutaure",
+  "pays": "calculie",
+  "lieu": "L'Arène des Tables",
+  "histoire": "Gardien de l'Arène des Tables, Minutaure calcule les durées plus vite que son ombre. Il connaît les conversions d'heures, de minutes et de secondes, les années bissextiles, les fuseaux horaires et les calculs de dates. Multiplicator l'aide ; Calendragon le consulte.",
+  "liens": [
+   "multiplicator",
+   "calendragon"
+  ]
+ },
+ {
+  "id": "factorisator",
+  "pays": "calculie",
+  "lieu": "La Bibliothèque infinie",
+  "histoire": "Gladiateur de la Bibliothèque infinie, Factorisator range chaque expression en un éclair. Il connaît le calcul littéral, le développement, la factorisation, les identités remarquables et la distributivité. Ninjalgèbre l'entraîne ; Parenthésar fixe les règles.",
+  "liens": [
+   "ninjalgebre",
+   "parenthesar"
+  ]
+ },
+ {
+  "id": "volumastodonte",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Géant de Pythagopolis, Volumastodonte mesure tout ce qu'il peut porter. Il connaît les aires du carré, du rectangle et du disque, les volumes du cube, du cylindre et de la sphère et les conversions de litres. Origamouraï lui plie des solides ; Pi-Rate calcule ses cercles.",
+  "liens": [
+   "origamourai",
+   "pi-rate"
+  ]
+ },
+ {
+  "id": "latitudor",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Matador de Pythagopolis, Latitudor sait toujours où il se trouve. Il connaît la latitude, la longitude, le méridien de Greenwich, l'équateur, les échelles des cartes, les projections et les coordonnées. Caravelion lui doit sa route ; Satellitesse le guide.",
+  "liens": [
+   "caravelion",
+   "satellitesse"
+  ]
+ },
+ {
+  "id": "zerheros",
+  "pays": "calculie",
+  "lieu": "Les Portes du Reste",
+  "histoire": "Héros discret des Portes du Reste, Zérhéros vaut rien mais change tout. Il connaît l'histoire du zéro, Brahmagupta, les nombres négatifs, les températures sous zéro, les altitudes sous la mer et les dettes. Romanumérus ne le connaissait pas ; Impairial le classe pair.",
+  "liens": [
+   "romanumerus",
+   "impairial"
+  ]
+ },
+ {
+  "id": "code-barbare",
+  "pays": "calculie",
+  "lieu": "Les Portes du Reste",
+  "histoire": "Barbare des Portes du Reste, Code-Barbare lit les nombres cachés partout. Il connaît les codes-barres, les ISBN, le numéro de sécurité sociale, les plaques d'immatriculation, les codes postaux et la clé de contrôle. Cryptogarde garde ses secrets ; Postillon utilise ses codes.",
+  "liens": [
+   "cryptogarde",
+   "postillon"
+  ]
+ },
+ {
+  "id": "dilemmatador",
+  "pays": "calculie",
+  "lieu": "L'Arène des Tables",
+  "histoire": "Stratège de l'Arène des Tables, Dilemmatador prévoit toujours le coup de l'autre. Il connaît la théorie des jeux, le dilemme du prisonnier, John Nash, pierre-feuille-ciseaux, les jeux à somme nulle et la coopération. Échecavalier joue avec lui ; Paradoxard lui tend des pièges.",
+  "liens": [
+   "echecavalier",
+   "paradoxard"
+  ]
+ },
+ {
+  "id": "point-de-fuyard",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Peintre de Pythagopolis, Point-de-Fuyard dessine des routes qui partent à l'infini. Il connaît la perspective, Brunelleschi, Dürer, Escher, la géométrie dans l'art, les fractales et les proportions des peintres. Da Vincible l'admire ; Phidélité lui apprend le nombre d'or.",
+  "liens": [
+   "da-vincible",
+   "phidelite"
+  ]
+ },
+ {
+  "id": "bricolosse",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Inventeur maladroit de Pythagopolis, Bricolosse rate souvent et découvre parfois. Il connaît les découvertes accidentelles, la pénicilline, le micro-ondes, le post-it, le velcro, les rayons X et les inventions ratées. Eurêkatana se moque de lui ; Brevetéran garde ses brevets.",
+  "liens": [
+   "eurekatana",
+   "breveteran"
+  ]
+ },
+ {
+  "id": "octetitan",
+  "pays": "calculie",
+  "lieu": "La Bibliothèque infinie",
+  "histoire": "Géant de la Bibliothèque infinie, Octetitan retient tout ce qu'on lui confie. Il connaît le bit, l'octet, le kilo, le méga, le giga et le téraoctet, les disquettes, les clés USB, le cloud et les data centers. Bitking range ses données ; Processeigneur les calcule.",
+  "liens": [
+   "bitking",
+   "processeigneur"
+  ]
+ },
+ {
+  "id": "shinkansamourai",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Samouraï de Pythagopolis, Shinkansamouraï file sans toucher les rails. Il connaît le TGV, le Shinkansen, le train à sustentation magnétique, les records de vitesse sur rail et l'Eurostar. Locomotaure est son ancêtre ; Métronaute préfère les arrêts fréquents.",
+  "liens": [
+   "locomotaure",
+   "metronaute"
+  ]
+ },
+ {
+  "id": "rond-pointier",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Chevalier des carrefours de Pythagopolis, Rond-Pointier fait tourner tout le monde dans le bon sens. Il connaît les panneaux, le code de la route, les ronds-points, les feux tricolores, les autoroutes et la conduite à gauche. Pistonnier respecte ses feux ; Pédalladin ses pistes.",
+  "liens": [
+   "pistonnier",
+   "pedalladin"
+  ]
+ },
+ {
+  "id": "sans-filou",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Petit malin de Pythagopolis, Sans-Filou envoie des messages à travers les murs. Il connaît les ondes radio, le Wi-Fi, les réseaux mobiles, la 4G et la 5G, les antennes relais et Hedy Lamarr. Radiomage lui parle des ondes ; Allôsaure lui prête son téléphone.",
+  "liens": [
+   "radiomage",
+   "allosaure"
+  ]
+ },
+ {
+  "id": "fournaisier",
+  "pays": "geonie",
+  "lieu": "Le Pic Brasier",
+  "histoire": "Forgeron du Pic Brasier, Fournaisier travaille sur l'un des volcans les plus actifs du monde. Il connaît le Piton de la Fournaise, la montagne Pelée, la Soufrière, les volcans de Mayotte et de Polynésie. Volcanîlot est son voisin ; Éruptor lui raconte 1902.",
+  "liens": [
+   "volcanilot",
+   "eruptor"
+  ]
+ },
+ {
+  "id": "ondotank",
+  "pays": "geonie",
+  "lieu": "La Faille de Sismonde",
+  "histoire": "Blindé de la Faille de Sismonde, Ondotank sent chaque secousse avant tout le monde. Il connaît les ondes P et S, les ondes de surface, l'épicentre, l'hypocentre et la façon de localiser un séisme. Magnitudoka lit ses mesures ; Sismogre le fait trembler.",
+  "liens": [
+   "magnitudoka",
+   "sismogre"
+  ]
+ },
+ {
+  "id": "sourcier",
+  "pays": "geonie",
+  "lieu": "Le Delta des Mille Fleuves",
+  "histoire": "Sourcier du Delta des Mille Fleuves, il trouve toujours d'où vient l'eau. Il connaît les sources de la Seine, de la Loire et du Nil, les bassins versants, les affluents et les lignes de partage des eaux. Loirenard remonte jusqu'à lui ; Deltaurus l'attend en bas.",
+  "liens": [
+   "loirenard",
+   "deltaurus"
+  ]
+ },
+ {
+  "id": "inondator",
+  "pays": "geonie",
+  "lieu": "Le Delta des Mille Fleuves",
+  "histoire": "Gladiateur du Delta des Mille Fleuves, Inondator sort de son lit quand il se fâche. Il connaît les crues, la crue de la Seine de 1910, le zouave du pont de l'Alma, les digues et la prévention des inondations. Barrageur le retient ; Nilomaître mesure ses crues.",
+  "liens": [
+   "barrageur",
+   "nilomaitre"
+  ]
+ },
+ {
+  "id": "victorieux",
+  "pays": "geonie",
+  "lieu": "Le Grand Lac Miroir",
+  "histoire": "Champion du Grand Lac Miroir, Victorieux nage d'un lac africain à l'autre. Il connaît les lacs Victoria, Tanganyika, Malawi et Tchad, le lac Retba rose et les sources du Nil. Titicacatcheur est son rival ; Cratérine lui parle du lac Nyos.",
+  "liens": [
+   "titicacatcheur",
+   "craterine"
+  ]
+ },
+ {
+  "id": "skippirate",
+  "pays": "geonie",
+  "lieu": "Port-Abysse",
+  "histoire": "Navigateur solitaire de Port-Abysse, Skippirate fait le tour du monde sans escale. Il connaît le Vendée Globe, la Route du Rhum, la Transat, Éric Tabarly, Florence Arthaud et les records de traversée. Corsalaire le trouve fou ; Marée-Chal lui donne les courants.",
+  "liens": [
+   "corsalaire",
+   "maree-chal"
+  ]
+ },
+ {
+  "id": "kilimandjarl",
+  "pays": "geonie",
+  "lieu": "Les Monts Glaciaires",
+  "histoire": "Seigneur des sommets lointains des Monts Glaciaires, Kilimandjarl a gravi les toits de deux continents. Il connaît le Kilimandjaro, le mont Kenya, l'Atlas, l'Aconcagua, les Andes et le Chimborazo. Himalayakuza lui envie ses neiges équatoriales ; Everyeti le salue.",
+  "liens": [
+   "himalayakuza",
+   "everyeti"
+  ]
+ },
+ {
+  "id": "bouquetinja",
+  "pays": "geonie",
+  "lieu": "Les Monts Glaciaires",
+  "histoire": "Ninja des falaises des Monts Glaciaires, Bouquetinja saute de rocher en rocher sans glisser. Il connaît le bouquetin, le chamois, la marmotte, le gypaète, l'edelweiss et la vie en altitude. Rongeurrier lui présente les marmottes ; Rapaladin le survole.",
+  "liens": [
+   "rongeurrier",
+   "rapaladin"
+  ]
+ },
+ {
+  "id": "meharistocrate",
+  "pays": "geonie",
+  "lieu": "Le Désert des Dunes Chantantes",
+  "histoire": "Noble des sables du Désert des Dunes Chantantes, Méharistocrate guide les caravanes par les étoiles. Il connaît les Touaregs, les Bédouins, les caravanes de sel, Tombouctou et les routes du désert. Sahamelouk lui prête ses dromadaires ; Oasissin l'accueille.",
+  "liens": [
+   "sahamelouk",
+   "oasissin"
+  ]
+ },
+ {
+  "id": "indonesirene",
+  "pays": "geonie",
+  "lieu": "L'Archipel des Illusions",
+  "histoire": "Gardienne des mers chaudes de l'Archipel des Illusions, Indonésirène nage entre des milliers d'îles. Elle connaît l'Indonésie, les Philippines, le Japon, Bali, Java, Sri Lanka et les îles d'Asie. Archipelerin les compte ; Volcanîlot y voit ses volcans.",
+  "liens": [
+   "archipelerin",
+   "volcanilot"
+  ]
+ },
+ {
+  "id": "lithiomancien",
+  "pays": "geonie",
+  "lieu": "Les Grottes de Cristal",
+  "histoire": "Mage des Grottes de Cristal, Lithiomancien fait fonctionner tous les écrans. Il connaît le lithium des batteries, le cobalt, le coltan, les terres rares, le silicium et le recyclage des appareils. Orpaillard creuse pour lui ; Processeigneur a besoin de ses minéraux.",
+  "liens": [
+   "orpaillard",
+   "processeigneur"
+  ]
+ },
+ {
+  "id": "grain-de-sabre",
+  "pays": "geonie",
+  "lieu": "Les Grottes de Cristal",
+  "histoire": "Sabreur des Grottes de Cristal, Grain-de-Sabre glisse entre les doigts de ses adversaires. Il connaît le sable, sa formation, le verre fait de sable, l'argile, la brique, la poterie et les plages du monde. Gypsoldat est son frère ; Vitraillant lui doit son verre.",
+  "liens": [
+   "gypsoldat",
+   "vitraillant"
+  ]
+ },
+ {
+  "id": "alizelite",
+  "pays": "geonie",
+  "lieu": "Tellurville",
+  "histoire": "Voyageuse de Tellurville, Alizélite connaît le nom de chaque vent. Elle sait tout du mistral, de la tramontane, des alizés, du foehn, du jet-stream et de l'échelle de Beaufort. Siroccobra est son cousin du désert ; Skippirate profite d'elle.",
+  "liens": [
+   "siroccobra",
+   "skippirate"
+  ]
+ },
+ {
+  "id": "croquetaire",
+  "pays": "sylvanie",
+  "lieu": "La Forêt des Druides",
+  "histoire": "Mousquetaire fidèle de la Forêt des Druides, Croquetaire monte la garde devant chaque maison. Il connaît le chien, le chat, le cheval, le lapin, les races, leur domestication et leurs sens étonnants. Domptaurochs l'a apprivoisé ; Jaguerrier le trouve trop gentil.",
+  "liens": [
+   "domptaurochs",
+   "jaguerrier"
+  ]
+ },
+ {
+  "id": "gallinacier",
+  "pays": "sylvanie",
+  "lieu": "La Forêt des Druides",
+  "histoire": "Chevalier de la basse-cour, Gallinacier chante avant le lever du soleil. Il connaît la poule, le coq, l'oie, le canard, la dinde, la pintade, les œufs et le coq symbole de la France. Mésangarde le trouve bruyant ; Croquetaire garde la ferme avec lui.",
+  "liens": [
+   "mesangarde",
+   "croquetaire"
+  ]
+ },
+ {
+  "id": "couleuvrine",
+  "pays": "sylvanie",
+  "lieu": "La Forêt des Druides",
+  "histoire": "Gardienne des haies de la Forêt des Druides, Couleuvrine n'a aucun venin mais beaucoup d'audace. Elle connaît la couleuvre, la vipère aspic, le lézard vert, l'orvet qui n'est pas un serpent et la cistude. Vipéreur est son cousin venimeux ; Tritonnerre son voisin.",
+  "liens": [
+   "vipereur",
+   "tritonnerre"
+  ]
+ },
+ {
+  "id": "espadonneur",
+  "pays": "sylvanie",
+  "lieu": "La Mer des Chants",
+  "histoire": "Escrimeur de la Mer des Chants, Espadonneur fend l'eau plus vite que tous. Il connaît le voilier, l'espadon, le poisson-volant, le requin-baleine, le plus petit poisson et les records des poissons. Requinquistador le défie ; Saumouraï lui envie sa vitesse.",
+  "liens": [
+   "requinquistador",
+   "saumourai"
+  ]
+ },
+ {
+  "id": "carassin",
+  "pays": "sylvanie",
+  "lieu": "La Mer des Chants",
+  "histoire": "Assassin miniature de la Mer des Chants, Carassin tourne dans son bocal en préparant son coup. Il connaît le poisson rouge et sa mémoire, le poisson-clown, le guppy, le combattant, les aquariums et leur entretien. Hippocampion lui rend visite ; Baudroyeur l'effraie.",
+  "liens": [
+   "hippocampion",
+   "baudroyeur"
+  ]
+ },
+ {
+  "id": "phasmatador",
+  "pays": "sylvanie",
+  "lieu": "La Prairie des Mille Fleurs",
+  "histoire": "Matador invisible de la Prairie des Mille Fleurs, Phasmatador se confond avec chaque branche. Il connaît les phasmes, les phyllies, les papillons-feuilles, le mimétisme et le camouflage des insectes. Caméléninja l'admire ; Mante Shaolin le cherche toujours.",
+  "liens": [
+   "cameleninja",
+   "mante-shaolin"
+  ]
+ },
+ {
+  "id": "hippareon",
+  "pays": "sylvanie",
+  "lieu": "La Vallée Fossile",
+  "histoire": "Cavalier de la Vallée Fossile, Hipparéon a vu le cheval passer de la taille d'un chien à celle d'un pur-sang. Il connaît les premiers mammifères, l'évolution du cheval, l'hipparion et l'après-dinosaures. Mammouthsquetaire est son cadet ; Croquetaire son lointain cousin.",
+  "liens": [
+   "mammouthsquetaire",
+   "croquetaire"
+  ]
+ },
+ {
+  "id": "extinctor",
+  "pays": "sylvanie",
+  "lieu": "La Vallée Fossile",
+  "histoire": "Survivant de la Vallée Fossile, Extinctor a traversé les cinq grandes extinctions. Il connaît la météorite de Chicxulub, la crise du Permien, les grandes extinctions et les espèces disparues récemment. Judocus ne l'aime pas ; Abeillécolo veut éviter la sixième.",
+  "liens": [
+   "judocus",
+   "abeillecolo"
+  ]
+ },
+ {
+  "id": "cheneral",
+  "pays": "sylvanie",
+  "lieu": "La Forêt des Druides",
+  "histoire": "Officier supérieur de la Forêt des Druides, Chêneral commande la forêt depuis des siècles. Il connaît le chêne des Gaulois, l'olivier de la paix, le laurier des vainqueurs, l'érable du Canada, le cèdre du Liban et les arbres symboles. Druidérable lui obéit ; Séquoiaïkido le conseille.",
+  "liens": [
+   "druiderable",
+   "sequoiaikido"
+  ]
+ },
+ {
+  "id": "belladonne",
+  "pays": "sylvanie",
+  "lieu": "La Prairie des Mille Fleurs",
+  "histoire": "Sorcière de la Prairie des Mille Fleurs, Belladonne sait quelles plantes ne jamais toucher. Elle connaît la belladone, la ciguë, le laurier-rose, la digitale, le muguet toxique et les plantes à éviter. Lavandière connaît leurs remèdes ; Cactussassin la respecte.",
+  "liens": [
+   "lavandiere",
+   "cactussassin"
+  ]
+ },
+ {
+  "id": "survivator",
+  "pays": "sylvanie",
+  "lieu": "Les Sous-bois de Mycélia",
+  "histoire": "Gladiateur des Sous-bois de Mycélia, Survivator résiste là où rien d'autre ne survit. Il connaît les microbes des sources bouillantes, des glaces, du sel, les tardigrades et la vie dans les conditions extrêmes. Microbandit l'admire ; Lichevalier lui tient compagnie.",
+  "liens": [
+   "microbandit",
+   "lichevalier"
+  ]
+ },
+ {
+  "id": "smogre",
+  "pays": "sylvanie",
+  "lieu": "Darwinia",
+  "histoire": "Ogre des cheminées de Darwinia, Smogre noircit tout ce qu'il touche. Il connaît la pollution de l'air, le smog, les particules fines, les pluies acides, la pollution de l'eau, les marées noires et les solutions. Recyclator le combat ; Éolancier veut le remplacer.",
+  "liens": [
+   "recyclator",
+   "eolancier"
+  ]
+ },
+ {
+  "id": "bestiossaire",
+  "pays": "anatomia",
+  "lieu": "Les Catacombes d'Ossuaria",
+  "histoire": "Gardien des Catacombes d'Ossuaria, Bestiossaire compare les squelettes de tous les animaux. Il connaît le cou de la girafe et ses sept vertèbres, l'exosquelette des insectes, le requin sans os et le squelette des oiseaux. Zombos lui prête ses os ; Fouillarde lui en apporte.",
+  "liens": [
+   "zombos",
+   "fouillarde"
+  ]
+ },
+ {
+  "id": "courbaturion",
+  "pays": "anatomia",
+  "lieu": "Le Dojo des Muscles",
+  "histoire": "Centurion du Dojo des Muscles, Courbaturion a mal partout après chaque entraînement. Il connaît les crampes, les courbatures, la fatigue musculaire, l'étirement, la récupération et l'acide lactique. Sprinterrible le plaint ; Tendonnerre lui masse les mollets.",
+  "liens": [
+   "sprinterrible",
+   "tendonnerre"
+  ]
+ },
+ {
+  "id": "vestigiarde",
+  "pays": "anatomia",
+  "lieu": "Le Palais des Organes",
+  "histoire": "Gardienne des vieux couloirs du Palais des Organes, Vestigiarde protège les organes que l'évolution a oubliés. Elle connaît l'appendice, le coccyx, les dents de sagesse, la chair de poule et les muscles des oreilles. Mutantassin lui raconte l'évolution ; Estomage la côtoie.",
+  "liens": [
+   "mutantassin",
+   "estomage"
+  ]
+ },
+ {
+  "id": "biaisarde",
+  "pays": "anatomia",
+  "lieu": "Le Palais des Organes",
+  "histoire": "Guerrière rusée du Palais des Organes, Biaisarde trompe le cerveau de ses adversaires. Elle connaît les biais cognitifs, l'effet de groupe, le biais de confirmation, l'effet placebo et les erreurs de raisonnement. Hémisphérinx se méfie d'elle ; Dialectigre la démasque.",
+  "liens": [
+   "hemispherinx",
+   "dialectigre"
+  ]
+ },
+ {
+  "id": "stimulancier",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Lancier de Cardiopolis, Stimulancier remet les cœurs au bon rythme. Il connaît le pacemaker, le défibrillateur, la première greffe du cœur par Barnard, le cœur artificiel et la chirurgie cardiaque. Valvelancier lui confie ses battements ; Greffier note ses greffes.",
+  "liens": [
+   "valvelancier",
+   "greffier"
+  ]
+ },
+ {
+  "id": "pimentor",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Gladiateur brûlant de Cardiopolis, Pimentor met le feu à la bouche de ses adversaires. Il connaît la douleur, les récepteurs du chaud et du froid, la capsaïcine du piment, l'échelle de Scoville et la menthe qui rafraîchit. Tactilancier sent ses coups ; Papillogre pleure en le goûtant.",
+  "liens": [
+   "tactilancier",
+   "papillogre"
+  ]
+ },
+ {
+  "id": "savonnier",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Chevalier propre de Cardiopolis, Savonnier fait fuir les microbes d'un simple lavage. Il connaît Semmelweis, l'hygiène des mains, l'eau potable, les égouts, le savon et les gestes qui protègent. Microbandit le déteste ; Quarantenaire l'applaudit.",
+  "liens": [
+   "microbandit"
+  ]
+ },
+ {
+  "id": "grainadier",
+  "pays": "anatomia",
+  "lieu": "Le Palais des Organes",
+  "histoire": "Grenadier du Palais des Organes, Grainadier veille à ce que chacun ait de quoi manger. Il connaît la faim dans le monde, l'agriculture, le riz, le blé et le maïs, les famines de l'histoire et la sécurité alimentaire. Mie-Lord fait son pain ; Légumage plante avec lui.",
+  "liens": [
+   "mie-lord",
+   "legumage"
+  ]
+ },
+ {
+  "id": "genomage",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Mage de Cardiopolis, Génomage a lu les trois milliards de lettres de l'ADN humain. Il connaît le génome, les gènes, le projet Génome humain, le séquençage et ce que nous partageons avec les autres espèces. Chromosamouraï l'admire ; Hélicorsaire utilise ses découvertes.",
+  "liens": [
+   "chromosamourai",
+   "helicorsaire"
+  ]
+ },
+ {
+  "id": "paleogenie",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Génie de Cardiopolis, Paléogénie fait parler les os les plus anciens. Il connaît l'ADN ancien, Svante Pääbo, l'ADN de Néandertal en nous, les mammouths et les projets pour faire revivre des espèces disparues. Mammouthsquetaire espère beaucoup ; Néandertalion se reconnaît.",
+  "liens": [
+   "mammouthsquetaire",
+   "neandertalion"
+  ]
  }
 ]

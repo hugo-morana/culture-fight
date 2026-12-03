@@ -5400,5 +5400,446 @@
   "blagues": [
    "Cartelier ne se perd jamais au Louvre ; il a mis trois ans à en faire le tour."
   ]
+ },
+ {
+  "id": "restaurator",
+  "accroche": "Il redonne leur éclat aux chefs-d'œuvre abîmés.",
+  "blagues": [
+   "Restaurator a nettoyé un tableau si bien qu'il a retrouvé le peintre en dessous."
+  ]
+ },
+ {
+  "id": "couturion",
+  "accroche": "Il découpe et coud l'histoire de la mode.",
+  "blagues": [
+   "Couturion a cousu son armure lui-même ; elle a des poches."
+  ]
+ },
+ {
+  "id": "quichotteur",
+  "accroche": "Il charge les moulins et les grands romans du monde.",
+  "blagues": [
+   "Quichotteur a attaqué un moulin ; le moulin a gagné."
+  ]
+ },
+ {
+  "id": "comptinja",
+  "accroche": "Il saute à la marelle en récitant des comptines.",
+  "blagues": [
+   "Comptinja compte « am stram gram » avant chaque attaque."
+  ]
+ },
+ {
+  "id": "arlesabre",
+  "accroche": "Il frappe en losanges de couleur : commedia dell'arte.",
+  "blagues": [
+   "Arlesabre a un costume à mille carreaux ; il n'en a jamais perdu un."
+  ]
+ },
+ {
+  "id": "ficellier",
+  "accroche": "Il tire les ficelles des marionnettes et des ombres.",
+  "blagues": [
+   "Ficellier ne s'emmêle jamais les fils, sauf le lundi."
+  ]
+ },
+ {
+  "id": "palabreur",
+  "accroche": "Il raconte les contes d'Afrique sous le baobab.",
+  "blagues": [
+   "Palabreur commence toujours par « Il était une fois », et finit le lendemain."
+  ]
+ },
+ {
+  "id": "feeroce",
+  "accroche": "Elle vole parmi les fées, les lutins et les sorcières des contes.",
+  "blagues": [
+   "Féeroce a une baguette magique, mais elle préfère son épée."
+  ]
+ },
+ {
+  "id": "obolier",
+  "accroche": "Il fait traverser le Styx à qui paie l'obole : Enfers grecs.",
+  "blagues": [
+   "Obolier n'accepte pas la carte bancaire : seulement l'obole."
+  ]
+ },
+ {
+  "id": "runelame",
+  "accroche": "Elle grave des runes sur sa lame : magie nordique.",
+  "blagues": [
+   "Runelame écrit son nom en runes ; personne ne sait le lire."
+  ]
+ },
+ {
+  "id": "ziggourageux",
+  "accroche": "Il gravit les ziggourats : mythologie mésopotamienne.",
+  "blagues": [
+   "Ziggourageux monte les marches de la ziggourat deux par deux."
+  ]
+ },
+ {
+  "id": "taoisabre",
+  "accroche": "Il croise le fer entre le yin et le yang : philosophies d'Asie.",
+  "blagues": [
+   "Taoïsabre gagne sans combattre ; il appelle ça le non-agir."
+  ]
+ },
+ {
+  "id": "ockhaman",
+  "accroche": "Il coupe les explications inutiles : philosophie des sciences.",
+  "blagues": [
+   "Ockhaman prend toujours l'explication la plus simple, même pour le dîner."
+  ]
+ },
+ {
+  "id": "homonymoine",
+  "accroche": "Il compte les pièges du français sur son chapelet.",
+  "blagues": [
+   "Homonymoine confond toujours le ver, le verre et le vert."
+  ]
+ },
+ {
+  "id": "semainier",
+  "accroche": "Il porte les planètes et les mois sur son armure.",
+  "blagues": [
+   "Semainier sait pourquoi lundi vient de la Lune ; il n'aime pas les lundis."
+  ]
+ },
+ {
+  "id": "minutaure",
+  "accroche": "Il garde le labyrinthe du temps : heures et calendriers.",
+  "blagues": [
+   "Minutaure n'est jamais en retard ; il a une horloge à la place du bouclier."
+  ]
+ },
+ {
+  "id": "factorisator",
+  "accroche": "Il développe et factorise : calcul littéral.",
+  "blagues": [
+   "Factorisator met tout entre parenthèses, même ses adversaires."
+  ]
+ },
+ {
+  "id": "volumastodonte",
+  "accroche": "Il mesure aires et volumes de sa trompe.",
+  "blagues": [
+   "Volumastodonte a calculé son propre volume ; il a refusé de dire le résultat."
+  ]
+ },
+ {
+  "id": "latitudor",
+  "accroche": "Il agite sa cape-carte : coordonnées et échelles.",
+  "blagues": [
+   "Latitudor sait toujours où il est : 48° nord, 2° est."
+  ]
+ },
+ {
+  "id": "zerheros",
+  "accroche": "Il règne sous zéro : nombres négatifs.",
+  "blagues": [
+   "Zérhéros a un compte en banque négatif ; il dit que c'est son élément."
+  ]
+ },
+ {
+  "id": "code-barbare",
+  "accroche": "Il scanne tout ce qu'il croise : codes du quotidien.",
+  "blagues": [
+   "Code-Barbare a scanné son adversaire ; il valait 3,99 €."
+  ]
+ },
+ {
+  "id": "dilemmatador",
+  "accroche": "Il joue chaque coup comme une stratégie : théorie des jeux.",
+  "blagues": [
+   "Dilemmatador a choisi de coopérer ; son adversaire aussi. Personne n'a gagné."
+  ]
+ },
+ {
+  "id": "point-de-fuyard",
+  "accroche": "Il dessine la perspective : mathématiques et art.",
+  "blagues": [
+   "Point-de-Fuyard s'enfuit toujours vers le point de fuite."
+  ]
+ },
+ {
+  "id": "bricolosse",
+  "accroche": "Il rate ses inventions… et découvre autre chose.",
+  "blagues": [
+   "Bricolosse a raté sa machine ; il a inventé le pansement."
+  ]
+ },
+ {
+  "id": "octetitan",
+  "accroche": "Fait de cubes de données : octets et mémoire.",
+  "blagues": [
+   "Octetitan a voulu tout retenir ; il a manqué de mémoire."
+  ]
+ },
+ {
+  "id": "shinkansamourai",
+  "accroche": "Il file à 300 km/h : trains à grande vitesse.",
+  "blagues": [
+   "Shinkansamouraï est toujours à l'heure, à la seconde près."
+  ]
+ },
+ {
+  "id": "rond-pointier",
+  "accroche": "Il règle la circulation : code de la route.",
+  "blagues": [
+   "Rond-Pointier tourne autour du rond-point jusqu'à trouver la bonne sortie."
+  ]
+ },
+ {
+  "id": "sans-filou",
+  "accroche": "Il vole les ondes sans fil : Wi-Fi et réseaux.",
+  "blagues": [
+   "Sans-Filou capte le Wi-Fi de tous ses voisins."
+  ]
+ },
+ {
+  "id": "fournaisier",
+  "accroche": "Il forge sur la lave de la Fournaise : volcans d'outre-mer.",
+  "blagues": [
+   "Fournaisier n'a jamais besoin de rallumer sa forge."
+  ]
+ },
+ {
+  "id": "ondotank",
+  "accroche": "Il enregistre chaque secousse : ondes sismiques.",
+  "blagues": [
+   "Ondotank tremble à chaque séisme, mais pour mieux le mesurer."
+  ]
+ },
+ {
+  "id": "sourcier",
+  "accroche": "Il trouve la source de chaque fleuve.",
+  "blagues": [
+   "Sourcier a cherché la source du Nil ; il en a trouvé deux."
+  ]
+ },
+ {
+  "id": "inondator",
+  "accroche": "Il retient les crues à coups de sacs de sable.",
+  "blagues": [
+   "Inondator a les bottes toujours mouillées."
+  ]
+ },
+ {
+  "id": "victorieux",
+  "accroche": "Il règne sur les grands lacs d'Afrique.",
+  "blagues": [
+   "Victorieux a donné son nom au lac Victoria ; enfin, presque."
+  ]
+ },
+ {
+  "id": "skippirate",
+  "accroche": "Il traverse les océans à la voile.",
+  "blagues": [
+   "Skippirate a fait le tour du monde ; il a oublié où il avait garé son bateau."
+  ]
+ },
+ {
+  "id": "kilimandjarl",
+  "accroche": "Il gravit les sommets d'Afrique et des Andes.",
+  "blagues": [
+   "Kilimandjarl a vu de la neige sous l'équateur ; il n'en revient toujours pas."
+  ]
+ },
+ {
+  "id": "bouquetinja",
+  "accroche": "Il saute de rocher en rocher : animaux et plantes de montagne.",
+  "blagues": [
+   "Bouquetinja ne tombe jamais ; les marmottes l'applaudissent."
+  ]
+ },
+ {
+  "id": "meharistocrate",
+  "accroche": "Il traverse le désert à dos de chameau : caravanes.",
+  "blagues": [
+   "Méharistocrate a demandé un chameau à deux bosses ; on lui a donné un dromadaire."
+  ]
+ },
+ {
+  "id": "indonesirene",
+  "accroche": "Elle nage entre les îles d'Asie.",
+  "blagues": [
+   "Indonésirène a 17 000 îles à visiter ; elle n'en est qu'à la troisième."
+  ]
+ },
+ {
+  "id": "lithiomancien",
+  "accroche": "Il tire l'énergie des métaux rares.",
+  "blagues": [
+   "Lithiomancien recharge son bâton tous les soirs, comme son téléphone."
+  ]
+ },
+ {
+  "id": "grain-de-sabre",
+  "accroche": "Il manie le sable et le verre.",
+  "blagues": [
+   "Grain-de-Sabre transforme le sable en verre ; puis il casse le verre."
+  ]
+ },
+ {
+  "id": "alizelite",
+  "accroche": "Elle navigue avec tous les vents du monde.",
+  "blagues": [
+   "Alizélite sait d'où vient le vent ; elle ne dit pas où il va."
+  ]
+ },
+ {
+  "id": "croquetaire",
+  "accroche": "Il protège les animaux domestiques.",
+  "blagues": [
+   "Croquetaire a un chat sur l'épaule ; c'est le chat qui commande."
+  ]
+ },
+ {
+  "id": "gallinacier",
+  "accroche": "Il chante au lever du soleil : oiseaux de la ferme.",
+  "blagues": [
+   "Gallinacier chante à cinq heures ; ses voisins lui en veulent."
+  ]
+ },
+ {
+  "id": "couleuvrine",
+  "accroche": "Elle se cache dans les pierres chaudes : reptiles de France.",
+  "blagues": [
+   "Couleuvrine n'est pas venimeuse ; elle tient à le préciser."
+  ]
+ },
+ {
+  "id": "espadonneur",
+  "accroche": "Il fend l'eau plus vite que tout : records des poissons.",
+  "blagues": [
+   "Espadonneur a gagné toutes les médailles ; il les porte en nageant."
+  ]
+ },
+ {
+  "id": "carassin",
+  "accroche": "Il fait le tour de son bocal en trois secondes.",
+  "blagues": [
+   "Carassin a oublié qu'il avait gagné ; il recommence."
+  ]
+ },
+ {
+  "id": "phasmatador",
+  "accroche": "On ne le voit jamais venir : insectes camouflés.",
+  "blagues": [
+   "Phasmatador s'est caché dans une branche ; on l'a cherché trois jours."
+  ]
+ },
+ {
+  "id": "hippareon",
+  "accroche": "Il chevauche l'ancêtre du cheval : premiers mammifères.",
+  "blagues": [
+   "Hipparéon monte un cheval de la taille d'un chien ; il a les pieds qui traînent."
+  ]
+ },
+ {
+  "id": "extinctor",
+  "accroche": "Il a survécu aux grandes extinctions.",
+  "blagues": [
+   "Extinctor a vu passer l'astéroïde ; il s'est baissé."
+  ]
+ },
+ {
+  "id": "cheneral",
+  "accroche": "Il commande à tous les arbres sacrés.",
+  "blagues": [
+   "Chêneral a mille ans ; il compte ses glands pour s'occuper."
+  ]
+ },
+ {
+  "id": "belladonne",
+  "accroche": "Elle connaît chaque plante qu'il ne faut pas toucher.",
+  "blagues": [
+   "Belladonne ne mange jamais de baies inconnues, et elle te conseille de faire pareil."
+  ]
+ },
+ {
+  "id": "survivator",
+  "accroche": "Il survit à tout : microbes extrêmes.",
+  "blagues": [
+   "Survivator a passé l'hiver dans la glace ; il dit qu'il faisait bon."
+  ]
+ },
+ {
+  "id": "smogre",
+  "accroche": "Il crache la pollution… et veut la nettoyer.",
+  "blagues": [
+   "Smogre tousse beaucoup ; il a promis d'arrêter les usines."
+  ]
+ },
+ {
+  "id": "bestiossaire",
+  "accroche": "Il collectionne les squelettes des animaux.",
+  "blagues": [
+   "Bestiossaire a monté un squelette de baleine ; il lui manque une vertèbre."
+  ]
+ },
+ {
+  "id": "courbaturion",
+  "accroche": "Il a mal partout après chaque combat : courbatures.",
+  "blagues": [
+   "Courbaturion a gagné ; il ne peut plus s'asseoir."
+  ]
+ },
+ {
+  "id": "vestigiarde",
+  "accroche": "Elle garde les organes qui ne servent plus.",
+  "blagues": [
+   "Vestigiarde a un coccyx ; elle cherche encore sa queue."
+  ]
+ },
+ {
+  "id": "biaisarde",
+  "accroche": "Elle déjoue les pièges du cerveau.",
+  "blagues": [
+   "Biaisarde est sûre de ne pas avoir de biais ; c'est un biais."
+  ]
+ },
+ {
+  "id": "stimulancier",
+  "accroche": "Il fait repartir les cœurs : chirurgie cardiaque.",
+  "blagues": [
+   "Stimulancier bat la mesure avec son pacemaker."
+  ]
+ },
+ {
+  "id": "pimentor",
+  "accroche": "Il crache le feu et la glace : douleur, chaleur, froid.",
+  "blagues": [
+   "Pimentor a mangé un piment ; il a dû boire l'océan."
+  ]
+ },
+ {
+  "id": "savonnier",
+  "accroche": "Il lave tout ce qu'il touche : hygiène.",
+  "blagues": [
+   "Savonnier se lave les mains trente secondes avant chaque duel."
+  ]
+ },
+ {
+  "id": "grainadier",
+  "accroche": "Il sème pour nourrir le monde : faim et agriculture.",
+  "blagues": [
+   "Grainadier lance des graines au lieu de grenades."
+  ]
+ },
+ {
+  "id": "genomage",
+  "accroche": "Il lit le livre du génome : séquençage.",
+  "blagues": [
+   "Génomage a lu les trois milliards de lettres ; il a sauté les passages ennuyeux."
+  ]
+ },
+ {
+  "id": "paleogenie",
+  "accroche": "Il fait revivre l'ADN des espèces disparues.",
+  "blagues": [
+   "Paléogénie a voulu ressusciter un mammouth ; il a obtenu un éléphant frileux."
+  ]
  }
 ]
