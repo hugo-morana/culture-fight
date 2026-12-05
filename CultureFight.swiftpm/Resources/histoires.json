@@ -8900,5 +8900,515 @@
    "lemanoir",
    "banquisard"
   ]
+ },
+ {
+  "id": "nenupharaon",
+  "pays": "geonie",
+  "lieu": "Le Grand Lac Miroir",
+  "histoire": "Roi des étangs du Grand Lac Miroir, Nénupharaon règne sur les grenouilles et les libellules. Il connaît les mares, les étangs, les nénuphars, les têtards, les insectes d'eau et l'importance des petites eaux. Batrachevalier est son garde ; Libellance survole son royaume.",
+  "liens": [
+   "batrachevalier",
+   "libellance"
+  ]
+ },
+ {
+  "id": "pacificateur",
+  "pays": "geonie",
+  "lieu": "Port-Abysse",
+  "histoire": "Navigateur paisible de Port-Abysse, Pacificateur traverse le plus grand océan du monde. Il connaît l'océan Pacifique, l'océan Indien, la ceinture de feu, Magellan qui lui donna son nom et les navigateurs polynésiens. Flibustlantique est son rival ; Atolladin lui ouvre ses îles.",
+  "liens": [
+   "flibustlantique",
+   "atolladin"
+  ]
+ },
+ {
+  "id": "tunnelion",
+  "pays": "geonie",
+  "lieu": "Les Monts Glaciaires",
+  "histoire": "Percepteur des montagnes des Monts Glaciaires, Tunnelion passe sous les sommets au lieu de les grimper. Il connaît le tunnel du Mont-Blanc, le Saint-Gothard, le tunnel sous la Manche, les grands cols et Hannibal qui franchit les Alpes. Piolympien grimpe, lui creuse ; Pyrénéeros connaît les cols.",
+  "liens": [
+   "piolympien",
+   "pyreneeros"
+  ]
+ },
+ {
+  "id": "mirajah",
+  "pays": "geonie",
+  "lieu": "Le Désert des Dunes Chantantes",
+  "histoire": "Seigneur trompeur du Désert des Dunes Chantantes, Mirajah fait apparaître des lacs qui n'existent pas. Il connaît les mirages, la chaleur extrême, la vallée de la Mort, les records de température et la survie au soleil. Oasissin sait le démasquer ; Atacamarade préfère le froid.",
+  "liens": [
+   "oasissin",
+   "atacamarade"
+  ]
+ },
+ {
+  "id": "ergonaute",
+  "pays": "geonie",
+  "lieu": "Le Désert des Dunes Chantantes",
+  "histoire": "Navigateur du Désert des Dunes Chantantes, Ergonaute vogue sur une mer de sable. Il connaît les ergs, les regs, les dunes en croissant, la dune du Pilat, les dunes géantes du Namib et les dunes qui avancent. Sahamelouk lui prête un chameau ; Siroccobra déplace ses dunes.",
+  "liens": [
+   "sahamelouk",
+   "siroccobra"
+  ]
+ },
+ {
+  "id": "caraibarde",
+  "pays": "geonie",
+  "lieu": "L'Archipel des Illusions",
+  "histoire": "Musicien de l'Archipel des Illusions, Caraïbarde chante d'île en île. Il connaît Cuba, Haïti, la Jamaïque, Porto Rico, les Açores, Madère, le Cap-Vert et les îles de l'Atlantique. Ultramarin lui montre les Antilles françaises ; Archipelerin les compte.",
+  "liens": [
+   "ultramarin",
+   "archipelerin"
+  ]
+ },
+ {
+  "id": "ferraillard",
+  "pays": "geonie",
+  "lieu": "Les Grottes de Cristal",
+  "histoire": "Ferronnier des Grottes de Cristal, Ferraillard transforme le minerai en acier brillant. Il connaît le fer, l'acier, le bronze, le laiton, la rouille, les hauts fourneaux et les métaux les plus utilisés. Orpaillard lui préfère l'or ; Ferlancier a découvert le fer avant lui.",
+  "liens": [
+   "orpaillard",
+   "ferlancier"
+  ]
+ },
+ {
+  "id": "temperador",
+  "pays": "geonie",
+  "lieu": "Tellurville",
+  "histoire": "Matador de Tellurville, Tempérador passe d'un climat à l'autre d'un coup de cape. Il connaît les climats tropical, désertique, tempéré, méditerranéen, polaire et de montagne, et les régions où on les trouve. Anticyclope règle les détails ; Équinoxard change ses saisons.",
+  "liens": [
+   "anticyclope",
+   "equinoxard"
+  ]
+ },
+ {
+  "id": "kangouboxeur",
+  "pays": "sylvanie",
+  "lieu": "La Jungle d'Émeraude",
+  "histoire": "Boxeur sauteur de la Jungle d'Émeraude, Kangouboxeur frappe avec ses pattes arrière. Il connaît le kangourou, le koala, le wombat, l'opossum, le diable de Tasmanie et les marsupiaux d'Australie. Boxeps l'admire ; Zébrigand évite ses coups.",
+  "liens": [
+   "boxeps",
+   "zebrigand"
+  ]
+ },
+ {
+  "id": "couvelame",
+  "pays": "sylvanie",
+  "lieu": "La Forêt des Druides",
+  "histoire": "Gardienne des nids de la Forêt des Druides, Couvelame protège chaque œuf comme un trésor. Elle connaît les nids, les œufs, la couvaison, le coucou qui pond chez les autres, le chant des oiseaux et la nidification. Mésangarde lui prête son nichoir ; Hibouclier veille la nuit.",
+  "liens": [
+   "mesangarde",
+   "hibouclier"
+  ]
+ },
+ {
+  "id": "komodragon",
+  "pays": "sylvanie",
+  "lieu": "Darwinia",
+  "histoire": "Dragon bien réel de Darwinia, Komodragon est le plus grand lézard du monde. Il connaît le dragon de Komodo, les varans, leur salive, leur odorat et les îles d'Indonésie où ils vivent. Caméléninja le craint ; Iguanoble garde ses distances.",
+  "liens": [
+   "cameleninja",
+   "iguanoble"
+  ]
+ },
+ {
+  "id": "coelacantaure",
+  "pays": "sylvanie",
+  "lieu": "La Mer des Chants",
+  "histoire": "Survivant de la Mer des Chants, Cœlacantaure était cru disparu depuis des millions d'années. Il connaît le cœlacanthe redécouvert en 1938, les poissons préhistoriques, le dipneuste et les fossiles vivants. Ammonitrice le croyait parti ; Bathysabre l'a filmé.",
+  "liens": [
+   "ammonitrice",
+   "bathysabre"
+  ]
+ },
+ {
+  "id": "luciolancier",
+  "pays": "sylvanie",
+  "lieu": "La Prairie des Mille Fleurs",
+  "histoire": "Veilleuse de la Prairie des Mille Fleurs, Luciolancier allume la nuit d'été. Il connaît les lucioles, les vers luisants, la bioluminescence des insectes, des champignons et des animaux marins. Baudroyeur brille aussi ; Hibouclier le suit dans le noir.",
+  "liens": [
+   "baudroyeur",
+   "hibouclier"
+  ]
+ },
+ {
+  "id": "diplodocteur",
+  "pays": "sylvanie",
+  "lieu": "La Vallée Fossile",
+  "histoire": "Géant paisible de la Vallée Fossile, Diplodocteur soigne les autres dinosaures. Il connaît le diplodocus, le brachiosaure, l'argentinosaure, le titanosaure, les plus grands animaux terrestres et leurs régimes herbivores. Judocus lui envie sa taille ; Plumosaure grimpe sur son dos.",
+  "liens": [
+   "judocus",
+   "plumosaure"
+  ]
+ },
+ {
+  "id": "reboiseur",
+  "pays": "sylvanie",
+  "lieu": "La Jungle d'Émeraude",
+  "histoire": "Gardien de la Jungle d'Émeraude, Reboiseur plante un arbre pour chaque arbre abattu. Il connaît la déforestation, l'Amazonie, le bois tropical, l'huile de palme, le reboisement et le rôle des forêts pour le climat. Séquoiaïkido le soutient ; Bûcheronin promet de faire attention.",
+  "liens": [
+   "sequoiaikido",
+   "bucheronin"
+  ]
+ },
+ {
+  "id": "jardinja",
+  "pays": "sylvanie",
+  "lieu": "La Prairie des Mille Fleurs",
+  "histoire": "Ninja des jardins de la Prairie des Mille Fleurs, Jardinja taille les haies plus vite que son ombre. Il connaît le potager, les semis, la taille, le compost, les plantes d'intérieur, les saisons du jardin et les jardins célèbres. Lavandière cultive avec lui ; Compostueur nourrit sa terre.",
+  "liens": [
+   "lavandiere",
+   "compostueur"
+  ]
+ },
+ {
+  "id": "titanarum",
+  "pays": "sylvanie",
+  "lieu": "La Jungle d'Émeraude",
+  "histoire": "Géant végétal de la Jungle d'Émeraude, Titanarum porte la plus grande fleur du monde. Il connaît la rafflésie, l'arum titan, le nénuphar géant, les plantes les plus vieilles, les plus hautes et les plus rapides. Orchidéesse le trouve trop voyant ; Carnivorge le respecte.",
+  "liens": [
+   "orchideesse",
+   "carnivorge"
+  ]
+ },
+ {
+  "id": "rouillard",
+  "pays": "sylvanie",
+  "lieu": "Les Sous-bois de Mycélia",
+  "histoire": "Fléau des Sous-bois de Mycélia, Rouillard s'attaque aux plantes plutôt qu'aux humains. Il connaît la rouille, le mildiou, l'oïdium, la maladie de l'orme, la crise de la pomme de terre en Irlande et les parasites des plantes. Champignomancien le surveille ; Pommandant le craint.",
+  "liens": [
+   "champignomancien",
+   "pommandant"
+  ]
+ },
+ {
+  "id": "microscopion",
+  "pays": "sylvanie",
+  "lieu": "Les Sous-bois de Mycélia",
+  "histoire": "Savant des Sous-bois de Mycélia, Microscopion a vu les premiers microbes. Il connaît Leeuwenhoek, Robert Koch, Pasteur, la découverte des bactéries et des virus et l'invention du microscope. Microbandit le fuit ; Cellulord lui doit sa découverte.",
+  "liens": [
+   "microbandit",
+   "cellulord"
+  ]
+ },
+ {
+  "id": "antigaspillard",
+  "pays": "sylvanie",
+  "lieu": "Darwinia",
+  "histoire": "Gardien malin de Darwinia, Antigaspillard ne jette jamais rien. Il connaît le gaspillage alimentaire, les économies d'eau et d'énergie, la réparation, le vrac, le réemploi et les petits gestes pour la planète. Recyclator est son ami ; Smogre le déteste.",
+  "liens": [
+   "recyclator",
+   "smogre"
+  ]
+ },
+ {
+  "id": "calcimurai",
+  "pays": "anatomia",
+  "lieu": "Les Catacombes d'Ossuaria",
+  "histoire": "Samouraï des Catacombes d'Ossuaria, Calcimurai rend les os plus solides. Il connaît le calcium, la vitamine D, la moelle osseuse qui fabrique le sang, le renouvellement des os et l'importance de l'exercice. Zombos lui doit sa solidité ; Fracturier son retour au combat.",
+  "liens": [
+   "zombos",
+   "fracturier"
+  ]
+ },
+ {
+  "id": "autopilote",
+  "pays": "anatomia",
+  "lieu": "Le Dojo des Muscles",
+  "histoire": "Pilote automatique du Dojo des Muscles, Autopilote fait travailler les muscles sans qu'on y pense. Il connaît les muscles lisses, le muscle cardiaque, les muscles de l'estomac et des intestins, la pupille et la chair de poule. Biceptor obéit à sa volonté ; Valvelancier bat tout seul.",
+  "liens": [
+   "biceptor",
+   "valvelancier"
+  ]
+ },
+ {
+  "id": "contorsionnaire",
+  "pays": "anatomia",
+  "lieu": "Le Dojo des Muscles",
+  "histoire": "Acrobate du Dojo des Muscles, Contorsionnaire se plie dans des positions impossibles. Il connaît la gymnastique, la souplesse, les agrès, Nadia Comăneci, les contorsionnistes et ce qui rend un corps flexible. Tendonnerre l'étire ; Funambulancier l'admire.",
+  "liens": [
+   "tendonnerre",
+   "funambulancier"
+  ]
+ },
+ {
+  "id": "transpirate",
+  "pays": "anatomia",
+  "lieu": "Le Palais des Organes",
+  "histoire": "Pirate du Palais des Organes, Transpirate refroidit le corps à chaque effort. Il connaît la transpiration, les glandes sudoripares, les 37 degrés du corps, la fièvre, l'hypothermie et comment le corps garde sa chaleur. Hydratoréador le fait boire ; Pimentor le fait suer.",
+  "liens": [
+   "hydratoreador",
+   "pimentor"
+  ]
+ },
+ {
+  "id": "babillard",
+  "pays": "anatomia",
+  "lieu": "Le Palais des Organes",
+  "histoire": "Bavard du Palais des Organes, Babillard a commencé à parler dès qu'il a pu. Il connaît l'apprentissage du langage chez le bébé, les aires de Broca et de Wernicke, le bilinguisme, le bégaiement et les langues apprises jeune. Brocalibur lui a tout appris ; Laryngoliath lui prête sa voix.",
+  "liens": [
+   "brocalibur",
+   "laryngoliath"
+  ]
+ },
+ {
+  "id": "sangbleu",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Noble étrange de Cardiopolis, Sangbleu a vraiment le sang bleu. Il connaît le sang bleu des pieuvres et des limules, le sang vert de certains lézards, le sang des insectes et l'origine de l'expression « sang bleu ». Cardiorque partage ses records ; Calamarshal est de sa famille.",
+  "liens": [
+   "cardiorque",
+   "calamarshal"
+  ]
+ },
+ {
+  "id": "coeurageux",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Chevalier de Cardiopolis, Cœurageux n'a jamais manqué de cœur. Il connaît les expressions avec le cœur, le symbole ♥, son origine, la Saint-Valentin, le cœur dans les mythes et l'idée ancienne que le cœur pense. Valvelancier rit de ses idées ; Lyriquerrier les met en vers.",
+  "liens": [
+   "valvelancier",
+   "lyriquerrier"
+  ]
+ },
+ {
+  "id": "monoclard",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Gaillard de Cardiopolis, Monoclard a essayé toutes les aides pour mieux voir et mieux entendre. Il connaît l'invention des lunettes, les lentilles, le cornet acoustique, les appareils auditifs, l'implant cochléaire et le braille. Pupillard lui emprunte ses verres ; Écholocataire teste ses appareils.",
+  "liens": [
+   "pupillard",
+   "echolocataire"
+  ]
+ },
+ {
+  "id": "caramelion",
+  "pays": "anatomia",
+  "lieu": "Le Palais des Organes",
+  "histoire": "Chef du Palais des Organes, Caramélion transforme les aliments en les chauffant. Il connaît la caramélisation, la réaction de Maillard, la cuisson de l'œuf, la levée du gâteau, les émulsions et la chimie en cuisine. Levurion fait lever ses pâtes ; Glucidragon goûte ses caramels.",
+  "liens": [
+   "levurion",
+   "glucidragon"
+  ]
+ },
+ {
+  "id": "melanimage",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Mage de Cardiopolis, Mélanimage explique d'où viennent les couleurs du corps. Il connaît la mélanine, la couleur des yeux, les roux, l'albinisme, les yeux vairons, le bronzage et l'hérédité des couleurs. Chromosamouraï lit ses gènes ; Pupillard regarde ses yeux.",
+  "liens": [
+   "chromosamourai",
+   "pupillard"
+  ]
+ },
+ {
+  "id": "banneretro",
+  "pays": "mappemondie",
+  "lieu": "La Place des Drapeaux",
+  "histoire": "Porte-bannière de la Place des Drapeaux, Bannerétro garde les drapeaux qu'on ne hisse plus. Il connaît le drapeau blanc de la monarchie, l'URSS, les drapeaux de l'Empire, les drapeaux qui ont changé et leurs histoires. Blasonneur garde les armoiries ; Décolonel connaît les nouveaux.",
+  "liens": [
+   "blasonneur",
+   "decolonel"
+  ]
+ },
+ {
+  "id": "filigranier",
+  "pays": "mappemondie",
+  "lieu": "Le Marché des Monnaies",
+  "histoire": "Gardien du Marché des Monnaies, Filigranier repère un faux billet au premier coup d'œil. Il connaît les filigranes, les hologrammes, les encres spéciales, la fabrication des billets et les faux-monnayeurs célèbres. Yenissaire lui confie ses billets ; Faussairon l'évite.",
+  "liens": [
+   "yenissaire",
+   "faussairon"
+  ]
+ },
+ {
+  "id": "linguafranc",
+  "pays": "mappemondie",
+  "lieu": "La Tour des Langues",
+  "histoire": "Messager de la Tour des Langues, Linguafranc se fait comprendre partout. Il connaît les langues les plus apprises, l'anglais mondial, le latin d'autrefois, le français langue diplomatique et les langues de travail de l'ONU. Babelgarde l'écoute ; Espérantorche rêve mieux.",
+  "liens": [
+   "babelgarde",
+   "esperantorche"
+  ]
+ },
+ {
+  "id": "archeopolite",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "histoire": "Gardien du Grand Atlas, Archéopolite habite les villes les plus anciennes encore habitées. Il connaît Jéricho, Damas, Byblos, Ur, Varanasi, Marseille, la plus vieille ville de France, et l'histoire des premières cités. Ruinomade cherche les villes perdues ; Massalion a fondé Marseille.",
+  "liens": [
+   "ruinomade",
+   "massalion"
+  ]
+ },
+ {
+  "id": "sobriquetaire",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "histoire": "Mousquetaire du Grand Atlas, Sobriquetaire donne un surnom à chaque ville. Il connaît la Ville lumière, la Grosse Pomme, la Ville rose, la Venise du Nord, la Cité des Papes et les surnoms des villes du monde. Lutécien connaît ceux de France ; Cyclopolis s'en amuse.",
+  "liens": [
+   "lutecien",
+   "cyclopolis"
+  ]
+ },
+ {
+  "id": "francenseur",
+  "pays": "mappemondie",
+  "lieu": "La Province d'Hexagonie",
+  "histoire": "Compteur de la Province d'Hexagonie, Francenseur sait combien d'habitants vivent en France. Il connaît la population française, l'Insee, le recensement, les villes les plus peuplées, la densité et l'évolution de la population. Recensabre est son modèle ; Natalitan lui donne les naissances.",
+  "liens": [
+   "recensabre",
+   "natalitan"
+  ]
+ },
+ {
+  "id": "milliardaire",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "histoire": "Compteur infatigable du Grand Atlas, Milliardaire compte les humains un par un. Il connaît les huit milliards d'humains, la croissance de la population, les projections pour 2050 et 2100, et les dates de chaque milliard. Hordemographe l'aide ; Densitan les place.",
+  "liens": [
+   "hordemographe",
+   "densitan"
+  ]
+ },
+ {
+  "id": "gasconnard",
+  "pays": "mappemondie",
+  "lieu": "La Province d'Hexagonie",
+  "histoire": "Gascon de la Province d'Hexagonie, Gasconnard parle haut et fort de sa région. Il connaît la Nouvelle-Aquitaine, le Pays basque, les Landes, Bordeaux, la Dordogne, leurs départements et leurs traditions. Cigalier est son voisin ; Bretonnerre aussi.",
+  "liens": [
+   "cigalier",
+   "bretonnerre"
+  ]
+ },
+ {
+  "id": "levantin",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "histoire": "Voyageur du Grand Atlas, Levantin appelle chaque pays par son surnom. Il connaît le pays du Soleil-Levant, le pays du Matin calme, le Toit du monde, la Botte, l'Hexagone et les animaux symboles des pays. Frontiero rit avec lui ; Gentilhomme connaît leurs habitants.",
+  "liens": [
+   "frontiero",
+   "gentilhomme"
+  ]
+ },
+ {
+  "id": "casquebleu",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "histoire": "Gardien de la paix du Grand Atlas, Casquebleu s'interpose entre les pays qui se disputent. Il connaît l'ONU, l'UNESCO, l'OMS, l'Union européenne, l'OTAN, l'Union africaine et les grandes organisations internationales. Diplomage négocie avec lui ; Schengendarme est son collègue.",
+  "liens": [
+   "diplomage",
+   "schengendarme"
+  ]
+ },
+ {
+  "id": "tacodile",
+  "pays": "mappemondie",
+  "lieu": "Le Marché des Monnaies",
+  "histoire": "Marchand ambulant du Marché des Monnaies, Tacodile sert à manger à chaque coin de rue. Il connaît les tacos, le kebab, le hot-dog, la crêpe, les sushis, le banh mi et la cuisine de rue du monde. Marmitaine cuisine chez elle ; Chefalier le trouve trop rapide.",
+  "liens": [
+   "marmitaine",
+   "chefalier"
+  ]
+ },
+ {
+  "id": "toupillard",
+  "pays": "mappemondie",
+  "lieu": "Capitalia",
+  "histoire": "Joueur infatigable de Capitalia, Toupillard a un jouet de chaque pays dans ses poches. Il connaît la toupie, le cerf-volant, les billes, le yoyo, le bilboquet, les osselets, le diabolo et les jouets anciens. Pétanquistador joue avec lui ; Comptinja chante pendant ses parties.",
+  "liens": [
+   "petanquistador",
+   "comptinja"
+  ]
+ },
+ {
+  "id": "cro-mignon",
+  "pays": "chronie",
+  "lieu": "Le Quartier antique",
+  "histoire": "Chasseur du Quartier antique, Cro-Mignon est le premier Homo sapiens arrivé en Europe. Il connaît Cro-Magnon, l'abri de la Dordogne, les propulseurs, les parures, la rencontre avec Néandertal et la vie à l'ère glaciaire. Néandertalion est son voisin ; Lascauxboy son cousin artiste.",
+  "liens": [
+   "neandertalion",
+   "lascauxboy"
+  ]
+ },
+ {
+  "id": "silexpert",
+  "pays": "chronie",
+  "lieu": "Le Quartier antique",
+  "histoire": "Spécialiste du Quartier antique, Silexpert reconnaît chaque outil d'un coup d'œil. Il connaît les bifaces, les grattoirs, les aiguilles en os, les harpons, les lampes à graisse et les Vénus préhistoriques. Néandertalion fabrique ses outils ; Fouillarde les déterre.",
+  "liens": [
+   "neandertalion",
+   "fouillarde"
+  ]
+ },
+ {
+  "id": "nefertitan",
+  "pays": "chronie",
+  "lieu": "Le Quartier antique",
+  "histoire": "Géant du Quartier antique, Néfertitan a vu un pharaon changer toute la religion de l'Égypte. Il connaît Akhénaton, Néfertiti et son buste, la ville d'Amarna, le culte d'Aton et le jeune Toutânkhamon. Momiephis le trouve étrange ; Cléopâtronne l'admire.",
+  "liens": [
+   "momiephis",
+   "cleopatronne"
+  ]
+ },
+ {
+  "id": "knossoldat",
+  "pays": "chronie",
+  "lieu": "Le Quartier antique",
+  "histoire": "Soldat du Quartier antique, Knossoldat garde le palais de Knossos. Il connaît les Minoens, le palais de Knossos, les fresques des taureaux, Mycènes, le masque d'Agamemnon et l'archéologue Arthur Evans. Cerberserker connaît le Minotaure ; Hectoréador vient après lui.",
+  "liens": [
+   "cerberserker",
+   "hectoreador"
+  ]
+ },
+ {
+  "id": "pontdugardien",
+  "pays": "chronie",
+  "lieu": "Le Quartier antique",
+  "histoire": "Gardien du Quartier antique, Pontdugardien veille sur les monuments romains de Gaule. Il connaît le pont du Gard, les arènes de Nîmes et d'Arles, la Maison carrée, le théâtre d'Orange, Lugdunum et les villes romaines de France. Aquéductor l'a construit ; Gallomain y habite.",
+  "liens": [
+   "aqueductor",
+   "gallomain"
+  ]
+ },
+ {
+  "id": "alienorme",
+  "pays": "chronie",
+  "lieu": "La Citadelle médiévale",
+  "histoire": "Reine immense de la Citadelle médiévale, Aliénorme a été reine de France puis d'Angleterre. Elle connaît Aliénor d'Aquitaine, Saint Louis, Philippe Auguste, Richard Cœur de Lion et les grands souverains du Moyen Âge. Hugues Cape-et-Épée est son ancêtre ; Croisé-les-Doigts l'accompagne.",
+  "liens": [
+   "hugues-cape-et-epee",
+   "croise-les-doigts"
+  ]
+ },
+ {
+  "id": "pareade",
+  "pays": "chronie",
+  "lieu": "Le Palais des Temps modernes",
+  "histoire": "Savant du Palais des Temps modernes, Paréade ose ouvrir les livres et les corps pour comprendre. Il connaît Vésale et son anatomie, Ambroise Paré, Paracelse, Copernic, Galilée et les sciences de la Renaissance. Da Vincible dessine ses corps ; Chirurgéant lui doit beaucoup.",
+  "liens": [
+   "da-vincible",
+   "chirurgeant"
+  ]
+ },
+ {
+  "id": "indigotier",
+  "pays": "chronie",
+  "lieu": "Le Palais des Temps modernes",
+  "histoire": "Négociant du Palais des Temps modernes, Indigotier fait venir des trésors d'Orient. Il connaît la Compagnie des Indes, Lorient, les comptoirs, Pondichéry, le commerce du thé, des épices et des tissus. Épicerbère lui achète ses épices ; Ministrel le soutient.",
+  "liens": [
+   "epicerbere",
+   "ministrel"
+  ]
+ },
+ {
+  "id": "masquefer",
+  "pays": "chronie",
+  "lieu": "Le Palais des Temps modernes",
+  "histoire": "Prisonnier mystérieux du Palais des Temps modernes, Masquefer ne montre jamais son visage. Il connaît le masque de fer, l'affaire des poisons, l'affaire du collier, Fouquet, la Bastille et les mystères de l'Ancien Régime. Versaillard garde ses secrets ; Policier-Polar enquête.",
+  "liens": [
+   "versaillard",
+   "policier-polar"
+  ]
  }
 ]
