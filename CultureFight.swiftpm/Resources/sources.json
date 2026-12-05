@@ -40685,5 +40685,763 @@
     "url": "https://lepetitjournal.com/stockholm/comprendre-suede/tomte-esprit-noel-suedois-399179"
    }
   ]
+ },
+ {
+  "id": "bouliers-et-abaques",
+  "sources": [
+   {
+    "titre": "Suanpan (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Suanpan"
+   },
+   {
+    "titre": "Soroban (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Soroban"
+   },
+   {
+    "titre": "Abacus (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Abacus"
+   },
+   {
+    "titre": "Roman abacus (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Roman_abacus"
+   },
+   {
+    "titre": "Napier's bones (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Napier%27s_bones"
+   },
+   {
+    "titre": "Lattice multiplication (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Lattice_multiplication"
+   },
+   {
+    "titre": "The Versatile, Venerable Abacus (Computer History Museum)",
+    "url": "https://www.computerhistory.org/revolution/story/1"
+   },
+   {
+    "titre": "Abaque (calcul) (Techno-Science, d'après Wikipédia)",
+    "url": "https://www.techno-science.net/fr/definitions/abaque-calcul"
+   },
+   {
+    "titre": "A Brief History of the Abacus (Toronto Metropolitan University)",
+    "url": "https://www.ee.torontomu.ca/~elf/abacus/history.html"
+   },
+   {
+    "titre": "Bâtons de Napier (Vikidia)",
+    "url": "https://fr.vikidia.org/wiki/B%C3%A2tons_de_Napier"
+   }
+  ]
+ },
+ {
+  "id": "croissance-exponentielle",
+  "sources": [
+   {
+    "titre": "Sissa, l'échiquier et les grains de blé (revue Repères IREM n° 50, 2003)",
+    "url": "https://irem.univ-grenoble-alpes.fr/medias/fichier/iwr03001_1703169961355-pdf"
+   },
+   {
+    "titre": "Énigme des nénuphars, fiche explicative (La magie des maths, Université Laval)",
+    "url": "https://lamagiedesmaths.ulaval.ca/fileadmin/user_upload/Enigme_-_Nenuphars_-_Fiche_explicative__S_.pdf"
+   },
+   {
+    "titre": "History of logarithms (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/History_of_logarithms"
+   },
+   {
+    "titre": "Rule of 72 (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Rule_of_72"
+   },
+   {
+    "titre": "Doubling time (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Doubling_time"
+   },
+   {
+    "titre": "Richter scale (Encyclopædia Britannica)",
+    "url": "https://www.britannica.com/science/Richter-scale"
+   },
+   {
+    "titre": "Échelle de Richter (Futura Sciences)",
+    "url": "https://www.futura-sciences.com/planete/definitions/structure-terre-echelle-richter-2006/"
+   },
+   {
+    "titre": "Décibel (Techno-Science.net)",
+    "url": "https://www.techno-science.net/fr/definitions/decibel"
+   },
+   {
+    "titre": "Decibel (Encyclopædia Britannica)",
+    "url": "https://www.britannica.com/science/decibel"
+   }
+  ]
+ },
+ {
+  "id": "dirigeables-et-aerostats",
+  "sources": [
+   {
+    "titre": "LZ 129 Hindenburg (Wikipédia en anglais, via Wikiwand)",
+    "url": "https://www.wikiwand.com/en/LZ_129_Hindenburg"
+   },
+   {
+    "titre": "Airship (copie de Wikipédia en anglais, EPFL Wikispeedia)",
+    "url": "https://dlab.epfl.ch/wikispeedia/wpcd/wp/a/Airship.htm"
+   },
+   {
+    "titre": "La France (airship) (Wikipédia en anglais, via Wikiwand)",
+    "url": "https://www.wikiwand.com/en/articles/La_France_(airship)"
+   },
+   {
+    "titre": "Zeppelin Completes the First Flying Dirigible (EBSCO Research Starters)",
+    "url": "https://www.ebsco.com/research-starters/history/zeppelin-completes-first-flying-dirigible"
+   },
+   {
+    "titre": "Zeppelin LZ 1 (Wikipédia en anglais, via Wikiwand)",
+    "url": "https://www.wikiwand.com/en/Zeppelin_LZ_1"
+   },
+   {
+    "titre": "Ferdinand, Graf von Zeppelin (Encyclopædia Britannica)",
+    "url": "https://www.britannica.com/biography/Ferdinand-Graf-von-Zeppelin"
+   },
+   {
+    "titre": "Hot air ballooning (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Hot_air_ballooning"
+   },
+   {
+    "titre": "Ed Yost (Wikipédia en anglais, via Wikiwand)",
+    "url": "https://wikiwand.com/en/articles/Ed_Yost"
+   },
+   {
+    "titre": "Montgolfière (Techno-Science, d'après Wikipédia)",
+    "url": "https://www.techno-science.net/fr/definitions/montgolfiere"
+   }
+  ]
+ },
+ {
+  "id": "fleuves-afrique-asie",
+  "sources": [
+   {
+    "titre": "Fleuve Jaune (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Fleuve_Jaune.html"
+   },
+   {
+    "titre": "Yangtsé (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Yangts%C3%A9.html"
+   },
+   {
+    "titre": "Congo (fleuve) (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Congo_(fleuve).html"
+   },
+   {
+    "titre": "Le Mékong (Encyclopédie Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/riviere-lac/le_M%C3%A9kong/126644"
+   },
+   {
+    "titre": "Enormous fish make one of the world's largest migrations (National Geographic)",
+    "url": "https://www.nationalgeographic.com/animals/article/mekong-river-fish-migrations"
+   },
+   {
+    "titre": "Niger (Encyclopédie Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/riviere-lac/Niger/135281"
+   },
+   {
+    "titre": "Niger River (Wikipédia en anglais simple, via Wikiwand)",
+    "url": "https://wikiwand.com/simple/articles/Niger_River"
+   },
+   {
+    "titre": "Zambèze (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Zamb%C3%A8ze.html"
+   }
+  ]
+ },
+ {
+  "id": "histoire-de-la-langue",
+  "sources": [
+   {
+    "titre": "Histoire de la langue française, période romane (Jacques Leclerc, CEFAN, Université Laval)",
+    "url": "https://axl.cefan.ulaval.ca/francophonie/HIST_FR_s2_Periode-romane.htm"
+   },
+   {
+    "titre": "Histoire de la langue française, ancien français (CEFAN)",
+    "url": "https://axl.cefan.ulaval.ca/francophonie/HIST_FR_s3_Ancien-francais.htm"
+   },
+   {
+    "titre": "Histoire de la langue française, moyen français (CEFAN)",
+    "url": "https://axl.cefan.ulaval.ca/francophonie/HIST_FR_s4_Moyen-francais.htm"
+   },
+   {
+    "titre": "Histoire de la langue française, la Renaissance (CEFAN)",
+    "url": "https://axl.cefan.ulaval.ca/francophonie/HIST_FR_s5_Renaissance.htm"
+   },
+   {
+    "titre": "Histoire de la langue française, le Grand Siècle (CEFAN)",
+    "url": "https://axl.cefan.ulaval.ca/francophonie/HIST_FR_s6_Grand-Siecle.htm"
+   },
+   {
+    "titre": "Histoire de la langue française, le siècle des Lumières (CEFAN)",
+    "url": "https://axl.cefan.ulaval.ca/francophonie/HIST_FR_s7_Lumieres.htm"
+   },
+   {
+    "titre": "Histoire de la langue française, la Révolution française (CEFAN)",
+    "url": "https://axl.cefan.ulaval.ca/francophonie/HIST_FR_s8_Revolution1789.htm"
+   },
+   {
+    "titre": "Histoire de la langue française, le français contemporain (CEFAN)",
+    "url": "https://axl.cefan.ulaval.ca/francophonie/HIST_FR_s9_Fr-contemporain.htm"
+   },
+   {
+    "titre": "Les emprunts et le français (CEFAN)",
+    "url": "https://axl.cefan.ulaval.ca/francophonie/HIST_FR_s92_Emprunts.htm"
+   },
+   {
+    "titre": "Histoire de la langue française (Vikidia)",
+    "url": "https://fr.vikidia.org/wiki/Histoire_de_la_langue_fran%C3%A7aise"
+   },
+   {
+    "titre": "Serments de Strasbourg (Encyclopædia Universalis)",
+    "url": "https://www.universalis.fr/encyclopedie/serments-de-strasbourg/"
+   },
+   {
+    "titre": "Chronologie de l'Académie française (site de l'Académie, 2025)",
+    "url": "https://www.academie-francaise.fr/sites/academie-francaise.fr/files/10_07_2025_chronologie.pdf"
+   },
+   {
+    "titre": "Académie française (Encyclopédie Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/divers/wd/103888"
+   },
+   {
+    "titre": "Langues d'oïl (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Langues_d%27o%C3%AFl"
+   },
+   {
+    "titre": "Occitan language (Encyclopædia Britannica)",
+    "url": "https://www.britannica.com/topic/Occitan-language"
+   },
+   {
+    "titre": "Frédéric Mistral (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Mistral"
+   }
+  ]
+ },
+ {
+  "id": "inventions-du-xxe-siecle",
+  "sources": [
+   {
+    "titre": "Inventions and Inventors, 1901-1950 (Enchanted Learning)",
+    "url": "https://www.enchantedlearning.com/inventors/1900.shtml"
+   },
+   {
+    "titre": "One Hundred Great Things (Time)",
+    "url": "https://time.com/archive/6734198/one-hundred-great-things"
+   },
+   {
+    "titre": "Transistorized! Timeline (PBS)",
+    "url": "https://www.pbs.org/transistor/timeline/timelinetext.html"
+   },
+   {
+    "titre": "Hughes Research Laboratories (American Physical Society)",
+    "url": "https://aps.org/funding-recognition/historic-sites/hughes"
+   },
+   {
+    "titre": "Laser, Inventions that made history (Office allemand des brevets)",
+    "url": "https://www.dpma.de/en/explore/milestones/inventions-that-made-history/laser"
+   },
+   {
+    "titre": "Theodore Maiman (Stanford Engineering Heroes)",
+    "url": "https://engineering.stanford.edu/about/history/heroes/2012-heroes/theodore-maiman"
+   }
+  ]
+ },
+ {
+  "id": "inventrices",
+  "sources": [
+   {
+    "titre": "List of women innovators and inventors by country (Wikipédia en anglais, via Wikiwand)",
+    "url": "https://wikiwand.com/en/articles/List_of_women_innovators_and_inventors_by_country"
+   },
+   {
+    "titre": "20 Things You Might Not Know Were Invented by Women (Mental Floss)",
+    "url": "https://www.mentalfloss.com/history/19-things-you-might-not-know-were-invented-women"
+   },
+   {
+    "titre": "Mary Anderson (inventor) (Wikipédia en anglais, via Wikiwand)",
+    "url": "https://wikiwand.com/en/articles/Mary_Anderson_(inventor)"
+   },
+   {
+    "titre": "Melitta Bentz (Office allemand des brevets et des marques, DPMA)",
+    "url": "https://dpma.de/english/our_office/publications/ingeniouswomen/melittabentz/index.html"
+   },
+   {
+    "titre": "Stephanie Kwolek (Wikipédia en anglais, via Wikiwand)",
+    "url": "https://wikiwand.com/en/articles/Stephanie_Kwolek"
+   }
+  ]
+ },
+ {
+  "id": "lacs-du-grand-nord",
+  "sources": [
+   {
+    "titre": "Siberian « freshwater Australia » (Science First Hand)",
+    "url": "https://scfh.ru/en/papers/siberian-quot-freshwater-australia-quot/"
+   },
+   {
+    "titre": "Lake Baikal ecology (EBSCO Research Starters)",
+    "url": "https://ebsco.com/research-starters/environmental-sciences/lake-baikal-ecology"
+   },
+   {
+    "titre": "Exploring Lake Baikal (JSTOR Daily)",
+    "url": "https://daily.jstor.org/exploring-lake-baikal"
+   },
+   {
+    "titre": "Cinq lacs uniques en leur genre en Finlande (Visit Finland)",
+    "url": "https://www.visitfinland.com/fr/les-articles/cinq-lacs-uniques-en-leur-genre-en-finlande/"
+   },
+   {
+    "titre": "Finnish Lakeland (Wikipédia en anglais, via Wikiwand)",
+    "url": "https://wikiwand.com/en/Finnish_lakeland"
+   },
+   {
+    "titre": "List of lakes of Finland (Wikipédia en anglais, via Wikiwand)",
+    "url": "https://wikiwand.com/en/List_of_lakes_of_Finland"
+   },
+   {
+    "titre": "Grand lac de l'Ours (L'Encyclopédie canadienne)",
+    "url": "https://thecanadianencyclopedia.ca/fr/article/grand-lac-de-lours"
+   },
+   {
+    "titre": "Grand lac des Esclaves (L'Encyclopédie canadienne)",
+    "url": "https://www.thecanadianencyclopedia.ca/fr/article/grand-lac-des-esclaves"
+   },
+   {
+    "titre": "Tout savoir sur la pêche sur glace au Québec (Bonjour Québec)",
+    "url": "https://www.bonjourquebec.com/fr/blogue/conseils/entre-poissons-et-frissons-tout-savoir-sur-la-peche-sur-glace-au-quebec"
+   },
+   {
+    "titre": "Pêche sur la glace (gouvernement de l'Ontario)",
+    "url": "https://www.ontario.ca/fr/page/peche-sur-la-glace"
+   },
+   {
+    "titre": "Battle on the Ice (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Battle_on_the_Ice"
+   },
+   {
+    "titre": "Road of Life (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Road_of_Life"
+   }
+  ]
+ },
+ {
+  "id": "legendes-des-volcans",
+  "sources": [
+   {
+    "titre": "Volcano deity (copie de Wikipédia en anglais, HandWiki)",
+    "url": "https://handwiki.org/wiki/Religion:Volcano_deity"
+   },
+   {
+    "titre": "Hephaestus (copie de Wikipédia en anglais, HandWiki)",
+    "url": "https://handwiki.org/wiki/Biology:Hephaestus"
+   },
+   {
+    "titre": "Vulcan (mythology) (copie de Wikipédia en anglais, HandWiki)",
+    "url": "https://handwiki.org/wiki/Biology:Vulcan_(mythology)"
+   },
+   {
+    "titre": "Volcano (copie de Wikipédia en anglais, HandWiki)",
+    "url": "https://handwiki.org/wiki/Earth:Volcano"
+   },
+   {
+    "titre": "Konohanasakuya-hime (copie de Wikipédia en anglais, HandWiki)",
+    "url": "https://handwiki.org/wiki/Religion:Konohanasakuya-hime"
+   },
+   {
+    "titre": "Mount Etna (copie de Wikipédia en anglais, HandWiki)",
+    "url": "https://handwiki.org/wiki/Earth:Mount_Etna"
+   },
+   {
+    "titre": "Teide (copie de Wikipédia en anglais, HandWiki)",
+    "url": "https://handwiki.org/wiki/Earth:Teide"
+   },
+   {
+    "titre": "Vulcano (copie de Wikipédia en anglais, HandWiki)",
+    "url": "https://handwiki.org/wiki/Earth:Vulcano"
+   },
+   {
+    "titre": "Mount Fuji (copie de Wikipédia en anglais, HandWiki)",
+    "url": "https://handwiki.org/wiki/Earth:Mount_Fuji"
+   },
+   {
+    "titre": "Lava (copie de Wikipédia en anglais, HandWiki)",
+    "url": "https://handwiki.org/wiki/Earth:Lava"
+   },
+   {
+    "titre": "Aitna, nymphe de l'Etna (Theoi Project)",
+    "url": "https://theoi.com/Georgikos/OrosAitna.html"
+   }
+  ]
+ },
+ {
+  "id": "logique-vrai-et-faux",
+  "sources": [
+   {
+    "titre": "George Boole (MacTutor, université de St Andrews)",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Boole/"
+   },
+   {
+    "titre": "George Boole (Encyclopædia Britannica)",
+    "url": "https://www.britannica.com/print/article/73612"
+   },
+   {
+    "titre": "George Boole (IEEE Computer Society)",
+    "url": "https://history.computer.org/pioneers/boole.html"
+   },
+   {
+    "titre": "Circuits et logique booléenne (cours de NSI de première)",
+    "url": "https://prolifaxe.github.io/coursdecourtois/NSI_premiere/NSI_premierePDF/Cours-NSI_Premiere_Circuits_et_logique_booleenne.pdf"
+   },
+   {
+    "titre": "Les booléens (cours de NSI de première)",
+    "url": "https://profjahier.github.io/docs/P1-4-booleens.pdf"
+   },
+   {
+    "titre": "A Symbolic Analysis of Relay and Switching Circuits (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/A_Symbolic_Analysis_of_Relay_and_Switching_Circuits"
+   },
+   {
+    "titre": "Claude Shannon (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Claude_Shannon"
+   },
+   {
+    "titre": "Boolean algebra (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Boolean_algebra"
+   },
+   {
+    "titre": "Logic gate (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Logic_gate"
+   },
+   {
+    "titre": "Truth table (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Truth_table"
+   }
+  ]
+ },
+ {
+  "id": "mathematiciens-asie-inde",
+  "sources": [
+   {
+    "titre": "Srinivasa Ramanujan (MacTutor)",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ramanujan"
+   },
+   {
+    "titre": "Srinivasa Ramanujan (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan"
+   },
+   {
+    "titre": "Takakazu Seki (MacTutor)",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Seki/"
+   },
+   {
+    "titre": "Seki Takakazu (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Seki_Takakazu"
+   },
+   {
+    "titre": "Seki Takakazu (Bibliothèque nationale de la Diète, Japon)",
+    "url": "https://ndl.go.jp/math/e/s1/2.html"
+   },
+   {
+    "titre": "An overview of Indian mathematics (MacTutor)",
+    "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_mathematics/"
+   },
+   {
+    "titre": "Overview of Chinese mathematics (MacTutor)",
+    "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Chinese_overview"
+   },
+   {
+    "titre": "Indian mathematics, the classical period (Encyclopædia Britannica)",
+    "url": "https://britannica.com/science/Indian-mathematics/The-classical-period"
+   },
+   {
+    "titre": "Aryabhata (MacTutor, fiche courte)",
+    "url": "https://mathshistory.st-andrews.ac.uk/SH/aryabhata_sh.pdf"
+   },
+   {
+    "titre": "Liu Hui (Dictionary of Scientific Biography, via MacTutor)",
+    "url": "https://mathshistory.st-andrews.ac.uk/DSB/Liu_Hui.pdf"
+   },
+   {
+    "titre": "Yang Hui (MacTutor)",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Yang_Hui.html"
+   },
+   {
+    "titre": "Bhaskara II (MacTutor)",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bhaskara_II/"
+   },
+   {
+    "titre": "Bhaskara (université de Grenade)",
+    "url": "https://www.ugr.es/%7Eeaznar/bhaskara.htm"
+   }
+  ]
+ },
+ {
+  "id": "naissance-des-montagnes",
+  "sources": [
+   {
+    "titre": "Orogenèse (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Orogen%C3%A8se.html"
+   },
+   {
+    "titre": "Orogenèse varisque (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Orogen%C3%A8se_varisque.html"
+   },
+   {
+    "titre": "Pli (géologie) (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Pli_(g%C3%A9ologie).html"
+   },
+   {
+    "titre": "Himalaya (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Himalaya.html"
+   },
+   {
+    "titre": "Everest (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Everest.html"
+   },
+   {
+    "titre": "Tectonique des plaques (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Tectonique_des_plaques.html"
+   },
+   {
+    "titre": "Summit limestone (Montana State University)",
+    "url": "https://montana.edu/everest/facts/summit-limestone.html"
+   },
+   {
+    "titre": "How to build the world's highest mountain (Eos)",
+    "url": "https://eos.org/features/how-to-build-the-worlds-highest-mountain"
+   },
+   {
+    "titre": "Geology of the Alps (Wikipédia en anglais, via Wikiwand)",
+    "url": "https://www.wikiwand.com/en/articles/Geology_of_the_Alps"
+   },
+   {
+    "titre": "Le système alpin (Encyclopédie Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/divers/le_syst%C3%A8me_alpin/20190"
+   },
+   {
+    "titre": "Glarus thrust (Wikipédia en anglais, via Wikiwand)",
+    "url": "https://wikiwand.com/en/Glarus_thrust"
+   },
+   {
+    "titre": "Haut lieu tectonique suisse Sardona (Suisse Tourisme)",
+    "url": "https://www.myswitzerland.com/fr-ch/decouvrir/haut-lieu-tectonique-sardona/"
+   },
+   {
+    "titre": "Codex Leicester : animaux « aux os à l'extérieur » (Museo Galileo)",
+    "url": "https://mostre.museogalileo.it/codiceleicester/en/history-of-the-earth/60-animals-that-have-their-bones-on-the-outside"
+   },
+   {
+    "titre": "Leonardo da Vinci : geology (Discovering da Vinci)",
+    "url": "https://discoveringdavinci.com/notebooks/subjects/geology.html"
+   }
+  ]
+ },
+ {
+  "id": "onomatopees",
+  "sources": [
+   {
+    "titre": "Noms de cris ou de bruits d'animaux (Office québécois de la langue française)",
+    "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/24667/le-vocabulaire/tours-dhorizon-et-autres-explications/tours-dhorizon/noms-de-cris-ou-de-bruits-danimaux"
+   },
+   {
+    "titre": "Liste de cris d'animaux (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Liste_de_cris_d'animaux.html"
+   },
+   {
+    "titre": "Cross-linguistic onomatopoeias (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Cross-linguistic_onomatopoeias"
+   },
+   {
+    "titre": "Onomatopée (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Onomatop%C3%A9e.html"
+   },
+   {
+    "titre": "Onomatopée (Vikidia)",
+    "url": "https://fr.vikidia.org/wiki/Onomatop%C3%A9e"
+   },
+   {
+    "titre": "Onomatopoeia (wiki Ultimate Pop Culture, copie de Wikipédia en anglais)",
+    "url": "https://ultimatepopculture.fandom.com/wiki/Onomatopoeia"
+   },
+   {
+    "titre": "List of onomatopoeias (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/List_of_onomatopoeias"
+   }
+  ]
+ },
+ {
+  "id": "paradoxes-probabilites",
+  "sources": [
+   {
+    "titre": "Birthday problem (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Birthday_problem"
+   },
+   {
+    "titre": "Monty Hall problem (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Monty_Hall_problem"
+   },
+   {
+    "titre": "Gambler's fallacy (EBSCO Research Starters)",
+    "url": "https://www.ebsco.com/research-starters/sports-and-leisure/gamblers-fallacy"
+   },
+   {
+    "titre": "The night the Gambler's Fallacy lost people millions (Occidental College)",
+    "url": "https://sites.oxy.edu/lengyel/m150/lotteries/The%20night%20the%20Gambler's%20Fallacy%20lost%20people%20millions.htm"
+   },
+   {
+    "titre": "Law of truly large numbers (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Law_of_truly_large_numbers"
+   },
+   {
+    "titre": "Littlewood's law (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Littlewood%27s_law"
+   },
+   {
+    "titre": "Diaconis et Mosteller, Methods for Studying Coincidences (1989)",
+    "url": "https://www.stat.berkeley.edu/users/aldous/157/Papers/diaconis_mosteller.pdf"
+   },
+   {
+    "titre": "When intuition and math probably look wrong (Science News, 2010)",
+    "url": "https://www.sciencenews.org/article/when-intuition-and-math-probably-look-wrong"
+   },
+   {
+    "titre": "Boy or girl paradox (copie de Wikipédia, université d'Oslo)",
+    "url": "https://uio.no/studier/emner/matnat/math/MAT4010/v17/notater/w-boy-or-girl-paradox.pdf"
+   }
+  ]
+ },
+ {
+  "id": "pythagore-et-thales",
+  "sources": [
+   {
+    "titre": "Théorème de Pythagore (Techno-Science.net)",
+    "url": "https://www.techno-science.net/fr/definitions/theoreme-de-pythagore"
+   },
+   {
+    "titre": "Pythagoras's theorem in Babylonian mathematics (MacTutor, université de St Andrews)",
+    "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_Pythagoras/"
+   },
+   {
+    "titre": "Théorème de Thalès (Techno-Science.net)",
+    "url": "https://www.techno-science.net/fr/definitions/theoreme-de-thales"
+   },
+   {
+    "titre": "Les théorèmes de Pythagore et de Thalès portent-ils les noms de leurs auteurs ? (Futura Sciences)",
+    "url": "https://www.futura-sciences.com/sciences/questions-reponses/mathematiques-theoremes-pythagore-thales-portent-noms-leurs-auteurs-vrai-faux-25344/"
+   },
+   {
+    "titre": "Thalès de Milet (Vikidia)",
+    "url": "https://fr.vikidia.org/wiki/Thal%C3%A8s_de_Milet"
+   }
+  ]
+ },
+ {
+  "id": "rendu-de-monnaie",
+  "sources": [
+   {
+    "titre": "Rendu de monnaie : algorithme glouton et nombre minimal de pièces (dCode)",
+    "url": "https://www.dcode.fr/rendu-monnaie"
+   },
+   {
+    "titre": "Les pièces en euros (Banque centrale européenne)",
+    "url": "https://ecb.europa.eu/euro/coins/common/html/index.fr.html"
+   },
+   {
+    "titre": "Remises, soldes et prix successifs (Cursa)",
+    "url": "https://cursa.app/fr/page/remises-soldes-et-prix-successifs-pourcentages-appliques-aux-achats"
+   },
+   {
+    "titre": "Calculer les soldes : prix après remise et double réduction (Ma calculatrice en ligne)",
+    "url": "https://macalculatriceenligne.com/mathematiques/pourcentage/calculer-soldes/"
+   },
+   {
+    "titre": "Soldes : règles à respecter (Service-Public.fr)",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F24037?lang=fr"
+   },
+   {
+    "titre": "Affichage des prix : règles à respecter (Service-Public.fr)",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34344?lang=fr"
+   },
+   {
+    "titre": "Obligation d'arrondir l'addition en Belgique (RTBF, 2019)",
+    "url": "https://www.rtbf.be/article/obligation-d-arrondir-l-addition-dans-tous-les-commerces-des-le-1er-decembre-quelles-sont-les-regles-10367555"
+   }
+  ]
+ },
+ {
+  "id": "securite-informatique",
+  "sources": [
+   {
+    "titre": "Le CyberDico (Agence nationale de la sécurité des systèmes d'information)",
+    "url": "https://cyber.gouv.fr/le-cyberdico"
+   },
+   {
+    "titre": "Timeline of computer viruses and worms (Wikipédia en anglais, via Wikiwand)",
+    "url": "https://wikiwand.com/en/articles/Vienna_Virus"
+   },
+   {
+    "titre": "Antivirus software (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Antivirus_software"
+   },
+   {
+    "titre": "Histoire des virus informatiques (AVG)",
+    "url": "https://www.avg.com/fr/signal/history-of-viruses"
+   },
+   {
+    "titre": "Il y a 40 ans apparaissait le premier virus informatique (RTBF)",
+    "url": "https://www.rtbf.be/article/il-y-a-40-ans-apparaissait-le-premier-virus-informatique-que-sait-on-de-brain-11662782"
+   },
+   {
+    "titre": "Méthodes de piratage : comment s'en protéger (ministère de l'Économie)",
+    "url": "https://www.economie.gouv.fr/entreprises/methodes-piratage"
+   },
+   {
+    "titre": "Les conseils de la CNIL pour un bon mot de passe (2017)",
+    "url": "https://cnil.fr/fr/les-conseils-de-la-cnil-pour-un-bon-mot-de-passe"
+   },
+   {
+    "titre": "Mots de passe : recommandations pour maîtriser sa sécurité (CNIL, 2022)",
+    "url": "https://cnil.fr/fr/mots-de-passe-recommandations-pour-maitriser-sa-securite"
+   },
+   {
+    "titre": "Firewall (computing) (Wikipédia en anglais, via Wikiwand)",
+    "url": "https://www.wikiwand.com/en/Firewall_(computing)"
+   },
+   {
+    "titre": "Why are online scams called phishing? (Mental Floss)",
+    "url": "https://www.mentalfloss.com/live-smarter/scam/why-are-online-scams-called-phishing"
+   },
+   {
+    "titre": "The Term Phishing is Introduced as Part of Hacking AOL (History of Information)",
+    "url": "https://historyofinformation.com/detail.php?entryid=1682"
+   }
+  ]
+ },
+ {
+  "id": "telegraphe-chappe",
+  "sources": [
+   {
+    "titre": "Optical telegraph (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Optical_telegraph"
+   },
+   {
+    "titre": "Claude Chappe (1763-1805) (Hérodote.net)",
+    "url": "https://www.herodote.net/Claude_Chappe_1763_1805_-synthese-1827.php"
+   },
+   {
+    "titre": "17 juillet 1794 : début des transmissions opérationnelles (Theatrum Belli)",
+    "url": "https://theatrum-belli.com/17-juillet-1794-debut-des-transmissions-operationnelles/?pdf=381114"
+   },
+   {
+    "titre": "Tour de Chappe (Techno-Science, d'après Wikipédia)",
+    "url": "https://www.techno-science.net/definition/3971.html"
+   },
+   {
+    "titre": "Le télégraphe de Chappe (Fondation La main à la pâte)",
+    "url": "https://fondation-lamap.org/sites/default/files/sequence_pdf/le-telegraphe-de-chappe.pdf"
+   }
+  ]
  }
 ]

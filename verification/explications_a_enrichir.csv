@@ -21,6 +21,7 @@ alphabets-ecritures,Combien de lettres le polonais emploie-t-il pour noter le so
 alphabets-ecritures,Dans quel village Louis Braille est-il né en 1809 ?,Coupvray,Il est mort en 1852.,20,moins de 50 caractères
 calcul-litteral,Quel est le facteur commun de 3x² − x ?,x,3x² − x = x(3x − 1).,20,moins de 50 caractères
 deserts-amerique-australie,Que signifierait le nom aborigène de Coober Pedy ?,« L'homme blanc dans un trou »,Ce nom date de 1920.,20,moins de 50 caractères
+mathematiciens-asie-inde,"Quel métier exerçait Mahesvara, le père de Bhaskara II ?",Astrologue,C'était un brahmane.,20,moins de 50 caractères
 mythes-constellations,De quelle princesse mortelle Persée est-il le fils ?,Danaé,Son père était Zeus.,20,moins de 50 caractères
 oiseaux-migrateurs,Quelle est la plus ancienne loi connue de protection des oiseaux ?,L'édit de Cuthbert de Lindisfarne,Il date de l'an 676.,20,moins de 50 caractères
 operas,"Qu'est-ce que la Casa Verdi, que Verdi appelait sa « plus grande œuvre » ?",Une maison de retraite pour musiciens à Milan,Verdi y est enterré.,20,moins de 50 caractères
@@ -218,6 +219,7 @@ lacs-europe,Comment s'appelle le monstre qui hanterait le lac de Côme ?,Le Lari
 langues-construites-et-esperanto,Combien de lettres à signe diacritique compte l'alphabet de l'espéranto ?,Six,"Ce sont ĉ, ĝ, ĥ, ĵ, ŝ et ŭ.",27,moins de 50 caractères
 langues-officielles,L'ONU célèbre la langue russe le jour anniversaire de quel écrivain ?,Alexandre Pouchkine,Pouchkine est né un 6 juin.,27,moins de 50 caractères
 lentilles-optique,Où apparaît l'image dans un mirage inférieur ?,Sous l'objet réel,Elle est souvent renversée.,27,moins de 50 caractères
+logique-vrai-et-faux,Quel prix le mémoire de Claude Shannon sur les circuits a-t-il reçu ?,Le prix Alfred Noble,Il lui fut décerné en 1939.,27,moins de 50 caractères
 mars,Comment appelle-t-on une journée solaire martienne ?,Un sol,Elle dure 24 h 39 min 35 s.,27,moins de 50 caractères
 mathematiciens,Qu'a démontré Niels Abel ?,Il n'y a pas de formule générale par radicaux au degré 5,Abel a vécu de 1802 à 1829.,27,moins de 50 caractères
 meduses-coraux,Quelle longueur atteignent d'ordinaire les tentacules de la physalie ?,Environ 10 m,Ils dépassent parfois 30 m.,27,moins de 50 caractères
@@ -287,6 +289,7 @@ guerres-mondiales,Dans quelle ville est né le maréchal Foch ?,Tarbes,Il y naî
 heredite-clonage,"Quelle forme de cérumen, ou cire d'oreille, est dominante ?",Le cérumen humide,Le cérumen sec est récessif.,28,moins de 50 caractères
 impressionnisme-et-pointillisme,"Combien d'artistes exposent à la première exposition impressionniste, en 1874 ?",Une trentaine,Manet refuse de s'y joindre.,28,moins de 50 caractères
 ingenierie-romaine,Quelle grande cité l'aqueduc de Zaghouan alimentait-il ?,Carthage,"Il mesurait 92,5 km de long.",28,moins de 50 caractères
+inventions-du-xxe-siecle,"Combien coûtaient les premiers bas nylon, vendus en 1940 ?",Deux fois le prix des bas de soie,"La paire valait 1,15 dollar.",28,moins de 50 caractères
 inventions-quotidien,"Que combinait l'appareil Automagic de Thor, dans les années 1940 ?",Un lave-linge et un lave-vaisselle,Il a vite disparu du marché.,28,moins de 50 caractères
 lacs-sales,"Quel salar plus petit, à environ 120 km d'Uyuni, faisait partie du même lac préhistorique ?",Le salar de Coipasa,Il couvre environ 2 500 km².,28,moins de 50 caractères
 lois-auteurs,Quel assistant aida Robert Boyle à construire une pompe à air ?,Robert Hooke,Boyle a vécu de 1627 à 1691.,28,moins de 50 caractères
@@ -324,6 +327,7 @@ alexandre-le-grand,Comment s'appelait la digue reliant l'île de Pharos à la te
 ammonites-trilobites,D'où vient le nom de la période cambrienne ?,Du nom latin du pays de Galles,Ce nom latin est « Cambria ».,29,moins de 50 caractères
 astronautes-francais,Dans quelle ville est né Thomas Pesquet ?,Rouen,Il est né le 27 février 1978.,29,moins de 50 caractères
 atolls-coraux,Quelle profondeur moyenne atteint le lagon de Nouvelle-Calédonie ?,Environ 25 m,Il couvre environ 24 000 km².,29,moins de 50 caractères
+bouliers-et-abaques,Qui a redécouvert le nepohualtzintzin aztèque ?,David Esparza Hidalgo,Cet ingénieur était mexicain.,29,moins de 50 caractères
 calcul-litteral,"Grâce à (a + b)(a − b), combien vaut 49 × 51 ?",2 499,(50 − 1)(50 + 1) = 2 500 − 1.,29,moins de 50 caractères
 cephalopodes,Vers quel âge un nautile devient-il adulte ?,Vers 15 ans,Il peut vivre plus de 20 ans.,29,moins de 50 caractères
 chaines-montagnes,Quel est le deuxième sommet de l'Atlas ?,L'Ighil M'Goun,"Il atteint 4 071 m, au Maroc.",29,moins de 50 caractères
@@ -444,18 +448,21 @@ grands-realisateurs-du-monde,Dans quelle commune suisse Charlie Chaplin est-il m
 graphes-chemins-et-labyrinthes,"À quelle académie Euler présenta-t-il sa solution du problème des ponts, en 1735 ?",L'Académie de Saint-Pétersbourg,L'article ne parut qu'en 1741.,30,moins de 50 caractères
 habitats-traditionnels-du-monde,"Que range-t-on sous les maisons sur pilotis de l'île de Siar, en Nouvelle-Guinée ?",Les pirogues,Ces maisons sont très légères.,30,moins de 50 caractères
 heros-grecs,Pourquoi Héraclès abandonne-t-il l'expédition des Argonautes ?,"Pour chercher Hylas, enlevé par des nymphes",C'était sur l'île des Mysiens.,30,moins de 50 caractères
+histoire-de-la-langue,"Dans combien de départements le français était-il seul parlé, selon l'abbé Grégoire ?",Environ 15 sur 83,Son rapport date de juin 1794.,30,moins de 50 caractères
 iles-volcaniques,Quelle part de la population islandaise la famine liée à l'éruption du Laki aurait-elle tuée ?,Environ 25 %,L'éruption a commencé en 1783.,30,moins de 50 caractères
 imprimerie-inventions,Quel futur pape décrit dès mars 1455 des cahiers de la Bible vus à la foire de Francfort ?,"Enea Silvio Piccolomini, futur Pie II",Il écrit au cardinal Carvajal.,30,moins de 50 caractères
 imprimerie-inventions,"Quel savant a probablement inventé l'échappement à ancre, vers 1660 ?",Robert Hooke,Il se répand à partir de 1680.,30,moins de 50 caractères
 informatique-algorithmes,Quel langage apparaît en 1995 ?,Java,La même année sort Windows 95.,30,moins de 50 caractères
 ingenierie-romaine,Qu'était le mulsum servi au début d'un banquet romain ?,Du vin coupé d'eau et adouci au miel,On le buvait avec les entrées.,30,moins de 50 caractères
 inventions-antiquite-moyen-age,Dans quel roman de Chrétien de Troyes trouve-t-on la première mention d'un piège à rats ?,Yvain ou le Chevalier au lion,Ce roman date des années 1170.,30,moins de 50 caractères
+inventions-du-xxe-siecle,"Dans quel engin William Beebe et Otis Barton plongèrent-ils dans les profondeurs, en 1930 ?",La bathysphère,William Beebe était américain.,30,moins de 50 caractères
 jeux-de-mots-palindromes,Quel linguiste a proposé le mot « fourchelangue » pour désigner un virelangue ?,Claude Hagège,On dit aussi « casse-langue ».,30,moins de 50 caractères
 jeux-olympiques-antiques,Combien de colonnes bordaient chaque long côté du temple de Zeus ?,13,Chaque façade en comptait six.,30,moins de 50 caractères
 jeux-olympiques-modernes,Combien de médailles olympiques Michael Phelps a-t-il remportées au total ?,28,"Dont 23 en or, de 2004 à 2016.",30,moins de 50 caractères
 josephine-marie-louise,"Quelle ville d'Égypte Eugène de Beauharnais est-il le premier à atteindre, en 1798 ?",Suez,Il y entre le 8 novembre 1798.,30,moins de 50 caractères
 josephine-marie-louise,Quel royaume Eugène de Beauharnais administre-t-il de 1805 à 1814 ?,Le royaume d'Italie,Il porte le titre de vice-roi.,30,moins de 50 caractères
 kepler-lois,Combien d'essais Kepler a-t-il faits avant de trouver que l'orbite de Mars est une ellipse ?,Environ quarante,Il y parvint à la fin de 1604.,30,moins de 50 caractères
+logique-vrai-et-faux,Quel ingénieur allemand construisit des portes logiques électromécaniques pour son ordinateur Z1 ?,Konrad Zuse,Il y travailla de 1935 à 1938.,30,moins de 50 caractères
 loki-et-les-ruses-des-dieux-nordiques,Quel fils Loki a-t-il eu avec son épouse Sigyn ?,Narfi,Ce fils est aussi appelé Nari.,30,moins de 50 caractères
 louis-xv-louis-xvi,"Où Marie-Antoinette rencontra-t-elle le dauphin pour la première fois, le 14 mai 1770 ?",À la lisière de la forêt de Compiègne,Elle n'avait que quatorze ans.,30,moins de 50 caractères
 medecine-antique,"Dans quelle ville se trouve le mausolée d'Avicenne, élevé en 1980 ?",Hamadan,"Il y mourut en 1037, à 57 ans.",30,moins de 50 caractères
@@ -581,6 +588,7 @@ mythologie-hindoue,De quels êtres Garuda est-il l'ennemi juré ?,Les serpents (
 mythologies-monde,Sur quel monument de Tiwanaku voit-on Viracocha tenir des foudres ?,La Porte du Soleil,Ses larmes y figurent la pluie.,31,moins de 50 caractères
 nombre-d-or,Quelle fraction de nombres de Fibonacci approche le nombre d'or au millionième près ?,987/610,"987/610 vaut environ 1,6180327.",31,moins de 50 caractères
 nombre-d-or,En quelle année l'Académie des sciences de Paris cesse-t-elle d'examiner les « quadratures du cercle » ?,1775,Elle en recevait beaucoup trop.,31,moins de 50 caractères
+onomatopees,"Quel animal marin peut bêler, grogner ou rugir ?",Le phoque,L'otarie pousse les mêmes cris.,31,moins de 50 caractères
 orion,Quel satellite a détecté dans la nébuleuse d'Orion une bulle de gaz à 2 millions de degrés ?,XMM-Newton,Cette bulle brille en rayons X.,31,moins de 50 caractères
 palais-residences-royales,Qui dirigeait le harem de Topkapı ?,La mère du sultan,On l'appelait la valide sultan.,31,moins de 50 caractères
 paleontologues-et-grandes-fouilles,Quel virelangue anglais de 1908 aurait été inspiré par Mary Anning ?,« She sells seashells on the seashore »,On l'attribue à Terry Sullivan.,31,moins de 50 caractères
@@ -684,9 +692,12 @@ imprimerie-inventions,Quel roman d'Umberto Eco reprend le sermon de Giordano sur
 informatique-algorithmes,Quel Américain conçoit en 1937 un premier ordinateur électronique spécialisé ?,John Vincent Atanasoff,Sa machine ABC apparaît en 1941.,32,moins de 50 caractères
 informatique-algorithmes,Quel système d'exploitation Microsoft fournit-il pour l'IBM PC de 1981 ?,MS-DOS,L'IBM PC est lancé en août 1981.,32,moins de 50 caractères
 inventions,Quelle invention doit-on à Georges Leclanché en 1866 ?,Une pile électrique,La pile Leclanché porte son nom.,32,moins de 50 caractères
+inventions-du-xxe-siecle,"En quelle année Maiman obtint-il enfin son brevet pour le laser, après plusieurs litiges ?",1967,Il porte le numéro US 3 353 115.,32,moins de 50 caractères
+inventions-du-xxe-siecle,Quel ruban Richard Drew avait-il inventé avant le Scotch transparent ?,Le ruban de masquage,Il l'avait mis au point en 1923.,32,moins de 50 caractères
 jeux-olympiques-antiques,À quel moment de l'année se tinrent les tout premiers Jeux olympiques ?,À la première pleine lune après le solstice d'été,Cela tombait vers la mi-juillet.,32,moins de 50 caractères
 jeux-video,"Quel salon de jeux vidéo a été arrêté en 2023, remplacé par le Summer Game Fest ?",L'E3,Il avait duré plus de vingt ans.,32,moins de 50 caractères
 lacs-de-france,"Quel film de 1958, écrit par Jean Giono, évoque la vallée noyée par Serre-Ponçon ?",L'Eau vive,Guy Béart en a signé la chanson.,32,moins de 50 caractères
+lacs-du-grand-nord,Quel surnom porte la fissure rocheuse en voûte du lac Julma-Ölkky ?,L'Église du diable,Son nom finnois est Pirunkirkko.,32,moins de 50 caractères
 laves-eruptions,"Pendant combien de temps les fontaines de lave du Mauna Ulu, à Hawaï, ont-elles été actives ?",De 1969 à 1974,Elles ont dépassé 300 m de haut.,32,moins de 50 caractères
 lentilles-optique,Vers quel âge le cristallin commence-t-il à perdre sa souplesse ?,Vers 40 à 45 ans,C'est l'origine de la presbytie.,32,moins de 50 caractères
 lunes-jupiter,Quelle sonde a réalisé le survol le plus proche de Ganymède depuis Galileo ?,Juno,Elle étudie Jupiter depuis 2016.,32,moins de 50 caractères
@@ -706,6 +717,7 @@ noms-des-habitants,Comment appelle-t-on les habitants de Reims ?,Les Rémois,"Au
 nouvelle-france-et-quebec,Combien de fois Champlain a-t-il traversé l'Atlantique ?,21 fois,C'était un record pour l'époque.,32,moins de 50 caractères
 nouvelle-france-et-quebec,En l'honneur de qui La Nouvelle-Orléans est-elle nommée ?,"Du Régent, le duc d'Orléans",Elle est fondée le 25 août 1718.,32,moins de 50 caractères
 oiseaux-de-la-ferme,Comment le chant du coq s'écrit-il en anglais ?,Cock-a-doodle-doo,"En français, c'est « cocorico ».",32,moins de 50 caractères
+onomatopees,"En anglais, comment écrit-on le chant du coq ?",Cock-a-doodle-doo,Les Grecs écrivent « kikiriku ».,32,moins de 50 caractères
 opera-francais-et-operette,"Près de quelle ville Jules Massenet est-il né, en 1842 ?",Saint-Étienne,Son père était maître de forges.,32,moins de 50 caractères
 orfevrerie-et-bijoux,Pour quel événement la couronne de l'impératrice Eugénie fut-elle créée en 1855 ?,L'Exposition universelle de Paris,Eugénie ne fut jamais couronnée.,32,moins de 50 caractères
 palais-residences-royales,Quelle longueur mesure la Grande Galerie de Schönbrunn ?,Plus de 40 m,Elle fait près de 10 m de large.,32,moins de 50 caractères
@@ -765,6 +777,8 @@ aviation,"Combien d'Airbus A380 ont été construits, avions d'essai compris ?",
 batailles-moyen-age,Quel sultan ottoman meurt à la bataille de Kosovo en 1389 ?,Mourad Ier,Son fils Bayezid Ier lui succède.,33,moins de 50 caractères
 battements-coeur-tension,"Dans quelle artère Stephen Hales a-t-il planté un tube de verre, en 1733 ?",Celle d'un cheval,Le tube mesurait 9 pieds de haut.,33,moins de 50 caractères
 biotechnologies-et-ogm,"Quelle part des pays du monde interdit l'édition du génome héréditaire, selon une carte de 2020 ?",Environ les trois quarts,Aucun pays ne semble l'autoriser.,33,moins de 50 caractères
+bouliers-et-abaques,"Quels mots anglais viennent du latin « uncia », nom d'une colonne de l'abaque romain ?",Inch et ounce,Ils désignent le pouce et l'once.,33,moins de 50 caractères
+bouliers-et-abaques,À quel protecteur John Napier dédia-t-il son livre sur ses bâtons de calcul ?,Alexander Seton,Le livre fut imprimé à Édimbourg.,33,moins de 50 caractères
 cactus-plantes-desert,De quel mot grec dérive le mot « cactus » ?,"Káktos, nom d'un chardon épineux",Il désignait peut-être le cardon.,33,moins de 50 caractères
 calcul-litteral,Comment développe-t-on x(4 − y) ?,4x − xy,"Le facteur x multiplie 4, puis y.",33,moins de 50 caractères
 calendriers-astronomie,En quelle roche la Pierre du Soleil aztèque est-elle sculptée ?,En basalte,Ce disque pèse environ 25 tonnes.,33,moins de 50 caractères
@@ -783,6 +797,8 @@ dents-hygiene,"Quel métier arrachait souvent les dents, du Moyen Âge au milieu
 departements,Quel ancien département a été divisé en 1793 pour former le Rhône et la Loire ?,Rhône-et-Loire,La division date du 12 août 1793.,33,moins de 50 caractères
 dieux-grecs,Quel monstre aux cent yeux gardait Io pour le compte d'Héra ?,Argos Panoptès,Le dieu Hermès finit par le tuer.,33,moins de 50 caractères
 dieux-romains-et-etrusques,"Quel attribut Vénus tient-elle souvent, avec la ceinture et le coquillage ?",Un miroir,La colombe est son animal favori.,33,moins de 50 caractères
+dirigeables-et-aerostats,Combien de passagers le Hindenburg pouvait-il accueillir après les travaux de l'hiver 1936-1937 ?,70,On lui ajouta alors neuf cabines.,33,moins de 50 caractères
+dirigeables-et-aerostats,"Combien de fois le dirigeable La France est-il revenu à son point de départ, en 1884-1885 ?",Cinq fois sur sept vols,Arthur Krebs pilotait l'appareil.,33,moins de 50 caractères
 drapeaux-afrique,Comment s'appelle l'étoile verte entrelacée du drapeau marocain ?,Le sceau de Salomon,Le drapeau marocain date de 1915.,33,moins de 50 caractères
 drapeaux-regions-villes,Quel est le seul drapeau d'État américain dont les deux faces sont différentes ?,Celui de l'Oregon,Il a été adopté le 15 avril 1925.,33,moins de 50 caractères
 drapeaux-regions-villes,"Quel motif, souvent critiqué par les vexillologues, orne la plupart des drapeaux d'États américains ?",Le sceau de l'État sur un fond uni,Ce fond est le plus souvent bleu.,33,moins de 50 caractères
@@ -817,19 +833,23 @@ grottes-gouffres-et-speleologie,"Quelle expédition a découvert en 1989 l'immen
 guerre-froide-et-course-aux-armements,Combien de temps le mur a-t-il divisé Berlin ?,28 ans,"Dressé en 1961, il tombe en 1989.",33,moins de 50 caractères
 heredite-clonage,Comment le fraisier produit-il naturellement des copies de lui-même ?,Grâce à ses stolons,"L'olivier, lui, forme des rejets.",33,moins de 50 caractères
 heros-grecs,Quelle période de la guerre de Troie l'Iliade raconte-t-elle ?,Quelques semaines de la dernière année,Le poème couvre à peine 52 jours.,33,moins de 50 caractères
+histoire-de-la-langue,En quelle année l'Académie française atteint-elle ses quarante membres ?,1639,Ce nombre n'a plus changé depuis.,33,moins de 50 caractères
 humanisme-et-francois-ier,Quel roi de Pologne exilé Louis XV a-t-il logé à Chambord ?,Stanislas Leszczynski,C'était le beau-père de Louis XV.,33,moins de 50 caractères
 iles,Comment s'appelle l'écriture inventée par les anciens habitants de l'île de Pâques ?,Le rongorongo,C'est une écriture idéographique.,33,moins de 50 caractères
 iles-d-asie,Quel grand félin a disparu de Bali dans les années 1930 ?,Le tigre de Bali,C'était une sous-espèce de tigre.,33,moins de 50 caractères
 impressionnisme-et-pointillisme,Quelle villa Signac achète-t-il à Saint-Tropez en 1897 ?,La Hune,Il la fait agrandir d'un atelier.,33,moins de 50 caractères
 impressionnisme-et-pointillisme,"De quoi meurt Paul Signac, en 1935 ?",D'une septicémie,Il meurt à Paris le 15 août 1935.,33,moins de 50 caractères
 informatique-algorithmes,En quelle année sort Windows 1.0 ?,1985,La même année apparaît le CD-ROM.,33,moins de 50 caractères
+lacs-du-grand-nord,"Quelle longueur a le lac Ladoga, selon l'article sur la route de la vie ?",219 km,On l'appelait autrefois lac Nevo.,33,moins de 50 caractères
 langues-officielles,"Quelle langue, surtout parlée en langue seconde, compte environ 121 millions de locuteurs ?",Le pidgin nigérian,C'est un créole à base d'anglais.,33,moins de 50 caractères
+legendes-des-volcans,Quel historien grec a laissé le plus ancien récit connu d'une éruption de l'Etna ?,Diodore de Sicile,Il la situait vers 1400 av. J.-C.,33,moins de 50 caractères
 lichens-mousses-et-moisissures,Comment les cellules de Deinococcus radiodurans se regroupent-elles le plus souvent ?,Par quatre,Ses colonies sont roses à rouges.,33,moins de 50 caractères
 lunettes-jumelles,Quel dégagement oculaire viser pour des jumelles quand on porte des lunettes ?,Au moins 16 mm,L'idéal se situe autour de 18 mm.,33,moins de 50 caractères
 lunettes-jumelles,Quel pas de vis permet de fixer des jumelles sur un trépied photo ?,1/4 de pouce,Il faut un adaptateur spécifique.,33,moins de 50 caractères
 maladies-medicaments,Contre quelle maladie des poules a été fabriqué en 1872 le premier vaccin de laboratoire ?,Le choléra des poules,C'était l'œuvre de Louis Pasteur.,33,moins de 50 caractères
 mammouths-megafaune,Quelle scène de rhinocéros laineux montre la grotte Chauvet ?,Deux rhinocéros qui s'affrontent,Ils se battent à coups de cornes.,33,moins de 50 caractères
 marees,À quelle vitesse le mascaret du Qiantang remonte-t-il le fleuve ?,Environ 40 km/h,Le marnage y atteint jusqu'à 9 m.,33,moins de 50 caractères
+mathematiciens-asie-inde,Quel petit astéroïde porte le nom de Seki Takakazu ?,7483 Sekitakakazu,Seki est mort le 5 décembre 1708.,33,moins de 50 caractères
 matiere-noire,Quelle particule hypothétique Pagels et Primack ont-ils proposée en 1982 comme matière noire ?,Le gravitino,Elle découle de la supersymétrie.,33,moins de 50 caractères
 metaux-rares-numerique,Combien de pays avaient une loi sur les déchets électroniques en 2023 ?,81,"En 2019, on n'en comptait que 78.",33,moins de 50 caractères
 meteo-climat,"Quel vent humide, venu de la mer, apporte souvent brume et pluie sur le littoral méditerranéen français ?",Le marin,Il souffle du large vers la côte.,33,moins de 50 caractères
@@ -871,6 +891,7 @@ prenoms-noms-de-famille,Quel prénom de garçon est passé deuxième en France e
 proteines-graisses,"Quel légume sec a obtenu la première AOC légumière de France, en 1935 ?",La lentille verte du Puy,Elle est devenue une AOP en 1997.,33,moins de 50 caractères
 radiotelescopes,Quelle forme dessinent les trois bras du Very Large Array ?,Un Y,Chaque bras mesure environ 21 km.,33,moins de 50 caractères
 rechauffement-climatique,Pourquoi la fonte de la neige et de la glace accélère-t-elle le réchauffement ?,Les sols plus sombres renvoient moins la lumière,C'est la rétroaction de l'albédo.,33,moins de 50 caractères
+rendu-de-monnaie,Quelle pièce en euros a le plus grand diamètre ?,La pièce de 2 €,"Elle mesure 25,75 mm de diamètre.",33,moins de 50 caractères
 reptiles-de-france,"Combien d'espèces de reptiles vivent en France, selon le guide de la Métropole de Lyon ?",Une quarantaine,Le monde en compte environ 7 000.,33,moins de 50 caractères
 revolution-francaise,Sous quel nom du calendrier républicain désigne-t-on la chute de Robespierre ?,Le 9 Thermidor,Il correspond au 27 juillet 1794.,33,moins de 50 caractères
 revolution-industrielle,"En combien d'années la production de charbon britannique a-t-elle doublé, à partir de 1830 ?",15 ans,Elle a doublé entre 1830 et 1845.,33,moins de 50 caractères
@@ -891,6 +912,8 @@ stations-spatiales,À quoi le CNES compare-t-il la taille d'un cargo européen A
 stations-spatiales,"Que signifie Tiangong, nom des stations chinoises ?",Palais céleste,La première a été lancée en 2011.,33,moins de 50 caractères
 suites-de-nombres,Lors de quelle compétition la suite « regarde et dis » est-elle d'abord apparue comme énigme ?,Les Olympiades internationales de mathématiques de 1977,L'olympiade se tenait à Belgrade.,33,moins de 50 caractères
 symetries-et-pavages,Par combien la longueur de la courbe de Koch est-elle multipliée à chaque étape ?,4/3,Sa longueur devient donc infinie.,33,moins de 50 caractères
+telegraphe-chappe,"Quel relais se trouvait le premier à la sortie de Paris, sur la ligne de Lille ?",Montmartre,La ligne mesurait environ 230 km.,33,moins de 50 caractères
+telegraphe-chappe,"Qui conçut le télégraphe optique suédois, à volets de fer ?",Abraham Niclas Edelcrantz,Son appareil comptait dix volets.,33,moins de 50 caractères
 terre,"Jusqu'à quelle distance s'étend la sphère de Hill de la Terre, où sa gravité l'emporte sur celle du Soleil ?","Environ 1,5 million de km",Cela fait environ 930 000 milles.,33,moins de 50 caractères
 theatre-du-xxe-siecle,Quel détective la bonne Mary prétend-elle être dans « La Cantatrice chauve » ?,Sherlock Holmes,Sa révélation tombe à la scène 5.,33,moins de 50 caractères
 tragedie-classique,Comment nomme-t-on les chants du chœur entre les épisodes d'une tragédie grecque ?,Les stasima,La pièce se termine par l'exodos.,33,moins de 50 caractères
@@ -959,6 +982,7 @@ densite-de-population,"Quelle part des Pays-Bas a été gagnée sur la mer, les 
 dents-hygiene,Combien de dents perd le méchant roi de « La Bonne Petite Souris » ?,4,La fée l'a fait tomber d'un arbre.,34,moins de 50 caractères
 dents-hygiene,Combien de paires d'incisives supérieures ont les lapins et les lièvres ?,2,Elles sont parcourues d'un sillon.,34,moins de 50 caractères
 digestion,D'où vient la couleur brune des selles ?,Des pigments de la bile,La bile est fabriquée par le foie.,34,moins de 50 caractères
+dirigeables-et-aerostats,"Où Ed Yost fit-il le premier vol libre d'une montgolfière moderne, le 22 octobre 1960 ?","À Bruning, dans le Nebraska",Le vol dura 1 heure et 35 minutes.,34,moins de 50 caractères
 drapeaux-asie-amerique,"Que signifie « Hinomaru », le surnom du drapeau japonais ?",Disque solaire,Son nom officiel est « Nisshōki ».,34,moins de 50 caractères
 echecs-strategie,Quel poète sanskrit a laissé l'une des plus anciennes allusions indiennes aux échecs ?,Bāṇabhaṭṭa,Il vivait à la cour du roi Harsha.,34,moins de 50 caractères
 egypte-quotidien,À quels oiseaux compare-t-on Isis et Nephthys pleurant Osiris ?,À des milans,On les rapproche aussi de faucons.,34,moins de 50 caractères
@@ -1211,6 +1235,7 @@ ingenierie-romaine,Où buvait-on de la bière dans l'Empire romain ?,Seulement d
 instruments-musique,"Dans quel bois, originaire du Brésil, est fabriquée la baguette de l'archet ?",Le pernambouc,Le mot « archet » vient de « arc ».,35,moins de 50 caractères
 inventions,Qui met au point un vaccin contre la poliomyélite dans les années 1950 ?,Jonas Salk,Il le développe entre 1952 et 1955.,35,moins de 50 caractères
 inventions-antiquite-moyen-age,"Pourquoi l'histoire de Salvino degli Armati, « inventeur » des lunettes, est-elle rejetée ?","Elle a été inventée, et sa tombe s'est révélée fausse",Un auteur l'avait répandue en 1684.,35,moins de 50 caractères
+inventions-du-xxe-siecle,"Quelle société, future Xerox, acheta les brevets de Chester Carlson ?",Haloid,Elle lança le photocopieur en 1949.,35,moins de 50 caractères
 jeux-video,"Sur quel jeu Hideo Kojima a-t-il débuté, comme assistant réalisateur ?",Penguin Adventure,Il était entré chez Konami en 1986.,35,moins de 50 caractères
 jeux-video,Pourquoi Sonic est-il bleu ?,Pour rappeler le logo de Sega,Il devait faire de l'ombre à Mario.,35,moins de 50 caractères
 jeux-video,Quel slogan de Sega opposait la Genesis à Nintendo ?,« Genesis does what Nintendon't »,Il visait le marché nord-américain.,35,moins de 50 caractères
@@ -1259,6 +1284,7 @@ nombre-pi-cercles,Quel algorithme Emma Haruka Iwao a-t-elle utilisé pour son re
 nombres-pairs-impairs-multiples,Lequel de ces nombres est divisible par 9 ?,2 880,"Ses chiffres font 18, et 1 + 8 = 9.",35,moins de 50 caractères
 noms-des-habitants,De quel mot latin vient le mot « gentilé » ?,"Gentile, « de gens »",On parle aussi de « nom ethnique ».,35,moins de 50 caractères
 nouvels-ans-et-calendriers,Quel nom le Nouvel An chinois porte-t-il officiellement en Chine depuis 1949 ?,La fête du Printemps,C'est aussi un jour férié national.,35,moins de 50 caractères
+onomatopees,Que fait la vache en japonais ?,Mō mō,La vache coréenne fait « eum-mae ».,35,moins de 50 caractères
 opera-francais-et-operette,Dans quel cimetière parisien Jacques Offenbach est-il enterré ?,Le cimetière de Montmartre,Il meurt à Paris le 5 octobre 1880.,35,moins de 50 caractères
 oracles-sanctuaires-et-religion-grecque,"Que tenait la Pythie, assise sur son trépied dans l'adyton ?",Des feuilles de laurier et une coupe d'eau,L'eau venait de la source Kassotis.,35,moins de 50 caractères
 oracles-sanctuaires-et-religion-grecque,Quel budget la ligue amphictyonique a-t-elle fixé pour le temple d'Apollon ?,300 talents,Les Delphiens en payaient le quart.,35,moins de 50 caractères
@@ -1293,6 +1319,7 @@ records-des-poissons,Combien de temps vit en moyenne un espadon ?,De 7 à 9 ans,
 regimes-alimentaires,"Quel aliment le végétarisme hindou traditionnel exclut-il, contrairement au lait ?",Les œufs,On parle donc de lacto-végétarisme.,35,moins de 50 caractères
 regions-du-sud,"Dans quoi le banon, fromage de chèvre provençal, est-il affiné ?",Une feuille de châtaignier,Ce fromage est protégé par une AOC.,35,moins de 50 caractères
 regions-du-sud,Comment appelle-t-on en Provence la truffe noire récoltée dans le Luberon et autour du Ventoux ?,La rabasso,Elle se récolte de novembre à mars.,35,moins de 50 caractères
+rendu-de-monnaie,Quelle pièce en euros est la plus petite ?,La pièce de 1 centime,"Son diamètre n'est que de 16,25 mm.",35,moins de 50 caractères
 reptiles-volants-marins,"Quelle était la température du corps des ichtyosaures, selon les isotopes de l'oxygène ?",Environ 20 °C de plus que l'eau de mer,Ils auraient donc eu le sang chaud.,35,moins de 50 caractères
 requins-poissons,Que vont chercher les raies mantas aux « stations de nettoyage » ?,Se débarrasser de leurs parasites,Elles y vont surtout à marée haute.,35,moins de 50 caractères
 romans-d-aventure-et-jules-verne,Quel illustrateur signe avec Édouard Riou les gravures de « Vingt Mille Lieues sous les mers » ?,Alphonse de Neuville,L'ouvrage compte 111 illustrations.,35,moins de 50 caractères
@@ -1310,6 +1337,7 @@ stations-spatiales,En quelle année la station Tiangong-1 est-elle retombée dan
 statues-celebres-du-monde,"De quelle roche sont faits les « pukao », les chignons rouges posés sur certains moaïs ?",Des scories rouges,Elles venaient du site de Puna Pau.,35,moins de 50 caractères
 structure-interne-de-la-terre,Dans quel sens se déplace l'anomalie magnétique de l'Atlantique Sud ?,Vers l'ouest,Elle avance d'environ 20 km par an.,35,moins de 50 caractères
 symetries-et-pavages,"Quelle taille aurait mesuré le flocon géant signalé à Fort Keogh, dans le Montana ?",38 cm de large,La page juge ce témoignage douteux.,35,moins de 50 caractères
+telegraphe-chappe,Quel diplomate proposa le nom de « télégraphe » ?,Miot de Mélito,Le mot signifie « écrire au loin ».,35,moins de 50 caractères
 telephone-et-telephones-portables,Quelle entreprise Meucci a-t-il créée à Staten Island avec ses économies cubaines ?,Une fabrique de bougies,Elle employait des exilés italiens.,35,moins de 50 caractères
 telephone-et-telephones-portables,"Quel fabricant a produit le premier téléphone GSM français, vendu dès 1991 ?",Alcatel,Ce mobile a introduit la carte SIM.,35,moins de 50 caractères
 theatre-du-xxe-siecle,"Comment Apollinaire qualifie-t-il « Les Mamelles de Tirésias », créées en 1917 ?",De « drame surréaliste »,La pièce avait été écrite dès 1903.,35,moins de 50 caractères
@@ -1369,6 +1397,8 @@ constructions-parasismiques-et-seismes,Où trouve-t-on la plus ancienne trace co
 contes-fables,Dans quelle fable le Chêne est-il déraciné alors que son voisin plie sans rompre ?,Le Chêne et le Roseau,La souplesse y triomphe de la force.,36,moins de 50 caractères
 course-espace,"Quel lancement américain a échoué en décembre 1957, avant Explorer 1 ?",Celui de Vanguard,La fusée a explosé presque aussitôt.,36,moins de 50 caractères
 courses-a-la-voile,Quelle distinction Éric Tabarly reçoit-il après sa victoire de 1964 ?,La Légion d'honneur,Il reçoit aussi la Blue Water Medal.,36,moins de 50 caractères
+croissance-exponentielle,"Selon la légende, qui a inventé le jeu d'échecs et réclamé des grains de blé en récompense ?",Sissa,La légende en fait un savant indien.,36,moins de 50 caractères
+dirigeables-et-aerostats,Pourquoi raccourcit-on de 11 m le projet du Hindenburg ?,Pour qu'il entre dans le hangar de Lakehurst,Il devait mesurer 248 m à l'origine.,36,moins de 50 caractères
 distances-astronomiques,Comment mesure-t-on aujourd'hui la distance de la Lune ?,En chronométrant l'aller-retour de la lumière jusqu'à des miroirs posés sur la Lune,Les tirs partent de stations au sol.,36,moins de 50 caractères
 drapeaux-afrique,Quels peuples représentent le bleu et le vert du drapeau de Djibouti ?,Les Issas et les Afars,Le pays a adopté ce drapeau en 1977.,36,moins de 50 caractères
 durees-heures-calendriers,À combien d'heures décimales correspondent environ 2 h 50 min ?,"Environ 2,83 h","50 divisé par 60 donne environ 0,83.",36,moins de 50 caractères
@@ -1479,6 +1509,7 @@ oasis-deserts,"Que signifie le mot copte « wahe », d'où vient « oasis » ?",
 oiseaux-migrateurs,Jusqu'à quelle profondeur certains manchots plongent-ils ?,Plus de 450 m,"Comme l'autruche, ils ne volent pas.",36,moins de 50 caractères
 ondes-electromagnetiques,Comment Röntgen vécut-il les semaines suivant sa découverte ?,Il mangeait et dormait dans son laboratoire,C'était un homme discret et réservé.,36,moins de 50 caractères
 ondes-radio,Pour quelle entreprise travaillait Karl Jansky en 1932 ?,Les Bell Telephone Laboratories,"Son antenne fonctionnait à 20,5 MHz.",36,moins de 50 caractères
+onomatopees,Comment rit-on par écrit en espagnol ?,Jaja,On écrit aussi « jeje » ou « jiji ».,36,moins de 50 caractères
 opera-francais-et-operette,"Avec quelle cantate Massenet remporte-t-il le prix de Rome, à 21 ans ?",« Rizzio »,Il passe ensuite deux années à Rome.,36,moins de 50 caractères
 opera-francais-et-operette,Quel romancier qualifie le chahut de « danse folle et obscène » dans « Les Mystères de Paris » ?,Eugène Sue,Ce feuilleton à succès date de 1843.,36,moins de 50 caractères
 or-ruees-vers-l-or,"Quel surnom donna-t-on à la piste du col White Pass, vers le Klondike ?",La piste du Cheval mort,De très nombreux chevaux y périrent.,36,moins de 50 caractères
@@ -1565,6 +1596,7 @@ athenes-sparte,"Quel animal sacré, gardien de la cité, vivait à l'Érechthéi
 banques-bourses,Quel jour le Nikkei a-t-il connu sa plus forte baisse en pourcentage ?,Le 20 octobre 1987,"Il recula de 14,9 %, à 21 910 points.",37,moins de 50 caractères
 baudelaire-symbolistes,Quel procédé Jules Laforgue emploie-t-il dans « Moralités légendaires » (1887) ?,Le monologue intérieur,Jules Laforgue a vécu de 1860 à 1887.,37,moins de 50 caractères
 bois-papier,Auprès de qui les Arabes ont-ils appris à fabriquer le papier ?,De prisonniers chinois capturés au Talas,Cette bataille s'est déroulée en 751.,37,moins de 50 caractères
+bouliers-et-abaques,Que signifie le mot japonais « soroban » ?,Plateau à compter,Le soroban dérive du suanpan chinois.,37,moins de 50 caractères
 canaux-ecluses,Combien a coûté au total le canal du Midi ?,15 millions de livres,C'est environ 70 % de plus que prévu.,37,moins de 50 caractères
 capitales-asie,Quelle ville a été la capitale du Sri Lanka de 1592 à 1815 ?,Kandy,Colombo lui a succédé de 1815 à 1982.,37,moins de 50 caractères
 capitales-d-amerique,Combien des 13 États fondateurs des États-Unis ont changé de capitale au moins une fois ?,Dix,Quinze autres États ont fait de même.,37,moins de 50 caractères
@@ -1607,6 +1639,7 @@ des-pieces-probabilites,Comment obtient-on un nombre du triangle de Pascal ?,En 
 deserts-amerique-australie,Quelle hauteur Uluru atteint-il au-dessus de la plaine ?,348 m,"Son pourtour mesure 9,4 km à la base.",37,moins de 50 caractères
 diasporas-et-migrations-modernes,Quelle communauté forme le premier groupe d'immigrés à Berlin ?,Les Turcs,"À Los Angeles, ce sont les Mexicains.",37,moins de 50 caractères
 digestion,Quelle est la partie la plus longue du tube digestif ?,L'intestin grêle,"Il mesure de 6,5 à 7 m chez l'adulte.",37,moins de 50 caractères
+dirigeables-et-aerostats,"Quel sort connut le LZ 130 Graf Zeppelin II, frère jumeau du Hindenburg ?",Il ne transporta jamais de passagers et fut démoli en 1940,Il avait été lancé en septembre 1938.,37,moins de 50 caractères
 distances-astronomiques,Combien de capteurs CCD équipent le satellite Gaia ?,106,L'engin pèse un peu plus de 2 tonnes.,37,moins de 50 caractères
 droits-des-femmes-et-suffragettes,"Quel titre porte l'autobiographie d'Emmeline Pankhurst, parue en 1914 ?",« My Own Story »,Elle meurt à Londres le 14 juin 1928.,37,moins de 50 caractères
 echanges-ancien-nouveau-monde,Que suggère le mot italien « pomodoro » sur les premières tomates venues en Italie ?,Qu'elles étaient jaunes,« Pomodoro » signifie « pomme d'or ».,37,moins de 50 caractères
@@ -1629,6 +1662,7 @@ femmes-astronomes,"Quelle société savante Helen Sawyer Hogg fut-elle la premi�
 fetes-de-france,Quand se tient la Grande Braderie de Lille ?,Le premier dimanche de septembre,Cette foire est héritée du Moyen Âge.,37,moins de 50 caractères
 fetes-traditions,"Quel carnaval espagnol se moque des puissants, sans aucune plume ?",Celui de Cadix,Ses origines seraient liées à Venise.,37,moins de 50 caractères
 fievre-rhumes,Quels virus causent la plupart des rhumes ?,Les rhinovirus,On en connaît environ 100 sous-types.,37,moins de 50 caractères
+fleuves-afrique-asie,Quel chef bâtit un vaste empire sur le haut Niger de 1861 à 1881 ?,Samori Touré,L'armée française le captura en 1898.,37,moins de 50 caractères
 fleuves-et-rivieres,Quelle hauteur la Garonne a-t-elle atteinte au Pont-Neuf de Toulouse lors de la crue de 1875 ?,"9,70 m","La crue de 1772 avait atteint 8,50 m.",37,moins de 50 caractères
 foie-reins,Combien pèse environ un rein ?,150 g,Il mesure environ 10 à 12 cm de long.,37,moins de 50 caractères
 forces,Combien pèse sur la Lune un chat de 4 kg ?,"6,4 N","Sur Terre, ce même chat pèse 39,24 N.",37,moins de 50 caractères
@@ -1774,6 +1808,7 @@ prix-nobel-physique,Combien de femmes avaient reçu le prix Nobel de physique ju
 probabilites-logique,Que cachent les deux mauvaises portes dans le problème de Monty Hall ?,Des chèvres,La troisième porte cache une voiture.,37,moins de 50 caractères
 produits-du-terroir,Quelles amandes le cahier des charges du calisson d'Aix impose-t-il ?,Des amandes de Méditerranée,Elles donnent au calisson sa texture.,37,moins de 50 caractères
 programmation-et-langages-informatiques,Où Grace Hopper est-elle enterrée ?,Au cimetière national d'Arlington,Elle y reçut les honneurs militaires.,37,moins de 50 caractères
+pythagore-et-thales,Comment appelle-t-on le plus long côté d'un triangle rectangle ?,L'hypoténuse,C'est le côté opposé à l'angle droit.,37,moins de 50 caractères
 records-temperature,"Quelle température atteint environ le noyau du Soleil, selon Techno-Science ?","13,6 millions de K","La surface, elle, n'est qu'à 5 780 K.",37,moins de 50 caractères
 regimes-alimentaires,Quelle bactérie fait fermenter le soja du nattō ?,Bacillus subtilis natto,Elle produit beaucoup de vitamine K2.,37,moins de 50 caractères
 reptiles-de-france,Quel autre nom régional porte la cistude d'Europe ?,Tortue de Brenne,On l'appelle aussi tortue des marais.,37,moins de 50 caractères
@@ -1797,6 +1832,7 @@ statues-celebres-du-monde,Au confluent de combien de rivières se dresse le Gran
 symetries-et-pavages,Quelle gravure d'Escher de 1937 est sa première œuvre à pavages ?,Metamorphosis I,Il la montra à son demi-frère Berend.,37,moins de 50 caractères
 systeme-lymphatique-et-immunite,Chez quels animaux l'immunité adaptative serait-elle apparue il y a environ 500 millions d'années ?,Les poissons cartilagineux,Elle n'existe que chez les vertébrés.,37,moins de 50 caractères
 telecommunications,Quels chercheurs conçoivent le protocole TCP en 1972-1973 ?,Bob Kahn et Vinton Cerf,TCP sera scindé en TCP et IP en 1975.,37,moins de 50 caractères
+telegraphe-chappe,Où Claude Chappe est-il enterré ?,Au cimetière du Père-Lachaise,Il repose auprès de son frère Ignace.,37,moins de 50 caractères
 telescopes-spatiaux,Quelle planète trouvée par Kepler fut la première de taille terrestre repérée dans une zone habitable ?,Kepler-186f,Elle tourne autour d'une naine rouge.,37,moins de 50 caractères
 telescopes-spatiaux,En quel matériau était fait le miroir du télescope Herschel ?,En carbure de silicium,"Il a été fabriqué en France, à Bazet.",37,moins de 50 caractères
 temperatures,À combien de degrés Fahrenheit équivaut un écart de 1 kelvin ?,"1,8 °F","Le zéro absolu vaut ainsi −459,67 °F.",37,moins de 50 caractères
@@ -1843,6 +1879,7 @@ batailles-napoleoniennes,"Quel fort valdôtain, tenu par 400 Hongrois, retarde l
 batailles-napoleoniennes,Combien de vaisseaux de ligne réunit la flotte franco-espagnole à Trafalgar ?,33,Les Britanniques n'en alignent que 27.,38,moins de 50 caractères
 big-bang,À quoi servait au départ l'antenne de Holmdel ?,À capter les signaux renvoyés par les satellites-ballons Echo,Il s'agissait d'un cornet de 6 mètres.,38,moins de 50 caractères
 biodiversite-reserves,Combien d'années après sa découverte la rhytine de Steller a-t-elle été exterminée ?,27 ans,Georg Steller l'avait décrite en 1741.,38,moins de 50 caractères
+bouliers-et-abaques,Quel savant français rapporta le boulier russe en France vers 1820 ?,Jean-Victor Poncelet,Il s'en servit surtout pour enseigner.,38,moins de 50 caractères
 campagnes-de-bonaparte,"Quelle république est proclamée à Rome en février 1798, après la campagne d'Italie ?",La République romaine,Elle est proclamée le 15 février 1798.,38,répète l'énoncé
 capetiens,Quel était le surnom de naissance de Philippe Auguste ?,Dieudonné,Ce surnom signifie « donné par Dieu ».,38,moins de 50 caractères
 carres-puissances-et-racines,Quelle décomposition en facteurs premiers a 1 729 ?,7 × 13 × 19,Ses trois facteurs avancent de 6 en 6.,38,moins de 50 caractères
@@ -1894,6 +1931,7 @@ deserts-amerique-australie,Quelle part du continent australien l'Outback couvre-
 deserts-amerique-australie,Quel parc de l'Outback est célèbre pour les dômes de grès en forme de ruche des Bungle Bungle ?,Purnululu,Il se trouve en Australie-Occidentale.,38,moins de 50 caractères
 dieux-grecs,Quelle Muse préside à l'histoire ?,Clio,Sa sœur Uranie préside à l'astronomie.,38,moins de 50 caractères
 dieux-romains-et-etrusques,Quelle institution française a pour emblème le profil casqué de Minerve ?,L'Institut de France,Le portrait est tourné vers la droite.,38,moins de 50 caractères
+dirigeables-et-aerostats,À partir de quelle altitude l'oxygène est-il obligatoire pour tous à bord d'une montgolfière ?,3 810 m,Le record d'altitude dépasse 21 000 m.,38,moins de 50 caractères
 donnees-unites-numeriques,Que signifie le sigle EC2 du service d'Amazon ?,Elastic Compute Cloud,Ce service loue des serveurs virtuels.,38,moins de 50 caractères
 echanges-ancien-nouveau-monde,"Quel nom donne-t-on un temps à la pomme de terre, en hommage à Parmentier ?",La parmentière,Parmentier entre à l'Institut en 1796.,38,moins de 50 caractères
 echanges-ancien-nouveau-monde,Comment appelle-t-on la dinde au Mexique ?,Guajolote,Ce mot vient du nahuatl « huexōlōtl ».,38,moins de 50 caractères
@@ -1967,6 +2005,8 @@ instruments-vent,"Quel empereur romain jouait d'une sorte de cornemuse, selon Su
 instruments-vent,Quel ancien instrument chinois en bambou est souvent cité comme ancêtre de l'harmonica ?,Le sheng,Son nom signifierait « voix sublime ».,38,moins de 50 caractères
 internet-et-le-web,"Quelle banque fut la première à offrir la banque en ligne à tous ses clients, en 1994 ?",La Stanford Federal Credit Union,Elle lança ce service en octobre 1994.,38,moins de 50 caractères
 inventions-antiquite-moyen-age,Combien de clous comptait un fer à cheval au XIVe siècle ?,Huit,Il pesait alors près d'une demi-livre.,38,moins de 50 caractères
+inventions-du-xxe-siecle,"Dans quelle ville est né Theodore Maiman, l'inventeur du premier laser ?",Los Angeles,Il était né en 1927 et mourut en 2007.,38,moins de 50 caractères
+inventions-du-xxe-siecle,Pour qui Earle Dickson inventa-t-il le pansement adhésif ?,"Pour sa femme, souvent blessée",Il travaillait chez Johnson & Johnson.,38,moins de 50 caractères
 jeanne-d-arc,"Que lui arriva-t-il à Jargeau, en juin 1429 ?",Une pierre fendit son casque,La ville tomba après un assaut direct.,38,moins de 50 caractères
 jeux-de-mots-palindromes,Qu'a de particulier le mot « arepo » du carré Sator ?,On ne le trouve nulle part ailleurs en latin,"En gaulois, il désignerait la charrue.",38,moins de 50 caractères
 jeux-olympiques-modernes,Quel était le nom de naissance de Pierre de Coubertin ?,Pierre de Frédy,Il est né à Paris le 1er janvier 1863.,38,moins de 50 caractères
@@ -1979,6 +2019,7 @@ lacs-sales,Combien de fois la superficie du Grand Lac Salé dépasse-t-elle cell
 lasers,Quelle est la capacité d'un disque Blu-ray simple couche ?,25 Go,Un disque double couche monte à 50 Go.,38,moins de 50 caractères
 lezards-cameleons,"Que perçoit l'œil pariétal, sur le dessus de la tête de certains lézards ?",Les variations de lumière et d'ombre,On le trouve surtout chez les iguanes.,38,moins de 50 caractères
 logique-arguments-et-sophismes,Quel sophisme justifie une pratique parce qu'elle existe depuis l'Antiquité ?,L'appel à la tradition,On parle aussi d'appel à l'ancienneté.,38,moins de 50 caractères
+logique-vrai-et-faux,Avec quoi étaient conçues les portes logiques de la machine analytique de Babbage ?,Des engrenages,Babbage imagina cette machine en 1837.,38,moins de 50 caractères
 lune-phases,Combien de temps met la Lune pour faire un tour complet de la Terre par rapport aux étoiles ?,"Environ 27,3 jours",Cette durée s'appelle le mois sidéral.,38,moins de 50 caractères
 maladies-medicaments,"Quelle part des Anglais la peste noire a-t-elle tuée, au moins ?",Un habitant sur cinq,Elle atteint le Portugal en 1348-1349.,38,moins de 50 caractères
 mammouths-megafaune,Quel angle d'ouverture de la gueule le smilodon pouvait-il dépasser ?,110°,Celle d'un lion s'ouvre à environ 65°.,38,moins de 50 caractères
@@ -2020,6 +2061,9 @@ noms-des-habitants,Quel gentilé désigne les habitants de la Nouvelle-Aquitaine
 oceans-mers,Quelle profondeur atteint environ la fosse des Mariannes ?,Environ 11 000 m,L'Everest y disparaîtrait entièrement.,38,moins de 50 caractères
 oiseaux-migrateurs,Quel âge record a atteint une barge rousse baguée dans le Norfolk ?,34 ans,Elle avait été baguée puis recapturée.,38,moins de 50 caractères
 oiseaux-migrateurs,Combien de plumes porte environ un colibri ?,Environ 1 000,Un cygne peut en avoir plus de 25 000.,38,moins de 50 caractères
+onomatopees,Comment s'appelle le cri de l'éléphant ?,Le barrissement,Le verbe correspondant est « barrir ».,38,moins de 50 caractères
+onomatopees,"Quel véhicule doit son nom au bruit de son moteur, dans plusieurs pays d'Asie ?",Le tuk-tuk,On appelle ainsi un rickshaw à moteur.,38,moins de 50 caractères
+onomatopees,Quel animal crie « vrak vrak » en turc ?,La grenouille,"Le canard turc, lui, fait « vak vak ».",38,moins de 50 caractères
 operas,De quel écrivain Bizet adapte-t-il la nouvelle Carmen ?,Prosper Mérimée,Le livret est signé Meilhac et Halévy.,38,moins de 50 caractères
 or-ruees-vers-l-or,"Dès quand sépare-t-on l'argent du plomb, d'après les scories d'Asie Mineure et des îles égéennes ?",Dès le IVe millénaire av. J.-C.,L'argent est déjà cité dans la Genèse.,38,moins de 50 caractères
 or-ruees-vers-l-or,Quelle mine suédoise fournissait environ les deux tiers du cuivre européen au XVIIe siècle ?,La Grande Montagne de cuivre de Falun,Elle a fonctionné du Xe siècle à 1992.,38,moins de 50 caractères
@@ -2068,6 +2112,8 @@ prenoms-noms-de-famille,"Combien de bébés sont nés en France en 2025, selon l
 prenoms-noms-de-famille,Combien de filles ont reçu le prénom Marie en 2025 ?,510,C'est son plus bas niveau depuis 1946.,38,moins de 50 caractères
 production-electricite,Quelle est la hauteur du barrage des Trois-Gorges ?,185 m,Sa retenue s'étire sur environ 600 km.,38,moins de 50 caractères
 production-electricite,Combien de réacteurs nucléaires étaient en service en France en août 2024 ?,56,Ils étaient répartis sur 18 centrales.,38,moins de 50 caractères
+pythagore-et-thales,Quel président des États-Unis a imaginé une démonstration du théorème de Pythagore ?,James Garfield,Il fut le vingtième président du pays.,38,moins de 50 caractères
+pythagore-et-thales,Sur quels monuments trouve-t-on les plus anciennes traces connues de triplets pythagoriciens ?,Des mégalithes de Grande-Bretagne,Ils remontent au XXVe siècle av. J.-C.,38,moins de 50 caractères
 racines-grecques,Quel mot grec signifiant « nombre » a donné « arithmétique » ?,Arithmos,Il se cache aussi dans « logarithme ».,38,moins de 50 caractères
 records-des-oiseaux,Combien de femelles un mâle d'autruche réunit-il le plus souvent dans son harem ?,De 3 à 5,Un nid compte souvent jusqu'à 30 œufs.,38,moins de 50 caractères
 records-spatiaux,"Pourquoi la charge Polyus, lancée par Energia en 1987, n'a-t-elle pas atteint l'orbite ?",Une erreur logicielle de son étage de propulsion,Cette charge pesait environ 80 tonnes.,38,moins de 50 caractères
@@ -2158,6 +2204,7 @@ barrages-et-lacs-artificiels,Combien de villes le réservoir des Trois-Gorges a-
 biodiversite-reserves,Quelles catégories de la liste rouge réunit-on sous le mot « menacées » ?,"En danger critique, en danger et vulnérable","Leurs sigles anglais sont CR, EN et VU.",39,moins de 50 caractères
 biodiversite-reserves,Entre quelles années environ 90 chevaux de Przewalski nés en captivité ont-ils été relâchés en Mongolie ?,Entre 1992 et 2004,On en compte aujourd'hui environ 1 400.,39,moins de 50 caractères
 bois-papier,Quel maître japonais a inventé le pliage au papier mouillé ?,Akira Yoshizawa,On lui attribue plus de 50 000 modèles.,39,moins de 50 caractères
+bouliers-et-abaques,Comment sont numérotées les réglettes des bâtons de Napier décrits par Vikidia ?,De 0 à 9,"Le plateau, lui, est numéroté de 1 à 9.",39,moins de 50 caractères
 bretagne-et-regions-de-l-ouest,Quel massif de collines fait partie du parc naturel régional Normandie-Maine ?,Les Alpes mancelles,"Le parc mêle landes, forêts et bocages.",39,moins de 50 caractères
 cactus-plantes-desert,Quelle hauteur atteint la hampe florale de l'agave d'Amérique ?,Environ 8 à 9 m,"Ramifiée, elle porte des fleurs jaunes.",39,moins de 50 caractères
 calcul-litteral,Que vaut (3x + 1)(2x − 3) pour x = −1 ?,10,(−3 + 1) × (−2 − 3) = (−2) × (−5) = 10.,39,moins de 50 caractères
@@ -2205,6 +2252,7 @@ crane-os-tete,Quel osselet a son manche fixé à la membrane du tympan ?,Le mart
 crane-os-tete,Quel tissu soutient la partie basse du nez ?,Du cartilage,"Le haut du nez, lui, repose sur des os.",39,moins de 50 caractères
 crocodiles-alligators-et-caimans,Combien d'œufs pond une femelle de crocodilien ?,De 10 à 50,L'incubation dure de deux à trois mois.,39,moins de 50 caractères
 crocodiles-alligators-et-caimans,Quelle température corporelle les crocodiliens maintiennent-ils le plus souvent ?,De 30 à 33 °C,Leur plage habituelle va de 25 à 35 °C.,39,moins de 50 caractères
+croissance-exponentielle,Combien de grains au total la légende de l'échiquier réclame-t-elle ?,18 446 744 073 709 551 615,"Ce nombre vaut 2 puissance 64, moins 1.",39,moins de 50 caractères
 cuisines-asie,De quel plat portugais dérive le nom du vindaloo ?,Du porc au vin et à l'ail,Il s'agit de la carne de vinha d'alhos.,39,moins de 50 caractères
 danse-ballets,Quelle nationalité Rudolf Noureev obtient-il en 1982 ?,Autrichienne,Il était resté apatride de 1961 à 1982.,39,moins de 50 caractères
 danse-ballets,Comment Pina Bausch renomme-t-elle en 1973 le ballet de Wuppertal ?,Tanztheater Wuppertal,Elle meurt à Wuppertal le 30 juin 2009.,39,moins de 50 caractères
@@ -2292,6 +2340,8 @@ jeux-olympiques-antiques,Au nom de qui Hérode Atticus dédia-t-il sa grande fon
 jeux-olympiques-antiques,Quelle règle naquit après l'affaire de Kallipateira ?,Les entraîneurs durent être nus,Elle avait elle-même entraîné son fils.,39,moins de 50 caractères
 josephine-marie-louise,Combien de cardinaux refusent d'assister au mariage religieux de Napoléon et Marie-Louise ?,Treize,Le cardinal Fesch célèbre la cérémonie.,39,moins de 50 caractères
 josephine-marie-louise,Combien de temps la cour séjourne-t-elle chaque automne à Fontainebleau ?,Six semaines à deux mois,On y chasse en septembre ou en octobre.,39,moins de 50 caractères
+lacs-du-grand-nord,Quel rang occupe le Saimaa parmi les lacs naturels d'eau douce d'Europe ?,Le quatrième,Il couvre à lui seul plus de 4 400 km².,39,moins de 50 caractères
+lacs-du-grand-nord,"Quel produit toxique la mine Giant, au bord du Grand lac des Esclaves, a-t-elle laissé sous terre ?",Du trioxyde d'arsenic,Environ 237 000 tonnes y sont stockées.,39,moins de 50 caractères
 langues-anciennes-et-disparues,Comment s'appelle l'école de l'île de Man où l'on enseigne uniquement en mannois ?,La Bunscoill Ghaelgagh,Elle accueille des enfants du primaire.,39,moins de 50 caractères
 langues-locuteurs,"Quelle encyclopédie a été la première écrite dans une langue construite, en 2001 ?",La Wikipédia en espéranto,Son nom en espéranto est « Vikipedio ».,39,moins de 50 caractères
 langues-regionales-de-france,Combien de locuteurs le breton comptait-il selon l'institut TMO Région ?,172 000,On en estimait environ 246 000 en 1999.,39,moins de 50 caractères
@@ -2359,6 +2409,8 @@ nuages-et-previsions-meteo,Comment appelle-t-on la formation ou le renforcement 
 oceans-arctique-et-austral,Jusqu'à quelle profondeur descend le bord du plateau continental antarctique ?,Jusqu'à environ 800 m,La moyenne mondiale n'est que de 133 m.,39,moins de 50 caractères
 oiseaux-de-nos-jardins,Combien pèse un rouge-gorge adulte ?,De 16 à 22 grammes,Il est un peu plus petit qu'un moineau.,39,moins de 50 caractères
 ondes-electromagnetiques,"Qu'est-il arrivé à Clarence Dally, assistant d'Edison exposé huit ans aux rayons X ?",Il dut être amputé des deux bras,"Il meurt d'un cancer en 1904, à 39 ans.",39,moins de 50 caractères
+onomatopees,"Quel oiseau « trompette », comme l'aigle et le cygne ?",La grue,La grue peut aussi glapir ou craqueter.,39,moins de 50 caractères
+onomatopees,"En coréen, quel animal fait « meong meong » ?",Le chien,"En japonais, le chien fait « wan wan ».",39,moins de 50 caractères
 operas,Dans quel village Verdi est-il né en 1813 ?,Le Roncole,Il étudie ensuite la musique à Busseto.,39,moins de 50 caractères
 oracles-sanctuaires-et-religion-grecque,Quels Grecs du Péloponnèse ont gardé la religion antique jusqu'à la fin du IXe siècle ?,Les Maniotes,Ils vivaient dans la péninsule du Mani.,39,moins de 50 caractères
 organes,Quelle est la plus grosse artère du corps ?,L'aorte,Elle part du ventricule gauche du cœur.,39,moins de 50 caractères
@@ -2414,6 +2466,7 @@ prix-nobel-physique,Quel physicien est le seul à avoir reçu deux fois le prix 
 probabilites-logique,"Chez Pascal, deux joueurs misent 32 pistoles chacun. Combien reçoit celui qui mène 1 manche à 0 si l'on arrête ?",44 pistoles,L'autre joueur repart avec 20 pistoles.,39,moins de 50 caractères
 produits-du-terroir,D'où viendrait le nom « calisson » ?,"Du provençal « calissoun », le petit calice",Le mot ferait allusion à l'eucharistie.,39,moins de 50 caractères
 proteines-graisses,Dans quel pays la première pyramide alimentaire est-elle née ?,La Suède,Elle a été présentée au public en 1974.,39,moins de 50 caractères
+pythagore-et-thales,"Dans un triangle ABC, (DE) est parallèle à (BC), avec AD = 4, AB = 10 et AE = 6. Combien vaut AC ?",15,"AE/AC = AD/AB = 0,4, donc AC = 6 ÷ 0,4.",39,moins de 50 caractères
 racines-grecques,"Quel préfixe grec signifie « à travers », comme dans « diamètre » ?",Dia-,On le retrouve aussi dans « diagonal ».,39,moins de 50 caractères
 racines-grecques,"Quel préfixe grec signifie « avec », comme dans « synchroniser » ?",Syn-,On le retrouve aussi dans « syndrome ».,39,moins de 50 caractères
 radio-television,"Quelles chaînes ont inauguré la TNT en haute définition, en 2008 ?","TF1, France 2, M6 et Arte",La TNT HD a démarré le 30 octobre 2008.,39,moins de 50 caractères
@@ -2423,6 +2476,7 @@ records-temperature,Pourquoi la nébuleuse du Boomerang est-elle si froide ?,Son
 regimes-alimentaires,"Qui a proposé en 1944 le mot « vegan », en retirant le milieu du mot « vegetarian » ?",Donald Watson,Il venait de cofonder la Vegan Society.,39,moins de 50 caractères
 regions-centre-auvergne-rhone-alpes,Comment s'appelait la ville romaine bâtie à l'emplacement de Clermont-Ferrand ?,Augustonemetum,Elle prendra ensuite le nom d'Arvernis.,39,moins de 50 caractères
 regions-du-sud,Combien de Catalans du Nord vivent en Occitanie ?,Environ 450 000,L'Occitanie borde l'Espagne et Andorre.,39,moins de 50 caractères
+rendu-de-monnaie,"Trois croissants à 1,25 € et deux baguettes à 2,40 € : combien coûte l'ensemble ?","8,55 €","3 × 1,25 = 3,75 € et 2 × 2,40 = 4,80 €.",39,moins de 50 caractères
 reptiles-de-france,Depuis quel arrêté toutes les vipères de France hexagonale sont-elles protégées ?,Celui du 8 janvier 2021,Leurs habitats sont protégés eux aussi.,39,moins de 50 caractères
 reptiles-de-france,"Qu'a l'orvet, contrairement aux serpents, pour fermer les yeux ?",Des paupières mobiles,Son tympan est caché sous les écailles.,39,moins de 50 caractères
 reptiles-volants-marins,Dans quel État américain Marsh a-t-il trouvé les premiers Pteranodon ?,Le Kansas,Ils venaient de la craie de Smoky Hill.,39,moins de 50 caractères
@@ -2446,6 +2500,7 @@ sculpture,Quel sculpteur américain est célèbre pour ses mobiles et ses stabil
 sculpture,De quoi a-t-on accusé Rodin à propos de L'Âge d'airain ?,D'avoir moulé la statue sur un modèle vivant,Ce scandale l'a pourtant rendu célèbre.,39,moins de 50 caractères
 sculpture-antique,Où les bronzes de Riace ont-ils été retrouvés ?,"Dans la mer, au large du sud de l'Italie",On les date d'environ 460-450 av. J.-C.,39,moins de 50 caractères
 second-empire-haussmann,Quel site gaulois Napoléon III fait-il fouiller à partir de 1861 ?,Alésia,Il publie ensuite une « Vie de César ».,39,moins de 50 caractères
+securite-informatique,"Sur quel ordinateur fonctionnait Ultimate Virus Killer, antivirus de référence de la fin des années 1980 ?",L'Atari ST,Sa dernière version est sortie en 2004.,39,moins de 50 caractères
 serpents-du-monde,De quoi se nourrit la couleuvre de Montpellier ?,"De petits mammifères, d'oisillons et de lézards",Elle vit dans la garrigue et le maquis.,39,moins de 50 caractères
 soleil,Dans quel pays trouve-t-on la plus ancienne observation de taches solaires confirmée ?,La Chine,Elle remonte à l'an 28 avant notre ère.,39,moins de 50 caractères
 soleil,Quels satellites le rover Perseverance a-t-il filmés passant devant le Soleil ?,Phobos et Deimos,Ce sont les deux petites lunes de Mars.,39,moins de 50 caractères
@@ -2542,6 +2597,7 @@ batailles-napoleoniennes,Quel nom portent les lignes fortifiées de Wellington q
 biais-cognitifs,Quel naturaliste écrivait en 1871 que l'ignorance donne plus souvent de l'assurance que le savoir ?,Charles Darwin,Elle figure dans « The Descent of Man ».,40,moins de 50 caractères
 big-bang,"Quel événement a rendu l'Univers transparent, 380 000 ans après le Big Bang ?",L'union des électrons et des noyaux en atomes,On appelle cette étape la recombinaison.,40,moins de 50 caractères
 biodiversite-reserves,Combien pesait environ un dodo ?,Environ 23 kg,Le dernier dodo connu a été tué en 1681.,40,moins de 50 caractères
+bouliers-et-abaques,"Quelle épreuve la calculatrice électrique a-t-elle gagnée face au soroban, à Tokyo en 1946 ?",La multiplication,Le soroban l'emporta par 4 épreuves à 1.,40,moins de 50 caractères
 bretagne-et-regions-de-l-ouest,"Que signifie « Gwenn ha du », le nom breton du drapeau de la Bretagne ?",Blanc et noir,"En gallo, on l'appelle « Bllan e Nair ».",40,moins de 50 caractères
 bretagne-et-regions-de-l-ouest,"Quelle pâtisserie bretonne, très riche en beurre, est faite de couches de pâte feuilletée ?",Le kouign-amann,"Le far breton, lui, ressemble à un flan.",40,moins de 50 caractères
 cactus-plantes-desert,Quelle famille de plantes succulentes ne pousse qu'à Madagascar ?,Les Didiéréacées,Elle ne compte qu'une dizaine d'espèces.,40,moins de 50 caractères
@@ -2601,6 +2657,7 @@ deserts-monde,Quelle est la plus grande tribu bédouine ?,Les Aniza,Elle compter
 dieux-grecs,Quel roi de Corinthe fut condamné à rouler éternellement une pierre ?,Sisyphe,Il avait trompé la mort à deux reprises.,40,moins de 50 caractères
 digestion,Quelles sont les trois régions de l'estomac ?,"Le fundus, le corps et l'antre","Le cardia est en haut, le pylore en bas.",40,moins de 50 caractères
 digestion,Qu'est-ce qui broie les aliments dans l'estomac des crustacés ?,Un moulin gastrique,Ses pièces sont durcies par du calcaire.,40,moins de 50 caractères
+dirigeables-et-aerostats,À quels moments décolle-t-on le plus souvent en montgolfière ?,À l'aube ou deux à trois heures avant le coucher du soleil,Les vents sont alors en général faibles.,40,moins de 50 caractères
 douleur-chaleur-froid-piment,Quels ions entrent dans le neurone quand le récepteur TRPV1 s'ouvre ?,Le calcium et le sodium,Leur entrée déclenche le signal nerveux.,40,moins de 50 caractères
 drapeaux-asie-amerique,De quel drapeau George Stanley s'est-il inspiré pour proposer l'unifolié ?,Celui du Collège militaire royal de Kingston,Il y était doyen de la faculté des arts.,40,moins de 50 caractères
 drapeaux-asie-amerique,Quelle est la proportion officielle du drapeau des États-Unis ?,10:19,Le dessin actuel est le 27e depuis 1777.,40,moins de 50 caractères
@@ -2708,12 +2765,14 @@ jeux-video,Combien de formes de pièces différentes compte Tetris ?,7,Chaque pi
 lacs-d-afrique,Combien de temps l'eau séjourne-t-elle en moyenne dans le lac Victoria ?,Environ 24 ans,Le lac contient environ 2 750 km³ d'eau.,40,moins de 50 caractères
 lacs-de-cratere,Quelle profondeur maximale atteint le lac Pavin ?,92 m,C'est le lac le plus profond d'Auvergne.,40,moins de 50 caractères
 lacs-de-france,Quand a commencé la mise en eau du lac de Serre-Ponçon ?,En novembre 1959,Le remplissage s'est achevé en mai 1961.,40,moins de 50 caractères
+lacs-du-grand-nord,Comment un relevé de 1944-1945 a-t-il décrit le Grand lac de l'Ours ?,Comme un « désert biologique »,La pêche commerciale y fut alors fermée.,40,moins de 50 caractères
 lacs-europe,Quelle part de la surface du Léman appartient à la Suisse ?,Environ 60 %,Les quelque 40 % restants sont français.,40,moins de 50 caractères
 langues-anciennes-et-disparues,Avec quel alphabet sont écrites les premières inscriptions gauloises ?,L'alphabet grec de Marseille,Elles remontent au IIIe siècle av. J.-C.,40,moins de 50 caractères
 langues-des-signes,Quel écrivain répondit en 1850 par une lettre à une invitation au banquet des sourds-muets ?,Victor Hugo,L'invitation venait de Pierre Pélissier.,40,moins de 50 caractères
 laves-eruptions,"Combien de jours le trafic aérien a-t-il été interdit lors de l'éruption de l'Eyjafjallajökull, en 2010 ?",5,Le panache de cendres est monté à 10 km.,40,moins de 50 caractères
 lentilles-optique,À qui Galilée présenta-t-il sa lunette le 25 août 1609 ?,Aux autorités de Venise,Il l'avait construite durant l'été 1609.,40,moins de 50 caractères
 lezards-cameleons,Comment s'appellent les minuscules extrémités en triangle qui terminent chaque soie du gecko ?,Les spatules,Chaque soie en porte environ un millier.,40,moins de 50 caractères
+logique-vrai-et-faux,Quel symbole note souvent le OU dans les formules d'électronique ?,+,"Le ET se note, lui, avec un point : a·b.",40,moins de 50 caractères
 lois-newton,Quel instrument d'optique Newton a-t-il construit le premier ?,Le télescope à réflexion,Il fabrique le premier à la fin de 1668.,40,moins de 50 caractères
 lune-phases,Comment appelle-t-on le point de l'orbite où la Lune est le plus loin de la Terre ?,L'apogée,La Lune s'y trouve à environ 405 500 km.,40,moins de 50 caractères
 lunes-jupiter,Que signifie le nom de la mission européenne JUICE ?,Explorateur des lunes glacées de Jupiter,En anglais : JUpiter ICy moons Explorer.,40,moins de 50 caractères
@@ -2729,6 +2788,7 @@ mars,Quel astronome a scruté Mars en 1909 avec la grande lunette de Meudon sans
 masques-afrique-oceanie,"Quel sculpteur londonien, ami de Picasso, possédait une tête de reliquaire fang ?",Jacob Epstein,Il était proche du mouvement vorticiste.,40,moins de 50 caractères
 massifs-montagneux-de-france,Quelle part du massif des Vosges est couverte de forêts ?,Environ 60 %,Le massif s'étend sur sept départements.,40,moins de 50 caractères
 materiaux-composites,Quelle prothèse en composite permet à des athlètes amputés de courir aussi vite que des valides ?,Un pied artificiel en carbone,Ces lames remplacent le bas de la jambe.,40,moins de 50 caractères
+mathematiciens-asie-inde,Quel emploi Seki occupait-il auprès de la famille Tokugawa ?,Fonctionnaire chargé des comptes,Il travaillait dans le domaine de Kōshū.,40,moins de 50 caractères
 mathematiciens-de-l-antiquite,Pour quel anniversaire d'al-Khwârizmî l'URSS a-t-elle émis un timbre à son effigie ?,Son 1 200e anniversaire,Le portrait de ce timbre est imaginaire.,40,moins de 50 caractères
 meduses-coraux,Combien d'espèces compte environ l'embranchement des cnidaires ?,Plus de 11 000,Ce sont presque tous des animaux marins.,40,moins de 50 caractères
 megalithes-neolithique,D'où viennent les « pierres bleues » de Stonehenge ?,"Des collines de Preseli, au pays de Galles",Elles ont parcouru environ 230 à 240 km.,40,moins de 50 caractères
@@ -2778,6 +2838,9 @@ os-articulations,Comment appelle-t-on la fracture d'un os déjà affaibli par un
 os-articulations,En dessous de quel score de densité osseuse parle-t-on d'ostéoporose ?,"-2,5","Entre -1 et -2,5, on parle d'ostéopénie.",40,moins de 50 caractères
 pains-cereales-riz,Combien de grammes de pain un Français mangeait-il environ par jour en 1900 ?,Environ 900 g,Il n'en mangeait plus que 153 g en 2000.,40,moins de 50 caractères
 palmiers-bambous,Combien d'espèces compte le genre Cocos ?,"Une seule, le cocotier",Le cocotier a été décrit par Carl Linné.,40,moins de 50 caractères
+paradoxes-probabilites,"Si les naissances sont inégalement réparties dans l'année, la chance d'un anniversaire commun…",Augmente,"Dans la réalité, cet effet reste faible.",40,moins de 50 caractères
+paradoxes-probabilites,"Selon Monty Hall lui-même, de quoi dépendait le déroulement réel de son jeu ?",De son humeur,Il l'expliqua au New York Times en 1991.,40,moins de 50 caractères
+paradoxes-probabilites,Quelle croyance sur les voyages en avion relève de l'erreur du joueur ?,"Qu'à force de voler, on se rapproche d'un accident",Chaque vol est indépendant du précédent.,40,moins de 50 caractères
 peintres-impressionnistes,Quel fils de Renoir devient un célèbre cinéaste ?,Jean Renoir,Renoir et Aline Charigot ont trois fils.,40,moins de 50 caractères
 peintres-impressionnistes,Quelle montagne provençale Cézanne a-t-il peinte en série ?,La montagne Sainte-Victoire,Il en fait lui-même l'ascension en 1895.,40,moins de 50 caractères
 pharaons-reines,Quel petit-fils de Cléopâtre VII a joué un rôle dans l'Empire romain ?,Ptolémée de Maurétanie,Il était le fils de Cléopâtre Séléné II.,40,moins de 50 caractères
@@ -3100,6 +3163,7 @@ instruments-vent,Dans quel cimetière parisien Adolphe Sax est-il enterré ?,Le 
 instruments-vent,Quel opéra de Meyerbeer fait entendre le premier un solo de clarinette basse ?,Les Huguenots,Ce long solo se trouve au cinquième acte.,41,moins de 50 caractères
 internet-et-le-web,Quel service japonais lancé en 1999 marque la naissance de l'Internet mobile ?,i-Mode,Il a été créé par l'opérateur NTT DoCoMo.,41,moins de 50 caractères
 inventions-antiquite-moyen-age,"Quel peuple a introduit les éperons au XIe siècle, selon Wikipédia ?",Les Normands,La selle à arçon apparaît au même siècle.,41,moins de 50 caractères
+inventions-du-xxe-siecle,Qu'a inventé John A. Borden en 1932 ?,Le dévidoir de ruban adhésif à lame,Le ruban Scotch existait depuis deux ans.,41,moins de 50 caractères
 isolation-thermique,Qu'est-ce qui isole vraiment dans un double vitrage ?,La lame d'air ou de gaz entre les vitres,"Le verre seul isole mal, même très épais.",41,moins de 50 caractères
 jeux-de-mots-palindromes,De quel mot anglais le prénom « Enola » est-il l'anacyclique ?,Alone,"Lu à l'envers, il signifie donc « seul ».",41,moins de 50 caractères
 jeux-olympiques-antiques,"Quel surnom portait le boxeur Diagoras de Rhodes, qui refusait d'esquiver les coups ?",« Le combattant honnête »,"Pindare lui prêtait une taille de 2,20 m.",41,moins de 50 caractères
@@ -3124,6 +3188,8 @@ libellules-criquets,Combien d'espèces d'orthoptères compte-t-on environ dans l
 lichens-mousses-et-moisissures,Que suggère l'analyse du tartre dentaire de Néandertaliens ?,Qu'ils utilisaient déjà le Penicillium,Cette trace remonte à plus de 40 000 ans.,41,moins de 50 caractères
 logique-arguments-et-sophismes,"Quel ouvrage de Francis Bacon, paru en 1620, voulait remplacer l'Organon ?",Le Novum Organum,Son titre signifie « nouvel instrument ».,41,moins de 50 caractères
 logique-arguments-et-sophismes,Combien d'arguments contenait l'ouvrage attribué à Zénon que connaissait Proclus ?,Quarante,Proclus vivait au Ve siècle de notre ère.,41,moins de 50 caractères
+logique-vrai-et-faux,Quel diplôme universitaire George Boole avait-il en devenant professeur à Cork ?,Aucun,Il était presque entièrement autodidacte.,41,moins de 50 caractères
+logique-vrai-et-faux,Quel logicien américain proposa lui aussi les tables de vérité en 1921 ?,Emil Post,Il le fit indépendamment de Wittgenstein.,41,moins de 50 caractères
 louis-xv-louis-xvi,Quelle infante Louis XV dut-il épouser avant que les fiançailles ne soient rompues ?,Une infante d'Espagne,La jeune promise fut renvoyée en Espagne.,41,moins de 50 caractères
 louis-xv-louis-xvi,Comment a-t-on surnommé le discours de 1766 où Louis XV rappela que la souveraineté résidait en lui seul ?,La « flagellation »,Le roi s'adressait au parlement de Paris.,41,moins de 50 caractères
 lunes-jupiter,Quelle lune galiléenne échappe à la résonance de Laplace ?,Callisto,Elle est aussi la moins dense des quatre.,41,moins de 50 caractères
@@ -3185,6 +3251,7 @@ oiseaux-de-nos-jardins,Combien de temps une hirondelle rustique peut-elle voler 
 ondes-electromagnetiques,Quelle part des foyers américains possédait un four à micro-ondes en 1997 ?,90 %,Ils n'étaient encore qu'un quart en 1986.,41,moins de 50 caractères
 ondes-radio,"En quelle année Heinrich Hertz meurt-il, à Bonn ?",1894,Il meurt d'un cancer le 1er janvier 1894.,41,moins de 50 caractères
 ondes-radio,Près de quelle ville italienne Guglielmo Marconi est-il né en 1874 ?,Bologne,"Sa mère, Annie Jameson, était irlandaise.",41,moins de 50 caractères
+onomatopees,Comment s'appelle le cri du chameau ?,Le blatèrement,"Le chameau blatère, tout comme le bélier.",41,moins de 50 caractères
 opera-italien,"Comment la première de « Norma », le 26 décembre 1831, fut-elle accueillie ?",Par un fiasco,L'opéra connut ensuite un immense succès.,41,moins de 50 caractères
 operas,Quelle est la voix d'homme la plus répandue ?,Baryton,Elle se situe entre le ténor et la basse.,41,moins de 50 caractères
 or-ruees-vers-l-or,Quel slogan lancèrent les chercheurs d'or du Colorado en 1859 ?,« Pikes Peak or Bust! »,La ville de Denver est née de cette ruée.,41,moins de 50 caractères
@@ -3244,6 +3311,10 @@ priorites-de-calcul,"Combien obtient-on pour 10 ÷ 5 ÷ 2 si l'on calcule, à to
 prix-nobel-chimie,"Dans quelle université enseigne Richard Robson, prix Nobel de chimie 2025 ?",L'université de Melbourne,Ce Britannique est né en 1937 à Glusburn.,41,moins de 50 caractères
 produits-du-terroir,Quand a lieu la fête du piment d'Espelette ?,Le dernier week-end d'octobre,La première fête a été organisée en 1967.,41,moins de 50 caractères
 pulsars-quasars,"Quel a été le premier pulsar milliseconde découvert, en 1982 ?",PSR B1937+21,Il tourne environ 38 500 fois par minute.,41,moins de 50 caractères
+pythagore-et-thales,Quel est le plus petit triplet visible sur la tablette Plimpton 322 ?,"45, 60 et 75",C'est le triangle 3-4-5 multiplié par 15.,41,moins de 50 caractères
+pythagore-et-thales,Quel numéro porte la proposition des « Éléments » d'Euclide qui énonce le théorème de Pythagore ?,47,La proposition 48 en donne la réciproque.,41,moins de 50 caractères
+pythagore-et-thales,"Dans un triangle ABC, (DE) est parallèle à (BC), avec AD = 3, AB = 9 et BC = 12. Combien vaut DE ?",4,"AD/AB = 1/3, donc DE vaut le tiers de BC.",41,moins de 50 caractères
+pythagore-et-thales,Quelle tablette babylonienne contient un exercice sur un trapèze qui suppose le théorème de Thalès ?,MLC 1950,Elle date d'environ 1900 à 1600 av. J.-C.,41,moins de 50 caractères
 racines-grecques,"Quel préfixe grec signifie « milieu », comme dans « mésosphère » ?",Méso-,On le retrouve aussi dans « mésozoïque ».,41,moins de 50 caractères
 racines-grecques,"Quel instrument grec, une sorte de flûte, se cache dans le mot « hydraulique » ?",L'aulos,"La racine aul- signifie « flûte, tuyau ».",41,moins de 50 caractères
 ragnarok,"Dans quel comics le loup Fenris de Marvel apparaît-il pour la première fois, en 1965 ?",Journey into Mystery,Il a été créé par Stan Lee et Jack Kirby.,41,moins de 50 caractères
@@ -3255,6 +3326,7 @@ recyclage-nature,Qui signe le décret qui crée un parc national français ?,Le 
 recyclage-nature,Combien de couples de cigognes blanches restait-il en Alsace dans les années 1970 ?,Neuf,On y en compte aujourd'hui plus de 1 500.,41,moins de 50 caractères
 regions-france,Quelle commune normande compte le plus d'habitants ?,Le Havre,Le chef-lieu régional est pourtant Rouen.,41,moins de 50 caractères
 regions-france,Combien de régions d'outre-mer la France compte-t-elle ?,Cinq,Mayotte est devenue la cinquième en 2011.,41,moins de 50 caractères
+rendu-de-monnaie,"Pour un achat de 8,55 €, combien rend-on sur un billet de 10 € ?","1,45 €","On peut rendre 1 €, 20, 20 et 5 centimes.",41,moins de 50 caractères
 reptiles-de-france,Combien de petits une vipère de France met-elle au monde en moyenne ?,6 à 8,La vipère aspic peut en avoir jusqu'à 22.,41,moins de 50 caractères
 reptiles-de-france,Que devient la queue d'un orvet qui l'a perdue ?,Elle repousse en un court moignon,Le moignon mesure en général de 1 à 3 cm.,41,moins de 50 caractères
 reptiles-volants-marins,Quelle hauteur à l'épaule prête-t-on à Quetzalcoatlus ?,De 2 à 3 m,Sa tête pouvait se dresser à plus de 4 m.,41,moins de 50 caractères
@@ -3548,6 +3620,7 @@ heros-grecs,À qui Ulysse fait-il le long récit de ses aventures ?,Aux Phéacie
 heros-grecs,Lequel de ces épisodes l'Iliade ne raconte-t-elle pas ?,Le cheval de Troie,Le poème s'arrête avant la chute de Troie.,42,moins de 50 caractères
 heros-grecs,Pour qui Héraclès devait-il rapporter la ceinture de la reine des Amazones ?,"Admète, fille d'Eurysthée",Cette ceinture avait été offerte par Arès.,42,moins de 50 caractères
 hieroglyphes-et-ecriture-egyptienne,Quel officier du génie découvre la pierre de Rosette ?,Pierre-François Bouchard,Il l'extrait d'un vieux mur en démolition.,42,moins de 50 caractères
+histoire-de-la-langue,D'où viendrait le surnom de Hugues Capet ?,De la chape qu'il portait,"Élu à Senlis, il est sacré à Noyon en 987.",42,moins de 50 caractères
 histoire-des-ordinateurs,Combien pesait l'ENIAC ?,30 tonnes,Il mesurait 6 m de large sur 12 m de long.,42,moins de 50 caractères
 histoire-des-ordinateurs,Quel jeu de 1980 est présenté comme le premier jeu d'aventure à images ?,Mystery House,Il a été créé par Roberta et Ken Williams.,42,moins de 50 caractères
 hubble-expansion,Dans quel État américain Milton Humason est-il né en 1891 ?,Le Minnesota,"Il vit le jour à Dodge Center, un 19 août.",42,moins de 50 caractères
@@ -3573,6 +3646,8 @@ instruments-musique,"Quel chef d'orchestre introduit la direction « par cœur �
 internet-et-le-web,Pour combien la cafetière de la première webcam a-t-elle été vendue aux enchères en 2001 ?,3 350 livres sterling,La webcam a cessé d'émettre la même année.,42,moins de 50 caractères
 internet-et-le-web,Quel organisme Mozilla et Opera ont-ils fondé en 2004 pour faire avancer les standards du Web ?,Le WHATWG,Ses travaux étaient ensuite soumis au W3C.,42,moins de 50 caractères
 internet-et-le-web,En quelle année Tim Berners-Lee a-t-il été fait chevalier ?,2004,Il a aussi reçu l'ordre du Mérite en 2007.,42,moins de 50 caractères
+inventions-du-xxe-siecle,"Quelle invention de 1926 coûtait 12,40 dollars, contre 1 dollar pour le modèle manuel ?",Le grille-pain à éjection automatique,Il était vendu sous la marque Toastmaster.,42,moins de 50 caractères
+inventions-du-xxe-siecle,Quel objet de sport René Lacoste inventa-t-il en 1963 ?,Une raquette de tennis en métal,Wilson la distribua sous le nom de T-2000.,42,moins de 50 caractères
 inventions-francaises,Près de quelle ville bretonne le Minitel a-t-il été mis au point ?,Rennes,Les travaux avaient lieu à Cesson-Sévigné.,42,moins de 50 caractères
 jeanne-d-arc,Quelle langue Bertrand Du Guesclin parlait-il depuis l'enfance ?,Le gallo,"Comme le français, c'est une langue d'oïl.",42,moins de 50 caractères
 jeux-de-mots-palindromes,"Comment appelle-t-on, pour rire, une personne qui aime les calembours ?",Un calembourgeois,Leur groupe forme la « calembourgeoisie ».,42,moins de 50 caractères
@@ -3591,6 +3666,7 @@ lanceurs-europeens,Combien de propulseurs d'appoint emporte la version Ariane 64
 langage-des-fleurs,Que signifie une tulipe noire dans le langage des fleurs ?,Une souffrance d'amour intense,"Rouge, la tulipe exprime un amour éternel.",42,moins de 50 caractères
 libellules-criquets,De quel mot latin vient le nom « libellule » ?,"Libella, le niveau",Ce nom évoquerait son vol bien horizontal.,42,moins de 50 caractères
 lichens-mousses-et-moisissures,Quelle dose de rayonnement Deinococcus radiodurans supporte-t-il presque sans pertes ?,5 000 Gy,Une dose de 5 Gy peut tuer un être humain.,42,moins de 50 caractères
+logique-vrai-et-faux,De quels mots anglais vient le nom « transistor » ?,Transfer resistor,Cela signifie « résistance de transfert ».,42,moins de 50 caractères
 lunes-jupiter,Que forme autour de Jupiter la matière éjectée par les volcans d'Io ?,Un tore de particules,Il est fait d'ions de soufre et d'oxygène.,42,moins de 50 caractères
 lunes-systeme-solaire,"Quelle sonde a découvert Protée, lune de Neptune, en 1989 ?",Voyager 2,Protée est un peu plus grande que Néréide.,42,moins de 50 caractères
 lunes-systeme-solaire,"Que cherchaient les astronomes quand ils ont découvert Kerberos, en 2011 ?",Des anneaux autour de Pluton,Kerberos a été annoncé le 20 juillet 2011.,42,moins de 50 caractères
@@ -3602,6 +3678,10 @@ marees,Pourquoi l'Amazone n'aurait-elle pas de véritable delta ?,Son mascaret e
 mars,De combien l'axe de rotation de Mars est-il incliné sur le plan de son orbite ?,Environ 25°,"C'est proche des 23,5° de l'axe terrestre.",42,moins de 50 caractères
 mars,Qu'est-ce qui donnait au « visage sur Mars » son air humain ?,Les ombres d'un relief sous un éclairage rasant,Il s'agit en réalité d'un massif résiduel.,42,moins de 50 caractères
 mars,"Quelle mésaventure a frappé la capsule de Mars 7, en 1974 ?",Elle a manqué Mars de 1 300 km,Elle s'était séparée trop tôt de la sonde.,42,moins de 50 caractères
+mathematiciens-asie-inde,Qu'avaient fait les mathématiciens Baker et Hobson des travaux envoyés par Ramanujan ?,Ils les avaient renvoyés sans commentaire,"Hardy, lui, prit le temps de les examiner.",42,moins de 50 caractères
+mathematiciens-asie-inde,"De quelle maladie Ramanujan aurait-il souffert, selon une étude de 1994 ?",Une amibiase du foie,On avait longtemps pensé à la tuberculose.,42,moins de 50 caractères
+mathematiciens-asie-inde,D'où vient le nom de famille du mathématicien japonais Seki Takakazu ?,De la famille qui l'adopta,Il était né dans une famille de samouraïs.,42,moins de 50 caractères
+mathematiciens-asie-inde,"Quel surnom, rappelant le poète Bashō, donna-t-on à Seki au Japon ?","« Sansei », le sage des mathématiques",Son nom s'était répandu dans tout le pays.,42,moins de 50 caractères
 mathematiciens-francais,Quel titre Napoléon accorda-t-il à Gaspard Monge en 1808 ?,Comte de Péluse,Monge présidait déjà le Sénat depuis 1806.,42,moins de 50 caractères
 medecine-antique,Lequel de ces empereurs Galien a-t-il servi ?,Marc Aurèle,Il servit aussi Commode et Septime Sévère.,42,moins de 50 caractères
 meduses-coraux,Combien d'espèces de tortues marines viennent se reproduire sur la Grande Barrière ?,Six,Le récif abrite aussi de nombreux dugongs.,42,moins de 50 caractères
@@ -3650,6 +3730,8 @@ oiseaux-migrateurs,Quelle part du poids d'un oiseau représente son squelette ?,
 ondes-electromagnetiques,En quelle unité exprime-t-on le débit d'absorption spécifique (DAS) d'un téléphone ?,En watts par kilogramme,Il mesure l'énergie absorbée par le corps.,42,moins de 50 caractères
 ondes-electromagnetiques,Quels équipements la bande 5G des 26 GHz demande-t-elle ?,De petites antennes nombreuses,On les appelle en anglais « small cells ».,42,moins de 50 caractères
 ondes-radio,Quelle distinction britannique Hertz reçoit-il en 1890 pour ses recherches ?,La médaille Rumford,Il se rend en Angleterre pour la recevoir.,42,moins de 50 caractères
+onomatopees,Quel super-héros lance ses toiles avec un « thwip » ?,Spider-Man,Le bruit imite le jet de ses lance-toiles.,42,moins de 50 caractères
+onomatopees,"Quel dessinateur préférait « crack » à « pan » pour un coup de feu, le jugeant plus fidèle ?",Hugo Pratt,Il est le créateur du marin Corto Maltese.,42,moins de 50 caractères
 opera-italien,Combien d'années Riccardo Muti fut-il directeur musical de la Scala ?,Dix-neuf ans,"Nommé en 1986, il quitta ce poste en 2005.",42,moins de 50 caractères
 opera-italien,"Quelle salle la Scala a-t-elle ouverte en 2002, dans l'ancien quartier industriel de Bicocca ?",Le Teatro degli Arcimboldi,Elle ouvrit ses portes le 19 janvier 2002.,42,moins de 50 caractères
 organes,Quel est le plus gros organe à l'intérieur du corps ?,Le foie,"Le foie pèse environ 1,5 kg chez l'adulte.",42,moins de 50 caractères
@@ -3704,6 +3786,8 @@ produits-du-terroir,Quelle forme a traditionnellement le calisson d'Aix ?,Celle 
 proteines-graisses,Pour quelle raison les États-Unis ont-ils publié en 1943 le guide alimentaire « Basic 7 » ?,Pour aider à faire face au rationnement de la guerre,Ce guide comptait sept groupes d'aliments.,42,moins de 50 caractères
 proteines-graisses,Que fait le « bon » cholestérol HDL ?,Il ramène le cholestérol vers le foie pour l'éliminer,Un taux élevé de HDL est plutôt bénéfique.,42,moins de 50 caractères
 pulsars-quasars,Quelle masse minimale un quasar doit-il avoir pour ne pas être disloqué par son propre rayonnement ?,Environ un million de masses solaires,Ce seuil découle de la limite d'Eddington.,42,moins de 50 caractères
+pythagore-et-thales,Lequel de ces trios de nombres n'est pas un triplet pythagoricien ?,"4, 5 et 6","16 + 25 = 41, qui n'est pas le carré de 6.",42,moins de 50 caractères
+pythagore-et-thales,"Quel phénomène céleste Thalès aurait-il prédit, selon Hérodote ?",Une éclipse de Soleil,Pline l'Ancien rapporte la même tradition.,42,moins de 50 caractères
 racines-grecques,"Que signifie le préfixe grec « ortho- », comme dans « orthographe » ?","Droit, correct",On le retrouve aussi dans « orthophonie ».,42,moins de 50 caractères
 racines-grecques,Quelle racine grecque signifiant « égal » se retrouve dans « isocèle » ?,Iso-,On la retrouve aussi dans « isométrique ».,42,moins de 50 caractères
 ragnarok,Sur quelle île les dieux attachent-ils Fenrir ?,Lyngvi,Cette île se trouve sur le lac Amsvartnir.,42,moins de 50 caractères
@@ -3724,6 +3808,7 @@ sculpteurs-celebres,Quelle famille florentine fut la grande protectrice de Donat
 sculpteurs-celebres,Dans quelle église de Rome se trouve le Moïse de Michel-Ange ?,Saint-Pierre-aux-Liens,Il appartient au tombeau du pape Jules II.,42,moins de 50 caractères
 second-empire-haussmann,"Comment Louis-Napoléon surnommait-il le fort de Ham, où il fut emprisonné ?",Son « université »,Il y écrit « L'Extinction du paupérisme ».,42,moins de 50 caractères
 second-empire-haussmann,Quel record détenait la scène du palais Garnier à son ouverture ?,C'était la plus grande scène du monde,Elle mesure 49 m de large et 72 m de haut.,42,moins de 50 caractères
+securite-informatique,"Sous quel nom plaisant l'antivirus AntiVir est-il d'abord sorti, en 1988 ?",Luke Filewalker,Il est devenu plus tard l'antivirus Avira.,42,moins de 50 caractères
 serpents-du-monde,Combien de poumons fonctionnels ont beaucoup de serpents ?,"Un seul, l'autre étant très réduit",Les serpents n'ont pas non plus de vessie.,42,moins de 50 caractères
 serpents-du-monde,"Quelle longueur atteint au plus la coronelle lisse, présentée comme le plus petit serpent de France ?",70 cm,"Elle vit partout en France, sauf en Corse.",42,moins de 50 caractères
 sols-compost,Quelle humidité recommande-t-on pour un tas de compost familial ?,Celle d'une éponge essorée,Cela correspond à environ 40 à 60 % d'eau.,42,moins de 50 caractères
@@ -3822,6 +3907,7 @@ batailles-moyen-age,Quel roi de France est capturé à la bataille de Poitiers e
 batailles-moyen-age,Quel jour le siège d'Orléans est-il levé ?,Le 8 mai 1429,Le siège avait commencé le 12 octobre 1428.,43,moins de 50 caractères
 batailles-napoleoniennes,Combien de vaisseaux de ligne sur 13 la flotte française perd-elle à Aboukir ?,11,Cette défaite coupe Bonaparte de la France.,43,moins de 50 caractères
 batailles-napoleoniennes,Quelle épidémie ravage l'armée française pendant la campagne de Syrie ?,La peste,"Elle se déclare à Jaffa, au printemps 1799.",43,moins de 50 caractères
+bouliers-et-abaques,Quel Français inventa en 1891 des réglettes qui montrent directement les retenues ?,Henri Genaille,On les appelle réglettes de Genaille-Lucas.,43,moins de 50 caractères
 bourbons,Sous quel nom Louis XVI est-il désigné après l'abolition de la royauté ?,Louis Capet,La royauté fut abolie le 21 septembre 1792.,43,moins de 50 caractères
 bretagne-et-regions-de-l-ouest,"Combien de nations celtiques compte-t-on, Bretagne comprise ?",Six,La Bretagne est la patrie du peuple breton.,43,moins de 50 caractères
 cactus-plantes-desert,"Quel est le plus petit cactus connu, d'environ 1 cm de diamètre adulte ?",Blossfeldia liliputiana,Ce cactus minuscule vit en Amérique du Sud.,43,moins de 50 caractères
@@ -3995,6 +4081,7 @@ heredite-clonage,Que signifie un losange dans un arbre généalogique de génét
 heros-grecs,"Qui construisit le navire des Argonautes, sous la direction d'Athéna ?",Argos,Le navire tient son nom de ce constructeur.,43,moins de 50 caractères
 heros-grecs,Quels sont les deux fils d'Œdipe et de Jocaste ?,Étéocle et Polynice,Leurs sœurs s'appellent Antigone et Ismène.,43,moins de 50 caractères
 hieroglyphes-et-ecriture-egyptienne,Combien de signes hiéroglyphiques employait-on environ au Moyen Empire ?,Environ 750,On en comptait plus d'un millier au départ.,43,moins de 50 caractères
+histoire-de-la-langue,Quel dialecte d'oc a servi de base à la langue du Félibrige ?,Le provençal d'Arles et d'Avignon,Mistral en était la figure la plus célèbre.,43,moins de 50 caractères
 histoire-des-ordinateurs,Pourquoi l'usage des premières pascalines restait-il limité ?,Elles étaient délicates à manier,Seules quelques machines furent fabriquées.,43,moins de 50 caractères
 hubble-expansion,"Pourquoi l'entrée de Humason dans l'équipe scientifique du mont Wilson, en 1919, était-elle inédite ?",Il n'avait ni doctorat ni diplôme de fin d'études secondaires,C'est George Ellery Hale qui l'avait nommé.,43,moins de 50 caractères
 hugo-romans,Dans quel lieu imaginaire le narrateur de Proust passe-t-il son enfance ?,Combray,Son église est un symbole central du roman.,43,moins de 50 caractères
@@ -4022,6 +4109,8 @@ jeux-video,Combien d'exemplaires de la Magnavox Odyssey se sont vendus ?,Moins d
 josephine-marie-louise,Comment Joséphine apprend-elle la naissance du roi de Rome ?,Par une lettre de Napoléon,Elle se trouve alors au château de Navarre.,43,moins de 50 caractères
 josephine-marie-louise,Dans quelle ville Marie-Louise se réfugie-t-elle avec la cour en avril 1814 ?,Blois,Elle ne suivra pas Napoléon à l'île d'Elbe.,43,moins de 50 caractères
 kepler-lois,Quel professeur de Tübingen a fait découvrir à Kepler le système de Copernic ?,Michael Maestlin,Il enseignait aussi le système de Ptolémée.,43,moins de 50 caractères
+lacs-du-grand-nord,Quel vertébré du Baïkal a une origine marine récente bien établie ?,Le phoque du Baïkal,"L'origine de l'omoul, elle, reste discutée.",43,moins de 50 caractères
+lacs-du-grand-nord,Au nord de quelle ligne s'étend le bras Dease du Grand lac de l'Ours ?,Le cercle arctique,Le soleil y brille 24 heures sur 24 en été.,43,moins de 50 caractères
 lacs-sales,Qu'est-ce qui a fait perdre au lac Retba sa couleur rose en 2022 ?,De fortes inondations,La couleur était en partie revenue en 2025.,43,moins de 50 caractères
 lanceurs-europeens,Pourquoi le programme Diamant s'est-il arrêté en 1975 ?,Pour concentrer le budget sur Ariane,Diamant a décollé de Kourou de 1970 à 1975.,43,moins de 50 caractères
 langues-anciennes-et-disparues,"Que signifie le mot étrusque « suthina », gravé sur certains objets ?",« Pour la tombe »,Il désignait des objets destinés au défunt.,43,moins de 50 caractères
@@ -4056,6 +4145,8 @@ mammouths-megafaune,Par où le mammouth laineux a-t-il gagné l'Amérique du Nor
 mammouths-megafaune,"Quel âge avait « Sasha », bébé rhinocéros laineux momifié trouvé en Iakoutie en 2014 ?",Environ sept mois,Ce sont deux chasseurs qui l'ont découvert.,43,moins de 50 caractères
 marees,"Dans un port où U vaut 5,50 m, quelle hauteur atteint la pleine mer pour un coefficient de 95 ?","Environ 11,8 m","La basse mer descend alors à environ 1,4 m.",43,moins de 50 caractères
 mars,Quelle taille moyenne ont les grains de poussière en suspension dans l'air martien ?,"Environ 1,5 micromètre",Ils donnent au ciel martien sa teinte ocre.,43,moins de 50 caractères
+mathematiciens-asie-inde,Quelles formules de trigonométrie trouve-t-on chez Bhaskara II ?,Le sinus d'une somme et d'une différence d'angles,Il les donne dans ses travaux d'astronomie.,43,moins de 50 caractères
+mathematiciens-asie-inde,Que fonda-t-on en Inde en 1207 en l'honneur de Bhaskara II ?,Un établissement pour étudier ses œuvres,Une inscription de temple le célèbre aussi.,43,moins de 50 caractères
 mathematiciens-de-l-antiquite,Quel ouvrage perdu d'Euclide portait sur les erreurs courantes de raisonnement en géométrie ?,Les Pseudaria,Son titre se traduit par « les sophismes ».,43,moins de 50 caractères
 mathematiciens-francais,Quel lien unissait Charles Hermite à Émile Picard ?,Picard était son gendre,"Joseph Bertrand, lui, était son beau-frère.",43,moins de 50 caractères
 mathematiques-et-art,Quelle dimension fractale a-t-on mesurée pour « Blue Poles » de Jackson Pollock ?,"1,72","« Number 14 », de 1948, n'atteint que 1,45.",43,moins de 50 caractères
@@ -4108,6 +4199,7 @@ mythologie-mesopotamienne,"Combien de terrasses comptait la ziggourat de Babylon
 mythologie-mesopotamienne,Avec quel bois Nabuchodonosor II couvrit-il le temple au sommet de la ziggourat ?,Du cèdre du Liban,La construction aura duré plus d'un siècle.,43,moins de 50 caractères
 mythologie-mesopotamienne,Combien de soldats Alexandre le Grand fit-il travailler à déblayer la ziggourat ?,10 000,Il mourut avant d'avoir pu la reconstruire.,43,moins de 50 caractères
 mythologie-nordique,Pourquoi le mariage de Njord et de Skadi a-t-il échoué ?,"Elle aimait les montagnes, lui le bord de mer",Skadi est la déesse du ski et de la chasse.,43,moins de 50 caractères
+naissance-des-montagnes,Quel musée de New York expose une reconstitution grandeur nature du chevauchement de Glaris ?,Le Muséum américain d'histoire naturelle,Le site suisse doit son nom au Piz Sardona.,43,moins de 50 caractères
 navires-paquebots-et-transport-maritime,"Qui était l'architecte du Titanic, mort dans le naufrage ?",Thomas Andrews,Il dirigeait le chantier Harland and Wolff.,43,moins de 50 caractères
 navires-paquebots-et-transport-maritime,Pour combien d'années la compagnie de Suez avait-elle reçu le droit d'exploiter le canal ?,99,Le canal devait ensuite revenir à l'Égypte.,43,moins de 50 caractères
 nebuleuses,Que sont les « proplyds » révélés par Hubble dans la nébuleuse d'Orion ?,Des disques où des planètes peuvent se former,On en compte plus de 150 dans la nébuleuse.,43,moins de 50 caractères
@@ -4123,6 +4215,8 @@ oceans-arctique-et-austral,Quelle part de l'eau de l'océan Arctique vient du Pa
 oiseaux-de-la-ferme,Quelle couleur les Romains recherchaient-ils déjà chez les oies ?,Le blanc,Ils importaient des oies blanches de Gaule.,43,moins de 50 caractères
 oiseaux-migrateurs,Combien de rémiges primaires noires porte chaque aile d'un flamant ?,12,Ce nombre est le même chez les six espèces.,43,moins de 50 caractères
 ondes-electromagnetiques,Quelle est la limite de DAS fixée pour la tête ?,2 W/kg,"Pour les membres, la limite monte à 4 W/kg.",43,moins de 50 caractères
+onomatopees,Quel bruit a donné son nom au conte japonais « Kachi-kachi Yama » ?,Le crépitement d'un feu,Le titre imite les craquements des flammes.,43,moins de 50 caractères
+onomatopees,Quelle onomatopée russe imite le chat ?,Mjau,Elle est très proche du « miaou » français.,43,moins de 50 caractères
 opera-italien,Qui a écrit le livret du « Barbier de Séville » de Rossini ?,Cesare Sterbini,Il s'inspira de la comédie de Beaumarchais.,43,moins de 50 caractères
 operas,De quelle voix le « basso buffo » est-il une variété ?,La basse,Le basso profondo en est une autre variété.,43,moins de 50 caractères
 or-ruees-vers-l-or,Quelle provision les autorités canadiennes exigeaient-elles de chaque chercheur d'or du Klondike ?,Un an de nourriture,Cela représentait environ 520 kg de vivres.,43,moins de 50 caractères
@@ -4137,6 +4231,7 @@ os-articulations,Quelle lettre dessinent les deux ligaments croisés du genou ?,
 palais-residences-royales,Que contient le lambris de la salle Vieux-Laque de Schönbrunn ?,Des panneaux de laque de Pékin,Napoléon y aurait dormi en 1805 et en 1809.,43,moins de 50 caractères
 papillons,Quel est le nom scientifique du monarque ?,Danaus plexippus,Il appartient à la famille des nymphalidés.,43,moins de 50 caractères
 papillons,"À quoi ressemble la feuille-morte du chêne, un papillon de nuit, au repos ?",À une feuille tombée,Son nom savant est Gastropacha quercifolia.,43,moins de 50 caractères
+paradoxes-probabilites,Quel journaliste a consacré au problème de Monty Hall la une du New York Times en 1991 ?,John Tierney,Son article interrogeait aussi l'animateur.,43,moins de 50 caractères
 paris-ile-de-france,Quel château de Seine-et-Marne le Larousse cite-t-il parmi les attraits touristiques de la région ?,Vaux-le-Vicomte,Il cite aussi le parc zoologique de Thoiry.,43,moins de 50 caractères
 patisseries-et-desserts,Quelle pause suédoise accompagne traditionnellement les brioches à la cardamome ?,La fika,Cette pause café a lieu deux fois par jour.,43,moins de 50 caractères
 patisseries-et-desserts,Quels peuples faisaient déjà mousser le chocolat avant l'arrivée des Européens ?,"Les Olmèques, les Mayas et les Aztèques",Le mot « mousse » désigne une écume légère.,43,moins de 50 caractères
@@ -4184,6 +4279,7 @@ produits-du-terroir,Lequel de ces produits bénéficie d'une AOP ?,La noix de Gr
 produits-du-terroir,Lequel de ces légumes bénéficie d'une AOP ?,Le coco de Paimpol,Les trois autres sont protégés par une IGP.,43,moins de 50 caractères
 programmation-et-langages-informatiques,À quel ancien langage Larry Wall a-t-il comparé Java en 2011 ?,Le COBOL,Il le voyait comme le COBOL du XXIe siècle.,43,moins de 50 caractères
 pulsars-quasars,"Quels théoriciens ont expliqué, en 1967-1968, qu'un pulsar est une étoile à neutrons en rotation ?",Franco Pacini et Thomas Gold,Chacun est arrivé à cette idée de son côté.,43,moins de 50 caractères
+pythagore-et-thales,"Un triangle de côtés 5, 6 et 7 est-il rectangle ?",Non,"25 + 36 = 61, alors que 7 au carré vaut 49.",43,moins de 50 caractères
 racines-grecques,"Que signifie le verbe grec skhízô, qui a donné « schisme » et « schizophrénie » ?",Fendre,"« Schizophrénie » y ajoute phrên, l'esprit.",43,moins de 50 caractères
 records-des-oiseaux,Qu'ont fait en plein vol les martinets restés dix mois en l'air ?,Ils ont renouvelé les grandes plumes de leurs ailes,Ceux qui s'étaient posés n'avaient pas mué.,43,moins de 50 caractères
 records-des-poissons,"Que se passe-t-il quand un régalec est attaqué, selon Fishipedia ?",Il peut abandonner l'arrière de son corps,On le voit en général nager à la verticale.,43,moins de 50 caractères
@@ -4193,6 +4289,7 @@ records-vitesse,En quelle année eut lieu la bataille de Marathon ?,490 av. J.-C
 regimes-alimentaires,"Quel écrivain note, pendant le siège de Paris, « Nous mangeons du cheval, du rat, de l'ours » ?",Victor Hugo,La phrase figure dans « L'Année terrible ».,43,moins de 50 caractères
 regimes-alimentaires,En réaction à quoi la fête du Mardi gras est-elle née ?,Aux privations du carême,Le carême dure quarante jours avant Pâques.,43,moins de 50 caractères
 regions-du-sud,Combien de départements compte la région Provence-Alpes-Côte d'Azur ?,Six,Trois d'entre eux portent le nom des Alpes.,43,moins de 50 caractères
+rendu-de-monnaie,Quelle information doit accompagner la plupart des produits alimentaires préemballés ?,Le prix au kilo ou au litre,La quantité nette doit aussi être indiquée.,43,moins de 50 caractères
 reptiles-de-france,Quel trait permet de reconnaître la couleuvre à collier ?,Un collier noir sur la nuque,Ce collier est plus marqué chez les jeunes.,43,moins de 50 caractères
 reptiles-volants-marins,Quel ptérosaure filtrait sa nourriture à la façon d'un flamant ?,Pterodaustro,"Dsungaripterus, lui, broyait des coquilles.",43,moins de 50 caractères
 reptiles-volants-marins,Avec quel rival Marsh s'est-il disputé la priorité des noms de Pteranodon ?,Edward Drinker Cope,Les deux hommes ont publié leurs arguments.,43,moins de 50 caractères
@@ -4372,6 +4469,8 @@ crampes-courbatures,Combien de temps peuvent durer les réactions inflammatoires
 crane-os-tete,Comment appelle-t-on le mouvement latéral de la mâchoire inférieure ?,La diduction,Ces mouvements servent à mâcher et à parler.,44,moins de 50 caractères
 creatures-merveilleuses,"D'après Hésiode, d'où Pégase tire-t-il son nom ?",Des sources de l'Océan,Le mot grec « pêgai » veut dire « sources ».,44,moins de 50 caractères
 creatures-merveilleuses,Quelle taille le Physiologus donne-t-il à la licorne ?,Celle d'un chevreau,Elle arrivait à peu près à hauteur de genou.,44,moins de 50 caractères
+croissance-exponentielle,"Quel mathématicien a dressé, indépendamment de Napier, une table de progressions publiée en 1620 ?",Jost Bürgi,Kepler l'avait pressé de publier ce travail.,44,moins de 50 caractères
+croissance-exponentielle,"Quelle courbe a-t-on reliée aux logarithmes en 1649, en calculant l'aire sous elle ?",L'hyperbole,Alphonse Antonio de Sarasa a établi ce lien.,44,moins de 50 caractères
 crustaces-et-coquillages,"Quel composé des peintures antisalissure, posées contre les balanes, s'est révélé très toxique ?",Le tributylétain,Les balanes encrassent la coque des navires.,44,moins de 50 caractères
 danses-du-monde,"Quel film de 1921 aida à répandre le tango, avec Rudolph Valentino ?",The Four Horsemen of the Apocalypse,Valentino y dansait avec Beatrice Dominguez.,44,moins de 50 caractères
 decouvertes-cerveau,Quel nom Otto Loewi a-t-il donné à la substance libérée par le nerf vague ?,Vagusstoff,On l'a ensuite identifiée à l'acétylcholine.,44,moins de 50 caractères
@@ -4422,6 +4521,8 @@ fievre-rhumes,Quelle prise de température est la plus précise ?,La prise recta
 fission-fusion,Combien de tokamaks ont été construits dans le monde en une quarantaine d'années ?,Environ 200,Ce sont surtout des prototypes de recherche.,44,moins de 50 caractères
 fleurs-monde,Combien d'espèces compte environ la famille des orchidées ?,Plus de 25 000,Elles se répartissent en quelque 850 genres.,44,moins de 50 caractères
 fleurs-monde,Comment appelle-t-on l'ensemble des étamines d'une fleur ?,L'androcée,"C'est la partie mâle, qui produit le pollen.",44,moins de 50 caractères
+fleuves-afrique-asie,"Quelle longueur atteint environ le Mékong, selon le Larousse ?",Environ 4 200 km,C'est le plus long fleuve d'Asie du Sud-Est.,44,moins de 50 caractères
+fleuves-afrique-asie,Comment s'appelle la fête zambienne où le chef lozi quitte la plaine inondée par le Zambèze ?,Le Kuomboka,Le chef se rend alors de Lealui à Limulunga.,44,moins de 50 caractères
 foie-reins,Combien pèse en moyenne le foie d'un adulte ?,"Environ 1,5 kg",Il mesure en moyenne quelque 28 cm de large.,44,moins de 50 caractères
 foie-reins,Quelle part du sang du foie arrive par la veine porte ?,Environ 70 %,Ce sang vient de l'estomac et des intestins.,44,moins de 50 caractères
 fonctions-courbes-et-graphiques,Quel peuple dressait déjà des tables de carrés et de cubes vers 1800 av. J.-C. ?,Les Babyloniens,Ces tables étaient écrites en base soixante.,44,moins de 50 caractères
@@ -4489,6 +4590,7 @@ heredite-clonage,Que se passe-t-il si l'œuf des vrais jumeaux se divise dans le
 heros-grecs,"Quelle épouse Héraclès tua-t-il, avec leurs enfants, dans la folie envoyée par Héra ?",Mégara,"Elle était la fille de Créon, roi de Thèbes.",44,moins de 50 caractères
 heros-grecs,Où trouve-t-on la plus ancienne représentation complète des douze travaux ?,Sur les métopes du temple de Zeus à Olympie,Ces métopes furent achevées en 457 av. J.-C.,44,moins de 50 caractères
 hieroglyphes-et-ecriture-egyptienne,Combien de cartouches identiques le texte hiéroglyphique de la pierre de Rosette contient-il ?,Six,Thomas Young y a reconnu le nom de Ptolémée.,44,moins de 50 caractères
+histoire-de-la-langue,Dans quel bâtiment parisien l'Académie française tient-elle ses séances solennelles ?,L'ancien collège des Quatre-Nations,Elle y siège depuis le début du XIXe siècle.,44,moins de 50 caractères
 histoire-des-ordinateurs,Combien de chiffres pouvaient avoir les nombres traités par la Pascaline ?,6,La machine savait additionner et soustraire.,44,moins de 50 caractères
 histoire-monnaie,Quel Vénitien raconta aux Européens qu'en Chine du papier valait de l'or ?,Marco Polo,Il avait séjourné à la cour de Kubilai Khan.,44,moins de 50 caractères
 histoire-monnaie,"Quelle pièce romaine fut la première à porter sa valeur, un X pour 10 ?",Le denier,Elle date de la fin du IIIe siècle av. J.-C.,44,moins de 50 caractères
@@ -4531,6 +4633,7 @@ josephine-marie-louise,Quelles sont les dimensions du tableau « Le Sacre de Nap
 josephine-marie-louise,Qui commande en 1807 la réplique du « Sacre » conservée à Versailles ?,Des hommes d'affaires américains,"David l'achève en exil à Bruxelles, en 1822.",44,moins de 50 caractères
 jupiter,Combien de temps l'atmosphère des pôles de Jupiter met-elle de plus que celle de l'équateur pour faire un tour ?,Environ 5 minutes,"À l'équateur, un tour prend 9 h 50 min 30 s.",44,moins de 50 caractères
 jupiter,"Quel savant accompagne Jupiter et Junon, en figurine Lego, à bord de la sonde Juno ?",Galilée,Ces trois figurines sont faites d'aluminium.,44,moins de 50 caractères
+lacs-du-grand-nord,Quel jour a eu lieu la bataille sur la glace du lac Peïpous ?,Le 5 avril 1242,Le lac s'étend entre l'Estonie et la Russie.,44,moins de 50 caractères
 lacs-europe,"Quelle villa du lac de Côme, bâtie en 1568 pour un cardinal, est devenue un hôtel de luxe ?",La villa d'Este,Caroline de Brunswick y a vécu par la suite.,44,moins de 50 caractères
 lacs-europe,En quelle année le lac de Constance a-t-il gelé pour la dernière fois ?,1963,On l'avait vu gelé aussi en 1795 et en 1830.,44,moins de 50 caractères
 lacs-europe,Dans quelle grande vallée écossaise s'étire le Loch Ness ?,Le Great Glen,Cette vallée relie Inverness à Fort William.,44,moins de 50 caractères
@@ -4545,11 +4648,13 @@ lanthanides,Quel lanthanide sert d'agent de contraste en IRM ?,Le gadolinium,Il 
 laves-eruptions,"À quoi ferait penser la surface cordée des coulées pahoehoe, d'après l'origine de leur nom ?",Aux remous laissés par une pagaie,Le mot « hoe » veut dire pagayer en hawaïen.,44,moins de 50 caractères
 laves-eruptions,"Quel volcanologue a classé les éruptions en 1964 d'après le produit dominant : gaz, liquide ou solide ?",Bernard Gèze,Il les plaçait sur un diagramme en triangle.,44,moins de 50 caractères
 laves-eruptions,De quelle langue vient le mot « lahar » ?,De l'indonésien,On parle aussi de coulée de boue volcanique.,44,moins de 50 caractères
+legendes-des-volcans,Quelle Grâce Hésiode donne-t-il pour épouse à Héphaïstos ?,Aglaé,"L'Iliade, elle, lui donne pour femme Charis.",44,moins de 50 caractères
 levures-fermentations,Que produit la levure dans la pâte pour la faire gonfler ?,Des bulles de gaz carbonique,La cuisson donne ensuite un pain plus léger.,44,moins de 50 caractères
 lezards-cameleons,Combien d'espèces de caméléons avait-on décrites en 2015 ?,Environ 200,La moitié environ ne vivent qu'à Madagascar.,44,moins de 50 caractères
 lezards-cameleons,En quelle année a été créé le parc national de Komodo ?,En 1980,L'espèce y est classée en danger par l'UICN.,44,moins de 50 caractères
 libellules-criquets,À quel exploit humain les chercheurs comparent-ils le bond de Philaenus spumarius ?,Sauter par-dessus l'arche de Saint-Louis,L'insecte ne mesure qu'environ 6 mm de long.,44,moins de 50 caractères
 logique-arguments-et-sophismes,"Quelle erreur conclut que B est faux parce que A, qui l'entraîne, est faux ?",La négation de l'antécédent,B peut pourtant avoir d'autres causes que A.,44,moins de 50 caractères
+logique-vrai-et-faux,Comment appelle-t-on le petit rond qui marque une négation sur le symbole d'une porte ?,Une bulle,On le trouve sur le symbole de la porte NON.,44,moins de 50 caractères
 loki-et-les-ruses-des-dieux-nordiques,Comment s'appellent les frères de Loki ?,Býleistr et Helblindi,"Ils sont, comme lui, fils du géant Fárbauti.",44,moins de 50 caractères
 loki-et-les-ruses-des-dieux-nordiques,"Quel héros a hérité, par Autolycos, du don de ruse d'Hermès ?",Ulysse,Hermès passait pour l'inventeur du mensonge.,44,moins de 50 caractères
 louis-xv-louis-xvi,Quelle île devint française par un traité de 1768 ?,La Corse,Elle devint une province du royaume en 1770.,44,moins de 50 caractères
@@ -4629,6 +4734,9 @@ oiseaux-de-nos-jardins,À quels moments de la journée le merle chante-t-il le p
 ondes-electromagnetiques,Quelles fréquences le GSM utilise-t-il en Europe ?,900 et 1 800 MHz,"Aux États-Unis, il fonctionne sur 1 900 MHz.",44,moins de 50 caractères
 ondes-radio,Dans quelle constellation se trouvait la source radio repérée par Karl Jansky ?,Le Sagittaire,Elle correspond au centre de la Voie lactée.,44,moins de 50 caractères
 ondes-sismiques,Quel rayon Inge Lehmann avait-elle estimé pour la graine en 1936 ?,1 404 km,La valeur établie plus tard est de 1 217 km.,44,moins de 50 caractères
+onomatopees,Comment appelle-t-on le cri du pigeon ?,Le roucoulement,On dit aussi une roucoulade ou un roucoulis.,44,moins de 50 caractères
+onomatopees,Quelle onomatopée japonaise exprime le silence absolu ?,Shiiin,"« Kirakira », elle, évoque ce qui scintille.",44,moins de 50 caractères
+onomatopees,Quel peintre du pop art a signé en 1963 le tableau « Whaam! » ?,Roy Lichtenstein,C'est l'un des premiers exemples du pop art.,44,moins de 50 caractères
 opera-italien,Quel négociant de Busseto paya les études de Verdi avant de devenir son beau-père ?,Antonio Barezzi,Verdi disait lui devoir « absolument tout ».,44,moins de 50 caractères
 opera-italien,"De quoi mourut Margherita Barezzi, première épouse de Verdi, en 1840 ?",D'une encéphalite,Leurs deux enfants étaient morts en bas âge.,44,moins de 50 caractères
 operas,Quelle est la voix de femme la plus rare à l'opéra ?,Contralto,C'est aussi la plus grave des voix de femme.,44,moins de 50 caractères
@@ -4710,6 +4818,7 @@ production-electricite,Qui a inventé la turbine à vapeur moderne en 1884 ?,Cha
 production-electricite,Quel type de courant utilisent les liaisons électriques entre la France et l'Angleterre ?,Le courant continu,"On en compte trois : IFA, IFA-2 et Eleclink.",44,moins de 50 caractères
 produits-du-terroir,"Quel produit fut le premier légume sec à obtenir une AOC, en 1996 ?",La lentille verte du Puy,Un décret du 7 août 1996 en fixe les règles.,44,moins de 50 caractères
 pulsars-quasars,"Quel pulsar, découvert en 1974, fut le premier repéré dans un système double ?",PSR B1913+16,Il boucle son orbite en huit heures environ.,44,moins de 50 caractères
+pythagore-et-thales,Dans quelle cité grecque d'Asie Mineure Thalès est-il né ?,Milet,Il aurait vécu d'environ 625 à 547 av. J.-C.,44,moins de 50 caractères
 racines-grecques,"De quel animal le mot « alopécie », la chute des cheveux, tire-t-il son nom grec ?",Le renard,"Le grec alôpekía dérive d'alôpex, le renard.",44,moins de 50 caractères
 racines-grecques,"Que signifiait le grec ídios, racine d'« idiome » ?","Propre, particulier",Il se retrouve aussi dans « idiosyncrasie ».,44,moins de 50 caractères
 radio-television,Quel nom l'émission française de la BBC prend-elle le 6 septembre 1940 ?,« Les Français parlent aux Français »,Elle s'appelait jusque-là « Ici la France ».,44,moins de 50 caractères
@@ -4774,6 +4883,8 @@ symetries-et-pavages,"Vers quelles températures se forment les dendrites, ces �
 tapisseries-textiles-et-broderies,Où se trouve la plus ancienne tapisserie murale chinoise complète connue ?,"Au temple Taima-dera, près de Nara",Ce kesi du VIIIe siècle couvre environ 4 m².,44,moins de 50 caractères
 tapisseries-textiles-et-broderies,Avec quel maître lissier d'Aubusson Jean Lurçat fixa-t-il dans les années 1930 ses principes de la tapisserie ?,François Tabard,Lurçat s'inspirait de l'Apocalypse d'Angers.,44,moins de 50 caractères
 telecommunications,"Quel fut le premier groupe de discussion créé sur Usenet, fin 1979 ?",net.chess,Usenet est né d'un script de Steve Bellovin.,44,moins de 50 caractères
+telegraphe-chappe,"Pourquoi les frères Chappe abandonnèrent-ils leur essai de télégraphe électrique, en 1790 ?",Faute d'isolants fiables,Ils essayaient de se servir d'électroscopes.,44,moins de 50 caractères
+telegraphe-chappe,"Quelle reprise la première dépêche officielle du télégraphe Chappe annonça-t-elle, le 15 août 1794 ?",Celle du Quesnoy,Carnot lut la nouvelle devant la Convention.,44,moins de 50 caractères
 temperatures,Quelle mesure Celsius alla-t-il faire en Laponie avec une expédition française ?,La longueur d'un degré de latitude,Celsius était géographe autant qu'astronome.,44,moins de 50 caractères
 temperatures,À la chaleur de quel appareil l'USGS compare-t-il celle d'une nuée ardente ?,Un four à pizza,Un four à pizza chauffe entre 370 et 540 °C.,44,moins de 50 caractères
 tendons-ligaments,Dans quel sens le pied tourne-t-il le plus souvent lors d'une entorse de la cheville ?,Vers l'intérieur,La plante se tourne alors vers l'autre pied.,44,moins de 50 caractères
@@ -4849,6 +4960,7 @@ batailles-napoleoniennes,"Quel monument de Londres, achevé en 1843, honore le v
 biais-cognitifs,Quels symptômes provoque le plus souvent l'effet nocebo ?,Maux de tête et troubles digestifs,Il est bien moins étudié que l'effet placebo.,45,moins de 50 caractères
 bois-papier,Quel est le plus long papyrus découvert en Égypte ?,Le papyrus Harris,"Long de 41 m, il date du règne de Ramsès III.",45,moins de 50 caractères
 bois-papier,Quel logiciel le physicien Robert Lang a-t-il créé pour concevoir des bases d'origami ?,TreeMaker,Il l'a mis au point au début des années 1990.,45,moins de 50 caractères
+bouliers-et-abaques,Où a-t-on trouvé l'abaque de poche romain conservé à Aoste ?,Dans une tombe à incinération,Il date de la fin du Ier siècle de notre ère.,45,moins de 50 caractères
 bourbons,À qui Louis XIII voue-t-il son royaume en 1638 ?,La Vierge Marie,Ce vœu de Louis XIII date du 10 février 1638.,45,moins de 50 caractères
 bourbons,"Dans quelle ville une maladie de Louis XV lui vaut-elle, en 1744, le surnom de « Bien-Aimé » ?",Metz,Le peuple pria alors pour la guérison du roi.,45,moins de 50 caractères
 bretagne-et-regions-de-l-ouest,Comment appelle-t-on en Bretagne les bals traditionnels de nuit ?,Les fest-noz,"Les pardons, eux, sont des fêtes religieuses.",45,moins de 50 caractères
@@ -4935,6 +5047,7 @@ deserts-amerique-australie,"Combien de pluie tombe en moyenne chaque année à B
 dieux-romains-et-etrusques,"Que signifie « Ultor », surnom de Mars dans le temple bâti par Auguste ?",Vengeur,Ce temple se trouvait sur le forum d'Auguste.,45,moins de 50 caractères
 digestion,Combien de temps faut-il au bol alimentaire pour traverser l'œsophage ?,4 à 6 secondes,Il avance grâce à des vagues de contractions.,45,moins de 50 caractères
 dinosaures,"Quel petit dinosaure, de la taille d'un poulet, a été trouvé en Bavière et dans le Var ?",Le compsognathus,C'est l'un des plus petits dinosaures connus.,45,moins de 50 caractères
+dirigeables-et-aerostats,Quelle longueur peut atteindre la flamme du brûleur d'une montgolfière ?,De 3 à 6 m,Un brûleur double permet de monter plus vite.,45,moins de 50 caractères
 donnees-unites-numeriques,Quel patron de Google a popularisé l'expression « cloud computing » en août 2006 ?,Eric Schmidt,"Il l'a fait lors d'une conférence, le 9 août.",45,moins de 50 caractères
 donnees-unites-numeriques,Quel indicateur la Green Grid a-t-elle créé en 2011 pour l'eau des centres de données ?,Le WUE,"Le CUE, lui, mesure les émissions de carbone.",45,moins de 50 caractères
 douleur-chaleur-froid-piment,Quelle molécule David Julius a-t-il utilisée pour traquer le récepteur de la chaleur ?,La capsaïcine,C'est la molécule qui rend le piment brûlant.,45,moins de 50 caractères
@@ -4990,6 +5103,7 @@ fission-fusion,Où l'URSS fit-elle exploser la Tsar Bomba en 1961 ?,En Nouvelle-
 fission-fusion,Quels physiciens soviétiques ont inventé le tokamak ?,Igor Tamm et Andreï Sakharov,Ils l'ont conçu dans les années 1950 et 1960.,45,moins de 50 caractères
 fleurs-monde,Quelle fleur blanche signale la pureté de la Vierge dans les scènes de l'Annonciation ?,Le lys,"Dans ces scènes, il évoque aussi sa chasteté.",45,moins de 50 caractères
 fleurs-monde,Dans quelle région turque une coopérative d'État contrôle-t-elle la distillation des roses ?,Isparta,Elle veille à la qualité de l'huile produite.,45,moins de 50 caractères
+fleuves-afrique-asie,Combien de victimes aurait faites la crue du fleuve Jaune de 1887 ?,Entre 900 000 et 2 millions,C'est l'un des pires désastres de l'histoire.,45,moins de 50 caractères
 fleuves-et-rivieres,Quelle crue de la Loire sert de référence pour l'aménagement du territoire ?,Celle de 1856,Près de 100 000 hectares avaient été inondés.,45,moins de 50 caractères
 fleuves-et-rivieres,"Que signifierait le nom de la Garonne, Garumna en latin ?",« Rivière pierreuse »,C'était la forme latinisée d'un nom aquitain.,45,moins de 50 caractères
 fleuves-et-rivieres,Quel est le plus gros affluent de la Durance ?,Le Verdon,La Durance rejoint le Rhône au sud d'Avignon.,45,moins de 50 caractères
@@ -5098,6 +5212,7 @@ ingenierie-romaine,Combien de fours chauffaient les thermes de Caracalla ?,50,Il
 instruments-laboratoire,Quel accessoire à trois soupapes sert à remplir une pipette ?,La propipette,Pipeter à la bouche est strictement interdit.,45,moins de 50 caractères
 instruments-vent,"Quel âge ont les plus anciennes flûtes connues, retrouvées en Allemagne ?",Environ 40 000 ans,Elles étaient taillées dans des os d'animaux.,45,moins de 50 caractères
 inventions-antiquite-moyen-age,Où trouve-t-on dès 820 une cheminée rudimentaire ?,Dans un monastère suisse,La cheminée se répand surtout au XIIe siècle.,45,moins de 50 caractères
+inventions-du-xxe-siecle,Quelle amélioration a fait décoller le skateboard dans les années 1970 ?,Les roues en polyuréthane,La planche à roulettes est née en Californie.,45,moins de 50 caractères
 inventions-francaises,Où Henri Fabre a-t-il réussi le premier amerrissage d'un hydravion ?,Sur l'étang de Berre,Ce Marseillais réalisa cet exploit vers 1910.,45,moins de 50 caractères
 inventions-quotidien,Quelle marque a lancé en 1911 un lave-linge électrique à essoreuse à rouleaux pivotante ?,Maytag,Ce lave-linge était l'œuvre de Howard Snyder.,45,moins de 50 caractères
 isolation-thermique,Avec quel industriel James Dewar s'est-il brouillé à propos du brevet de la cordite ?,Alfred Nobel,"Son propre vase, lui, n'a jamais été breveté.",45,moins de 50 caractères
@@ -5124,6 +5239,7 @@ libellules-criquets,"Chez la sauterelle verte et ses cousines, quelle aile porte
 lichens-mousses-et-moisissures,Quel parfum tire-t-on d'un lichen ?,La mousse de chêne,"Malgré son nom, ce n'est donc pas une mousse.",45,moins de 50 caractères
 lichens-mousses-et-moisissures,Quel lichen mange-t-on au Japon sous le nom d'iwatake ?,Umbilicaria esculenta,Le lichen d'Islande est lui aussi comestible.,45,moins de 50 caractères
 lichens-mousses-et-moisissures,Comment Florey et Heatley ont-ils protégé leur souche en partant aux États-Unis ?,Ils en ont enduit leurs manteaux,Ils craignaient qu'on la leur vole en chemin.,45,moins de 50 caractères
+logique-vrai-et-faux,"Combien de portes logiques un microprocesseur peut-il contenir, selon Wikipédia ?",Plus de 100 millions,Chaque porte réalise une opération booléenne.,45,moins de 50 caractères
 lois-newton,Quelle circonscription Newton a-t-il représentée au Parlement ?,L'université de Cambridge,Il fut député en 1689-1690 puis en 1701-1702.,45,moins de 50 caractères
 loki-et-les-ruses-des-dieux-nordiques,Comment Loki fait-il tuer Baldr par le dieu aveugle Höd ?,Il guide son lancer,Frigg avait rendu Baldr presque invulnérable.,45,moins de 50 caractères
 louis-xv-louis-xvi,Combien de morts la guerre de Sept Ans a-t-elle faits environ ?,Environ un million,On l'estime entre 990 000 et 1 300 000 morts.,45,moins de 50 caractères
@@ -5146,6 +5262,7 @@ masques-afrique-oceanie,"Pour les Yoruba, que renferme la tête humaine ?","L'Or
 masques-afrique-oceanie,À quels masques rapproche-t-on les grands bustes de Marie-Thérèse sculptés par Picasso ?,Aux masques nimba,Picasso possédait des masques nimba et grebo.,45,moins de 50 caractères
 massifs-montagneux-de-france,Comment appelle-t-on le massif montagneux de l'île de La Réunion ?,Les Hauts de La Réunion,Un établissement public en assure la gestion.,45,moins de 50 caractères
 materiaux-quotidien,Vers quel âge un chêne-liège est-il écorcé pour la première fois ?,Vers 25 ans,Il faut que son tronc atteigne 70 cm de tour.,45,moins de 50 caractères
+mathematiciens-asie-inde,"Avec un polygone de combien de côtés Liu Hui obtint-il π ≈ 3,14159 ?",3 072,"Avec 96 côtés, il obtenait déjà environ 3,14.",45,moins de 50 caractères
 mathematiciens-de-l-antiquite,Quel mathématicien français a publié en 1600 une solution du problème d'Apollonius à la règle et au compas ?,François Viète,Son ouvrage s'intitule « Apollonius Gallus ».,45,moins de 50 caractères
 mathematiciens-francais,"Quelle équation apparaît pour la première fois imprimée en 1747, dans un article de d'Alembert ?",L'équation des ondes,Il l'obtint en étudiant les cordes vibrantes.,45,moins de 50 caractères
 mathematiques-et-art,Quel solide de verre figure dans le portrait de Luca Pacioli peint en 1495 ?,Un rhombicuboctaèdre,Le tableau est attribué à Jacopo de' Barbari.,45,moins de 50 caractères
@@ -5205,6 +5322,7 @@ ondes-electromagnetiques,Combien de magnétrons par jour l'usine de Spencer prod
 ondes-radio,Pourquoi Marconi part-il en 1896 s'installer en Angleterre ?,Ses compatriotes ne s'intéressent pas à ses travaux,Il y dépose un brevet et poursuit ses essais.,45,moins de 50 caractères
 ondes-radio,Sur quelle station faut-il se brancher en France en cas de danger national grave ?,France Inter,Elle diffuse alors les consignes officielles.,45,moins de 50 caractères
 ondes-sismiques,"Quel rayon Beno Gutenberg donnait-il au noyau terrestre, peu avant la Grande Guerre ?",3 471 km,La valeur admise aujourd'hui est de 3 486 km.,45,moins de 50 caractères
+onomatopees,"Que fait la cigale quand elle chante, selon le terme savant ?",Elle stridule,Le criquet et la sauterelle stridulent aussi.,45,moins de 50 caractères
 operas,Quel opéra de Glinka fonde la tradition de l'opéra russe en 1836 ?,Une vie pour le tsar,Boris Godounov de Moussorgski suivra en 1874.,45,moins de 50 caractères
 oracles-sanctuaires-et-religion-grecque,Combien de spectateurs le théâtre de Delphes pouvait-il accueillir ?,Environ 4 500,"Il a été remanié notamment sous Néron, en 67.",45,moins de 50 caractères
 organes,Combien mesure environ le gros intestin ?,"Environ 1,5 m",Il absorbe surtout l'eau et forme les selles.,45,moins de 50 caractères
@@ -5218,6 +5336,7 @@ os-articulations,Quelle fracture du poignet est typique de l'ostéoporose ?,La f
 ouie-oreilles-et-sons,De quoi est fait le squelette du pavillon de l'oreille ?,De cartilage élastique,"Le lobe, lui, contient surtout de la graisse.",45,moins de 50 caractères
 pains-cereales-riz,De quelle langue vient le mot « maïs » ?,"Du taïno, langue d'Haïti",Il est passé en français par l'espagnol maíz.,45,moins de 50 caractères
 palais-residences-royales,Quelle armée occupa Schönbrunn de 1945 à 1955 ?,L'armée britannique,Cette présence protégea le palais du pillage.,45,moins de 50 caractères
+paradoxes-probabilites,"Combien faut-il de personnes pour que, plus d'une fois sur deux, chacune partage son anniversaire avec quelqu'un ?",3 064,C'est le « paradoxe fort » des anniversaires.,45,moins de 50 caractères
 paris-ile-de-france,Où se trouve le point culminant de l'Île-de-France ?,À Neuilly-en-Vexin,"Il ne culmine qu'à 217 m, dans le Val-d'Oise.",45,moins de 50 caractères
 particules-elementaires,Quel physicien a prédit l'existence du positon ?,Paul Dirac,"Carl Anderson l'a ensuite découvert, en 1932.",45,moins de 50 caractères
 particules-elementaires,Qu'est-ce qui distingue une antiparticule de sa particule ?,"Une charge opposée, pour une même masse",L'antiparticule de l'électron est le positon.,45,moins de 50 caractères
@@ -5284,6 +5403,7 @@ prix-nobel-physique,Qui a reçu le tout premier prix Nobel de physique ?,Wilhelm
 prix-nobel-physique,Quel phénomène de diffusion de la lumière valut le prix Nobel de physique 1930 ?,L'effet Raman,C. V. Raman fut le lauréat de cette année-là.,45,moins de 50 caractères
 produits-du-terroir,Quelle ville provençale est réputée pour ses fruits confits ?,Apt,On relie cette tradition aux papes d'Avignon.,45,moins de 50 caractères
 proteines-graisses,"Que manque-t-il dans « MyPlate », le guide américain de 2011 ?",Une case pour les graisses et les huiles,Il ne parle pas non plus d'activité physique.,45,moins de 50 caractères
+pythagore-et-thales,Que dit le théorème de Pythagore pour un triangle rectangle ?,Le carré de l'hypoténuse égale la somme des carrés des deux autres côtés,Il ne vaut que pour les triangles rectangles.,45,moins de 50 caractères
 racines-grecques,"Que désignait le mot grec diábolos, qui a donné « diable » ?","Celui qui divise, le calomniateur",Il a aussi donné le nom du jouet « diabolo ».,45,moins de 50 caractères
 ragnarok,"Selon Snorri, quels crimes se répandent pendant les guerres qui précèdent la fin ?",Des frères s'entretuent par cupidité,Personne n'épargne plus son père ni son fils.,45,moins de 50 caractères
 records-des-oiseaux,Combien de temps dure la couvaison des œufs d'autruche ?,De 39 à 42 jours,Une couvée donne souvent de 10 à 20 poussins.,45,moins de 50 caractères
@@ -5455,6 +5575,10 @@ biodiversite-reserves,Quel sommet de 3 143 m se dresse dans le parc national du 
 biotechnologies-et-ogm,Qu'ont montré les études de terrain après l'alerte de 1999 sur le maïs Bt et les papillons ?,Le maïs Bt ne leur était pas dangereux,L'alerte venait de tests menés en laboratoire.,46,moins de 50 caractères
 bois-papier,De quel animal venait le plus souvent la peau des parchemins ?,Du mouton,Une Bible complète pouvait demander 650 peaux.,46,moins de 50 caractères
 bois-papier,"Quel bois facile à travailler, prisé des ébénistes, craint l'humidité et les insectes ?",Le merisier,On le réserve donc à la menuiserie intérieure.,46,moins de 50 caractères
+bouliers-et-abaques,Combien de perles basses compte chaque tige d'un soroban moderne ?,Quatre,"Au-dessus de la barre, une seule perle vaut 5.",46,moins de 50 caractères
+bouliers-et-abaques,"D'où Gerbert d'Aurillac rapporta-t-il le calcul de position, selon Techno-Science ?",D'Espagne,Il y avait passé trois ans chez les musulmans.,46,moins de 50 caractères
+bouliers-et-abaques,À quoi servait la rangée de quatre perles du stchoty russe ?,À compter les quarts de kopeck,Les autres rangées portent dix perles chacune.,46,moins de 50 caractères
+bouliers-et-abaques,"À quoi servait le quipu inca, fait de cordelettes nouées et colorées ?",À enregistrer des données,Les calculs se faisaient plutôt sur la yupana.,46,moins de 50 caractères
 cactus-plantes-desert,Quels insectes transportent surtout le pollen du welwitschia ?,Des mouches,Ses cônes produisent un nectar qui les attire.,46,moins de 50 caractères
 calendriers-astronomie,Quel est le neuvième mois du calendrier musulman ?,Ramadan,"Dans la version tabulaire, il compte 30 jours.",46,moins de 50 caractères
 calendriers-astronomie,À quoi chaque décadi du calendrier républicain était-il consacré ?,À un outil agricole,Il remplaçait le dimanche comme jour de repos.,46,moins de 50 caractères
@@ -5550,6 +5674,7 @@ deserts-amerique-australie,Quel est le point culminant du parc national de la va
 diasporas-et-migrations-modernes,Dans quelle traduction grecque de la Bible trouve-t-on la plus ancienne mention du mot « diaspora » ?,La Septante,Le mot y apparaît d'abord dans le Deutéronome.,46,moins de 50 caractères
 digestion,Combien de liquide un estomac plein peut-il contenir ?,Jusqu'à 4 litres,"Vide, il ne contient qu'environ un demi-litre.",46,moins de 50 caractères
 dinosaures-a-plumes-premiers-oiseaux,"Combien de jours un archéoptéryx mettait-il au moins à atteindre sa taille adulte, selon une étude de 2009 ?",Environ 970 jours,L'étude de ses os révèle une croissance lente.,46,moins de 50 caractères
+dirigeables-et-aerostats,Au-dessus de quel lieu le Hindenburg passa-t-il le 1er août 1936 ?,Le stade olympique de Berlin,Il traînait derrière lui le drapeau olympique.,46,moins de 50 caractères
 douleur-chaleur-froid-piment,Qui a donné son nom à la capsaïcine en 1876 ?,John Clough Thresh,Il l'avait isolée sous une forme presque pure.,46,moins de 50 caractères
 douleur-chaleur-froid-piment,Quelles substances les nocicepteurs libèrent-ils et qui déclenchent l'inflammation ?,"Les prostaglandines, la bradykinine et la substance P",L'histamine figure aussi parmi ces médiateurs.,46,moins de 50 caractères
 douleur-chaleur-froid-piment,Sur quelle échelle chiffrée évalue-t-on souvent l'intensité d'une douleur ?,De 0 à 10,Le 10 correspond à la pire douleur imaginable.,46,moins de 50 caractères
@@ -5603,6 +5728,7 @@ femmes-astronomes,"De quel haut personnage d'Alexandrie Hypatie était-elle l'am
 femmes-science,Quel titre l'ONU a-t-elle décerné à la primatologue Jane Goodall ?,Messagère de la paix,Elle milite aussi pour les droits des animaux.,46,moins de 50 caractères
 fetes-des-morts,Avec quoi les familles mexicaines tracent-elles le chemin des esprits jusqu'à la maison ?,Des pétales de fleurs,Elles y ajoutent des bougies et des offrandes.,46,moins de 50 caractères
 fetes-lumieres,"Que criaient les Lyonnais dans les rues, le soir où ils illuminèrent leurs fenêtres en 1852 ?",« Vive Marie ! »,Une éclaircie avait succédé aux fortes pluies.,46,moins de 50 caractères
+fleuves-afrique-asie,De combien le delta du fleuve Jaune a-t-il avancé dans la mer entre 1870 et 1970 ?,D'environ 19 km,Ce delta couvre aujourd'hui environ 5 400 km².,46,moins de 50 caractères
 foie-reins,Par quelle ouverture la bile entre-t-elle dans le duodénum ?,L'ampoule de Vater,Le canal du pancréas débouche tout près de là.,46,moins de 50 caractères
 foie-reins,Quelle part du liquide filtré par les reins est rejetée dans l'urine ?,"Environ 1,5 à 2 %",Le reste est récupéré tout au long du néphron.,46,moins de 50 caractères
 fond-diffus,De combien le fond diffus se refroidit-il environ chaque année ?,D'environ 2 milliardièmes de degré,"Sa température actuelle est d'environ 2,726 K.",46,moins de 50 caractères
@@ -5689,6 +5815,9 @@ heros-grecs,Que désigne le nom commun « odyssée » ?,Un voyage long et mouvem
 heros-grecs,Que le Soleil prête-t-il à Héraclès pour traverser l'Océan ?,Sa coupe d'or,Le héros partait chercher les bœufs de Géryon.,46,moins de 50 caractères
 hieroglyphes-et-ecriture-egyptienne,Quel support d'écriture du Nouvel Empire s'est mal conservé ?,Le cuir,"Le papyrus, lui, apparaît dès la Ire dynastie.",46,moins de 50 caractères
 hieroglyphes-et-ecriture-egyptienne,Quel savant du XVIIe siècle crut que chaque hiéroglyphe exprimait une idée entière ?,Athanasius Kircher,Cette lecture symbolique s'est révélée fausse.,46,moins de 50 caractères
+histoire-de-la-langue,Quelle devise en français orne l'ordre anglais de la Jarretière ?,« Honi soit qui mal y pense »,"Elle s'écrit à l'ancienne, avec un seul « n ».",46,moins de 50 caractères
+histoire-de-la-langue,"Quel roi emploie en 1119 le titre de « rex Franciae », première mention connue de la France ?",Louis VI le Gros,Il l'écrit dans une lettre au pape Calixte II.,46,moins de 50 caractères
+histoire-de-la-langue,Combien de questions comptait l'enquête de l'abbé Grégoire sur les patois ?,43,"Lancée en 1790, elle ne reçut que 49 réponses.",46,moins de 50 caractères
 histoire-des-ordinateurs,Quels ordinateurs ont marqué l'année 1977 avec l'Apple II ?,Le Commodore PET et le TRS-80,L'Apple II embarquait un lecteur de cassettes.,46,moins de 50 caractères
 histoire-du-costume-mode,Avec quoi raidissait-on le tissu de la première crinoline ?,Du crin,C'est de ce mot que la crinoline tire son nom.,46,moins de 50 caractères
 histoire-monnaie,Combien de pièces commémoratives de 2 € chaque pays de la zone euro peut-il émettre par an ?,Deux,Elles ont cours légal dans toute la zone euro.,46,moins de 50 caractères
@@ -5722,6 +5851,7 @@ instruments-vent,Dans quelle région d'Espagne joue-t-on la gaita ?,La Galice,"E
 internet-et-le-web,Quel personnage a donné son nom au moteur Veronica ?,"La petite amie d'Archie, en bande dessinée",Veronica fouillait les menus du réseau Gopher.,46,moins de 50 caractères
 internet-et-le-web,Quelle vidéo humoristique de 2006 est souvent citée comme l'une des premières vidéos virales ?,« Shoes »,Son auteur est l'humoriste Liam Kyle Sullivan.,46,moins de 50 caractères
 inventions-quotidien,"Combien de lumens par watt donne environ une LED blanche, contre 16 pour une ampoule classique ?",Environ 100,Une lampe fluocompacte en donne à peu près 60.,46,moins de 50 caractères
+inventrices,Quelle forme le filtre Melitta en porcelaine prit-il en 1936 ?,Une base ovale et effilée,Cette forme brevetée a très peu changé depuis.,46,moins de 50 caractères
 isolation-thermique,Que signifie la mention « 4/16/4 » d'un double vitrage ?,Deux verres de 4 mm séparés par 16 mm d'air ou de gaz,Un triple vitrage courant s'écrit 4/16/4/16/4.,46,moins de 50 caractères
 jeanne-d-arc,De quelles couleurs était le chaperon qu'Étienne Marcel obligea le dauphin à porter ?,Rouge et bleu,C'étaient les couleurs des insurgés parisiens.,46,moins de 50 caractères
 jeux-olympiques-antiques,Quelle cité organisait les Jeux et entretenait le sanctuaire d'Olympie ?,Élis,Les Éléens organisaient aussi les jeux d'Héra.,46,moins de 50 caractères
@@ -5732,6 +5862,7 @@ jupiter,Quels gaz Rupert Wildt a-t-il repérés en 1932 dans la lumière de Jupi
 kepler-lois,Dans quel ouvrage Kepler a-t-il étendu ses deux premières lois à la Lune et aux lunes de Jupiter ?,L'Epitome astronomiae copernicanae,Il les appliquait aussi à toutes les planètes.,46,moins de 50 caractères
 lacs,Quelle ville se trouve à la sortie du lac Léman ?,Genève,Le Rhône quitte le lac en traversant la ville.,46,moins de 50 caractères
 lacs,Comment appelle-t-on un lac formé dans une ancienne boucle de fleuve ?,Un bras mort,"Le fleuve a coupé sa boucle, qui reste isolée.",46,moins de 50 caractères
+lacs-du-grand-nord,"Quelle épaisseur de glace bleue transparente faut-il au moins pour une motoneige, selon l'Ontario ?",20 cm,"Pour un véhicule léger, il faut 30 cm ou plus.",46,moins de 50 caractères
 lacs-europe,Quel loch écossais est plus profond que le Loch Ness ?,Le loch Morar,"Le loch Lomond, lui, le dépasse en superficie.",46,moins de 50 caractères
 lacs-sales,Tous les combien d'années une saline de Guérande doit-elle être entièrement refaite (« chaussée ») ?,Tous les 25 à 30 ans,Ce gros chantier s'étale sur huit à neuf mois.,46,moins de 50 caractères
 lanceurs-europeens,Que fabriquent les cinq usines du Centre spatial guyanais ?,De l'oxygène et de l'hydrogène liquides,Ces gaz liquéfiés servent d'ergols aux fusées.,46,moins de 50 caractères
@@ -5779,6 +5910,10 @@ masques-afrique-oceanie,"Quel tableau de Picasso, de 1907, associe-t-on souvent 
 massifs-montagneux-de-france,Combien de jours de soleil par an reçoivent environ les Alpes du Sud ?,Environ 300,Les mélèzes y remplacent peu à peu les sapins.,46,moins de 50 caractères
 materiaux-composites,Quel fabricant américain fournit le carbone de la McLaren MP4/1 ?,Hercules Aerospace,L'entreprise était installée à Salt Lake City.,46,moins de 50 caractères
 materiaux-construction,Quel architecte a signé le Woolworth Building de New York ?,Cass Gilbert,Ce gratte-ciel new-yorkais comptait 55 étages.,46,moins de 50 caractères
+mathematiciens-asie-inde,Quel emploi Ramanujan occupait-il quand il écrivit à Hardy ?,Commis aux comptes du port de Madras,Il avait commencé ce travail le 1er mars 1912.,46,moins de 50 caractères
+mathematiciens-asie-inde,Combien de problèmes de Sawaguchi Kazuyuki Seki résout-il dans le « Hatsubi sanpō » ?,15,Sawaguchi les avait posés en 1671 comme défis.,46,moins de 50 caractères
+mathematiciens-asie-inde,Quel surnom donne-t-on parfois à Seki Takakazu ?,Le « Newton japonais »,Il était contemporain de Newton et de Leibniz.,46,moins de 50 caractères
+mathematiciens-asie-inde,De quelle région de l'Inde venait Madhava de Sangamagrama ?,Du Kerala,"L'une de ses formules donne π ≈ 3,14159265359.",46,moins de 50 caractères
 mathematiques-et-art,Avec combien de bois Escher a-t-il imprimé « Limite circulaire III » ?,Cinq,"Son disque imprimé mesure 41,5 cm de diamètre.",46,moins de 50 caractères
 mecanique-fluides,En dessous de quelle valeur du nombre de Reynolds l'écoulement dans une conduite est-il laminaire ?,Environ 2 000,"Au-delà d'environ 3 000, il devient turbulent.",46,moins de 50 caractères
 medecine-antique,"À quel âge, selon son élève, Avicenne savait-il tout le Coran par cœur ?",10 ans,"Il dépassa vite son maître de logique, Nātilī.",46,moins de 50 caractères
@@ -5837,6 +5972,7 @@ odeurs-parfums-nez,À qui Jean Marie Farina attribua-t-il l'invention de l'eau d
 oiseaux-de-nos-jardins,Que signifiait un tatouage d'hirondelle chez les marins ?,Avoir parcouru 5 000 milles marins,Un second tatouage marquait les 10 000 milles.,46,moins de 50 caractères
 oiseaux-migrateurs,Que désigne le mot anglais « puffin » ?,Le macareux,Il cause souvent des confusions de traduction.,46,moins de 50 caractères
 oiseaux-migrateurs,Combien de temps dure la couvaison de l'œuf du flamant rose ?,29 jours,Les deux parents se relaient sur l'unique œuf.,46,moins de 50 caractères
+onomatopees,Quelle marque de bonbons doit son nom au bruit de sa boîte qu'on ouvre et qu'on ferme ?,Tic Tac,Le nom imite le petit claquement du couvercle.,46,moins de 50 caractères
 opera-italien,Où Verdi est-il mort en 1901 ?,Au Grand Hôtel de Milan,Il fut d'abord inhumé au Cimitero Monumentale.,46,moins de 50 caractères
 or-ruees-vers-l-or,Quelle surface peut couvrir la feuille obtenue en battant un seul gramme d'or ?,Environ 1 m²,L'or est le plus malléable de tous les métaux.,46,moins de 50 caractères
 orchestres-et-chefs-d-orchestre,De quel instrument John Barbirolli jouait-il avant de diriger ?,Du violoncelle,"Il avait commencé par le violon, à quatre ans.",46,moins de 50 caractères
@@ -5850,6 +5986,7 @@ ours-et-animaux-polaires,Quelle couleur prennent les vieux morses mâles ?,Presq
 ours-et-animaux-polaires,Depuis quand la chasse au blanchon est-elle interdite dans tout le Canada ?,1987,Le Québec l'avait interdite deux ans plus tôt.,46,moins de 50 caractères
 pains-cereales-riz,Sous quelle forme mange-t-on surtout le mil ?,En bouillies et en galettes,On en tire aussi un couscous de farine de mil.,46,moins de 50 caractères
 palais-residences-royales,Qu'a-t-on coulé dans les murs du Potala pour résister aux séismes ?,Du cuivre,Les murs sont remplis de cuivre et de gravats.,46,moins de 50 caractères
+paradoxes-probabilites,"Que retiennent surtout les joueurs, selon la page sur la loi des très grands nombres ?","Leurs gains, en oubliant leurs pertes",Les pertes sont pourtant bien plus nombreuses.,46,moins de 50 caractères
 particules-elementaires,Quel est le plus lourd des six quarks ?,Le quark top,"Ce fut aussi le dernier découvert, à Fermilab.",46,moins de 50 caractères
 particules-elementaires,Quelle chambre à bulles du CERN a fourni en 1973 les premiers indices du courant neutre faible ?,Gargamelle,Ce courant neutre est transmis par le boson Z.,46,moins de 50 caractères
 patrimoine-mondial-unesco,Quel récif est resté dix ans sur la Liste en péril avant d'en sortir en 2018 ?,La barrière du Belize,"Le Comité siégeait alors à Manama, au Bahreïn.",46,moins de 50 caractères
@@ -5929,6 +6066,8 @@ records-des-poissons,Pourquoi dit-on que certains poissons volants ont « quatre
 records-spatiaux,"En 2026, quel bilan affiche la fusée SLS de la NASA, lancée pour la première fois en 2022 ?",Deux réussites en deux vols,Sa poussée au décollage atteint environ 39 MN.,46,moins de 50 caractères
 regions-du-sud,Combien d'heures de soleil par an la Côte d'Azur peut-elle recevoir ?,Jusqu'à 3 000 heures,Le reste de la région en reçoit environ 2 700.,46,moins de 50 caractères
 regions-france,Combien d'anciennes régions ont fusionné pour former le Grand Est ?,Trois,"L'Alsace, la Champagne-Ardenne et la Lorraine.",46,moins de 50 caractères
+rendu-de-monnaie,"Combien rend-on sur un billet de 50 € pour un achat de 36,80 € ?","13,20 €","On complète jusqu'à 37 €, puis de 37 € à 50 €.",46,moins de 50 caractères
+rendu-de-monnaie,Combien de périodes de soldes la loi prévoit-elle chaque année en France ?,Deux,"Une en hiver et une en été, fixées par arrêté.",46,moins de 50 caractères
 reptiles-de-france,Combien d'œufs une cistude pond-elle environ à chaque ponte ?,Une dizaine,Leur nombre dépend de la taille de la femelle.,46,moins de 50 caractères
 resistance-et-liberation,Que signifie le nom de code « Overlord » ?,Suzerain,Ce nom englobe toute la bataille de Normandie.,46,moins de 50 caractères
 revolution-francaise,Comment s'appellent les jours ajoutés en fin d'année dans le calendrier républicain ?,Les sansculottides,"Il y en a cinq, ou six les années bissextiles.",46,moins de 50 caractères
@@ -5987,6 +6126,7 @@ systeme-lymphatique-et-immunite,Quelle innovation présentait le livre de Gaspar
 tapisseries-textiles-et-broderies,Comment Le Corbusier appelait-il les tapisseries ?,Des « muraux nomades »,Il dessina lui-même des cartons de tapisserie.,46,moins de 50 caractères
 tapisseries-textiles-et-broderies,Où se trouvait la manufacture de tapisserie de William Morris ?,"À Merton Abbey, près de Londres",Morris dirigeait le mouvement Arts and Crafts.,46,moins de 50 caractères
 telecommunications,Qui a créé dès 1672 un téléphone acoustique transmettant le son par un fil ?,Robert Hooke,C'était un simple dispositif sans électricité.,46,moins de 50 caractères
+telegraphe-chappe,Sur quels points hauts installait-on souvent les stations de la ligne de Lille ?,"Clochers, tours et collines",Les stations y étaient espacées de 10 à 15 km.,46,moins de 50 caractères
 telescopes,Quel surnom les foules donnèrent-elles au disque du télescope Hale transporté en train ?,Le « Big Eye »,Le voyage vers Pasadena eut lieu en mars 1936.,46,moins de 50 caractères
 temperatures,"À quel âge William Thomson publia-t-il son échelle absolue de température, en 1848 ?",24 ans,Il enseignait alors à l'université de Glasgow.,46,moins de 50 caractères
 temperatures,Qui libère les protéines pyrogènes à l'origine de la fièvre ?,Les globules blancs,Ils les produisent en combattant les microbes.,46,moins de 50 caractères
@@ -6096,6 +6236,7 @@ battements-coeur-tension,Pourquoi écrit-on parfois « EKG » plutôt qu'« ECG 
 battements-coeur-tension,Combien d'adultes dans le monde étaient hypertendus en 2000 ?,Près d'un milliard,Cela représentait environ un adulte sur quatre.,47,moins de 50 caractères
 biais-cognitifs,Dans quel établissement Solomon Asch a-t-il mené ses expériences de 1951 ?,Swarthmore College,"Il y a enseigné dix-neuf ans, à partir de 1947.",47,moins de 50 caractères
 big-bang,Quelle part de la matière ordinaire est devenue de l'hélium 4 lors de la nucléosynthèse primordiale ?,Environ un quart,Presque tout le reste est resté de l'hydrogène.,47,moins de 50 caractères
+bouliers-et-abaques,Pourquoi une tige de suanpan peut-elle afficher jusqu'à 15 ?,"Pour l'ancien système de poids, où une livre valait 16 onces",Le boulier servait alors à calculer en base 16.,47,moins de 50 caractères
 bretagne-et-regions-de-l-ouest,"Où le drapeau breton est-il apparu pour la première fois en public, en 1925 ?",À l'exposition des Arts décoratifs de Paris,Le Parti autonomiste breton l'a adopté en 1927.,47,moins de 50 caractères
 bretagne-et-regions-de-l-ouest,"Quel cairn breton, l'un des sites mégalithiques de la région, date du début du Ve millénaire av. J.-C. ?",Le cairn de Barnenez,Le tumulus Saint-Michel date de la même époque.,47,moins de 50 caractères
 bretagne-et-regions-de-l-ouest,Dans quelle région naturelle normande est né le neufchâtel ?,Le pays de Bray,C'est le plus ancien des fromages de Normandie.,47,moins de 50 caractères
@@ -6202,6 +6343,8 @@ creatures-legendes-d-asie,À quel personnage des Alpes compare-t-on les namahage
 cristaux-pierres-precieuses,Quelle taille peuvent atteindre les beaux cristaux de quartz naturels ?,Plusieurs mètres,Ils peuvent alors peser des centaines de kilos.,47,moins de 50 caractères
 croisades,Quelle victoire Richard Cœur de Lion remporta-t-il le 7 septembre 1191 ?,Arsouf,"Malgré ce succès, Jérusalem ne fut pas reprise.",47,moins de 50 caractères
 croisades,Quelle ville du Levant Louis IX fit-il fortifier entre 1250 et 1254 ?,Acre,"Il fit aussi fortifier Sidon, Jaffa et Césarée.",47,moins de 50 caractères
+croissance-exponentielle,"Si l'on part de deux nénuphars au lieu d'un, combien de jours faut-il pour couvrir l'étang ?",29 jours,Partir du double revient à gagner un seul jour.,47,moins de 50 caractères
+croissance-exponentielle,"Combien de nombres l'« Arithmetica Logarithmica » de Briggs donne-t-elle avec leur logarithme, en 1624 ?",30 000,Les valeurs y figurent avec quatorze décimales.,47,moins de 50 caractères
 crustaces-et-coquillages,Quel poids les pinces d'un crabe de cocotier peuvent-elles soulever ?,Jusqu'à 28 kg,Il grimpe aussi aux arbres jusqu'à 6 m de haut.,47,moins de 50 caractères
 cuisines-asie,"En thaï, le mot « khao » désigne le riz, mais aussi…",La nourriture,Le riz est le centre de tout repas thaïlandais.,47,moins de 50 caractères
 danse-ballets,Quelle compagnie Rudolf Noureev dirige-t-il de 1983 à 1989 ?,Le Ballet de l'Opéra de Paris,Il y monte notamment sa version de La Bayadère.,47,moins de 50 caractères
@@ -6220,6 +6363,9 @@ detecteurs,Quand les télescopes à fluorescence de l'observatoire Pierre-Auger 
 digestion,Quelle digestion commencée dans la bouche l'acidité de l'estomac interrompt-elle ?,Celle des glucides,Cette digestion avait été lancée par la salive.,47,moins de 50 caractères
 digestion,Quel liquide l'intestin grêle obtient-il en transformant le chyme ?,Le chyle,Ce liquide ne contient plus que des nutriments.,47,moins de 50 caractères
 digestion,Quelle partie du côlon précède directement le rectum ?,Le côlon sigmoïde,"Le gros intestin mesure en tout de 1,5 à 1,8 m.",47,moins de 50 caractères
+dirigeables-et-aerostats,Combien de dirigeables rigides construisit-on dans le monde de 1900 à 1938 ?,161,139 d'entre eux sortirent d'ateliers allemands.,47,moins de 50 caractères
+dirigeables-et-aerostats,"Quelle énergie faisait tourner l'hélice du dirigeable La France, en 1884 ?",L'électricité d'une batterie,Sa batterie au zinc et au chlore pesait 435 kg.,47,moins de 50 caractères
+dirigeables-et-aerostats,Combien de navires les dirigeables américains escortèrent-ils pendant la Seconde Guerre mondiale ?,Environ 89 000,Aucun navire escorté ne fut coulé par l'ennemi.,47,moins de 50 caractères
 drapeaux-afrique,"Qui a introduit en 1920 le drapeau panafricain rouge, noir et vert ?",Marcus Garvey,"Il les fit adopter par son association, l'UNIA.",47,moins de 50 caractères
 drapeaux-afrique,"Quel pays africain a un drapeau à sept bandes horizontales, vert, jaune, rouge, noir, rouge, jaune, vert ?",Zimbabwe,Il porte aussi un triangle blanc bordé de noir.,47,moins de 50 caractères
 drapeaux-asie-amerique,Combien de rayons compte le soleil du drapeau des forces terrestres d'autodéfense du Japon ?,8,Une bordure dorée entoure en partie ce drapeau.,47,moins de 50 caractères
@@ -6278,6 +6424,7 @@ feuilles-photosynthese,Par quelles structures des racines la sève brute est-ell
 fibre-optique-cables,Combien a coûté la construction de TAT-8 ?,335 millions de dollars,Ses fibres transmettaient 280 Mbit/s de trafic.,47,moins de 50 caractères
 fleurs-monde,Que fabrique-t-on avec les tubercules de certaines orchidées méditerranéennes ?,Le salep,Sa récolte menace plusieurs espèces en Turquie.,47,moins de 50 caractères
 fleurs-monde,"D'où le chrysanthème est-il arrivé au Japon, à l'époque de Nara ?",De Chine,On l'utilisait d'abord comme plante médicinale.,47,moins de 50 caractères
+fleuves-afrique-asie,Derrière quels fleuves le Yangtsé se classe-t-il pour le débit ?,L'Amazone et le Congo,Son débit moyen avoisine 30 000 m³ par seconde.,47,moins de 50 caractères
 foie-reins,Au bout de combien de temps environ un foie dont on a retiré une partie retrouve-t-il sa taille ?,Environ 4 mois,Ses fonctions reviennent dès deux mois environ.,47,moins de 50 caractères
 fond-diffus,Quel élément s'est recombiné juste avant l'hydrogène ?,L'hélium,"Le lithium, lui, serait resté en partie ionisé.",47,moins de 50 caractères
 fondation-de-rome,Quelle maxime latine résume la querelle mortelle entre Romulus et Rémus ?,« Insociabile regnum »,Elle signifie que le pouvoir ne se partage pas.,47,moins de 50 caractères
@@ -6338,6 +6485,7 @@ heros-grecs,"Quel roi d'Égypte, qui sacrifiait les étrangers, fut tué par Hé
 heros-grecs,Quel poète du IIIe siècle av. J.-C. a raconté l'expédition des Argonautes ?,Apollonios de Rhodes,"Euripide a, lui, consacré une tragédie à Médée.",47,moins de 50 caractères
 heros-grecs,Quelle fille accompagne Œdipe aveugle dans son exil ?,Antigone,"Ils errent ensemble jusqu'à Colone, en Attique.",47,moins de 50 caractères
 hieroglyphes-et-ecriture-egyptienne,Quel général français fait envoyer la pierre de Rosette à Alexandrie ?,Menou,Des moulages et des copies sont alors réalisés.,47,moins de 50 caractères
+histoire-de-la-langue,Quel imprimeur François Ier nomme-t-il en 1543 « imprimeur royal en langue françoyse » ?,Denys Janot,"La même année, le roi crée l'Imprimerie royale.",47,moins de 50 caractères
 histoire-monnaie,Qui a dessiné la face commune des pièces en euros ?,Luc Luycx,Il travaillait à la Monnaie royale de Belgique.,47,moins de 50 caractères
 hugo-romans,"Quel mot grec, synonyme de fatalité, figure dans la préface de « Notre-Dame de Paris » ?",Ananké,Il annonce le grand thème du roman : le destin.,47,moins de 50 caractères
 humanisme-et-francois-ier,"Quelle rançon la France verse-t-elle pour récupérer les fils du roi, retenus en otages ?",Deux millions d'écus d'or,Les enfants rentrent en France en juillet 1530.,47,moins de 50 caractères
@@ -6363,10 +6511,12 @@ instruments-traditionnels,Dans quelle région le couple biniou-bombarde est-il r
 internet-et-le-web,Comment s'intitule la toute première vidéo publiée sur YouTube ?,Me at the zoo,Jawed Karim l'a mise en ligne le 23 avril 2005.,47,moins de 50 caractères
 internet-et-le-web,"En quelle année Internet Explorer est-il passé sous la barre des 50 % de parts de marché, selon StatCounter ?",2010,Il avait dépassé 90 % des utilisateurs en 2001.,47,moins de 50 caractères
 intestins-et-microbiote,Quelle hormone favorise l'absorption du sodium par le côlon ?,L'aldostérone,Elle favorise aussi l'élimination du potassium.,47,moins de 50 caractères
+inventions-du-xxe-siecle,Quelle marque lança en 1930 le premier pain en tranches emballé ?,Wonder Bread,Cette marque appartenait à Interstate Bakeries.,47,moins de 50 caractères
 inventions-francaises,Qui a franchi la Manche en ballon à hydrogène en janvier 1785 ?,Jean-Pierre Blanchard,La traversée a duré un peu plus de deux heures.,47,moins de 50 caractères
 inventions-quotidien,Quel organisme a mis au point des fermetures à glissière étanches à l'air ?,La NASA,Elles équipaient des combinaisons pressurisées.,47,moins de 50 caractères
 inventions-quotidien,Quelle maison passe pour la première éclairée par une ampoule ?,"Underhill, la maison de Joseph Swan","Elle se trouvait à Low Fell, près de Gateshead.",47,moins de 50 caractères
 inventions-ratees,Sous quel nom désignait-on les premières chips américaines ?,Les Saratoga chips,Ce nom a survécu jusqu'au milieu du XXe siècle.,47,moins de 50 caractères
+inventrices,Quelle entreprise racheta celle de Bette Nesmith Graham en 1979 ?,Gillette,"Le rachat se fit pour 47,5 millions de dollars.",47,moins de 50 caractères
 isolation-thermique,Pourquoi la neige est-elle un bon isolant ?,Elle contient beaucoup d'air emprisonné entre ses cristaux,On la compare parfois à du polystyrène expansé.,47,moins de 50 caractères
 jeux-olympiques-modernes,"À qui Coubertin a-t-il emprunté la devise « Citius, Altius, Fortius » ?",Au dominicain Henri Didon,La devise a été adoptée dès le congrès de 1894.,47,moins de 50 caractères
 jeux-olympiques-modernes,"Quel skieur français a remporté toutes les épreuves alpines masculines à Grenoble, en 1968 ?",Jean-Claude Killy,Il n'était que le deuxième à réussir ce triplé.,47,moins de 50 caractères
@@ -6380,12 +6530,17 @@ jour-nuit,Quel événement a poussé la France à rétablir l'heure d'été en 1
 jour-nuit,"Combien de jours comptait une année il y a environ 350 millions d'années, d'après les coraux fossiles ?",Environ 385,Les journées duraient alors moins de 23 heures.,47,moins de 50 caractères
 kepler-lois,"En 1610, quel petit texte de Kepler rapporte ses observations des quatre lunes de Jupiter ?",La Narratio de Jovis satellitibus,Il confirmait ainsi les découvertes de Galilée.,47,moins de 50 caractères
 lacs-d-afrique,À quelle altitude s'étend le lac Victoria ?,Environ 1 133 m,Sa profondeur moyenne n'est que d'environ 40 m.,47,moins de 50 caractères
+lacs-du-grand-nord,"Selon l'Ontario, que faut-il faire si la glace est blanche ou opaque ?",Doubler l'épaisseur minimale,La glace bleue transparente est la plus solide.,47,moins de 50 caractères
 lacs-sales,À combien de mètres sous le niveau de la mer se trouve environ la surface de la mer Morte ?,Environ 430 m,C'est le point le plus bas des terres émergées.,47,moins de 50 caractères
 lanceurs-europeens,Combien de versions différentes d'Ariane 5 ont volé ?,Cinq,"Ariane 5 a volé pendant 27 ans, de 1996 à 2023.",47,moins de 50 caractères
+legendes-des-volcans,"Selon Anaxagore, au Ve siècle av. J.-C., quelle était la cause des éruptions ?",Un grand vent,"Vers 65, Sénèque proposa plutôt une combustion.",47,moins de 50 caractères
+legendes-des-volcans,"Quel jésuite, témoin d'éruptions de l'Etna et du Stromboli, expliquait les volcans par une combustion ?",Athanasius Kircher,Il reprenait une idée déjà avancée par Sénèque.,47,moins de 50 caractères
 lentilles-optique,Quelle image un miroir convexe donne-t-il ?,"Une image virtuelle, droite et réduite","En échange, il offre un champ de vision élargi.",47,moins de 50 caractères
 lentilles-optique,De combien l'asphalte chaud peut-il dépasser la température de l'air un mètre plus haut ?,Plus de 10 °C,Cet écart suffit à courber les rayons lumineux.,47,moins de 50 caractères
 litterature-jeunesse,Avec quoi Sophie fabrique-t-elle un faux thé ?,De la craie à argenterie et l'eau du chien,Elle met aussi les pieds dans de la chaux vive.,47,moins de 50 caractères
 logique-arguments-et-sophismes,Quel philosophe a écrit « L'Art d'avoir toujours raison » ?,Arthur Schopenhauer,Le titre allemand est « Eristische Dialektik ».,47,moins de 50 caractères
+logique-vrai-et-faux,Quel éditeur aida George Boole à publier ses premiers articles ?,Duncan Gregory,Il dirigeait le Cambridge Mathematical Journal.,47,moins de 50 caractères
+logique-vrai-et-faux,Quels sont les trois états de sortie d'une porte dite « à trois états » ?,"Haut, bas et haute impédance",Ces portes servent sur les bus des processeurs.,47,moins de 50 caractères
 lois-auteurs,Environ combien de plants de pois Mendel a-t-il cultivés ?,Plus de 28 000,Ses croisements se sont étalés sur huit années.,47,moins de 50 caractères
 lois-newton,Quelle méthode mathématique d'approximation porte le nom de Newton ?,Le calcul approché des racines d'une fonction,Newton a aussi généralisé la formule du binôme.,47,moins de 50 caractères
 louis-xv-louis-xvi,Pourquoi Louis XV ne dansa-t-il plus jamais en public après 1721 ?,Il avait trouvé l'expérience terrifiante,Il avait paru dans des ballets en 1720 et 1721.,47,moins de 50 caractères
@@ -6506,6 +6661,7 @@ orthographe-accents,Pourquoi les rectifications de 1990 écrivent-elles « gage�
 ouie-oreilles-et-sons,Où se trouvent les « oreilles » des grillons ?,Sur les pattes avant,Ce sont de petits tympans logés sur les tibias.,47,moins de 50 caractères
 pains-cereales-riz,"Quel officier autrichien produisit à Paris, vers 1838, des petits pains à la levure de bière ?",August Zang,La baguette apparaît dans les années 1830-1840.,47,moins de 50 caractères
 papillons,Quelles glandes de la chenille produisent la soie ?,Des glandes salivaires,"Chez la chenille, elles sont au nombre de deux.",47,moins de 50 caractères
+paradoxes-probabilites,"Selon le magicien Penn Jillette, combien de fois par jour arrive à New York un événement à « une chance sur un million » ?",Huit fois,La ville compte environ 8 millions d'habitants.,47,moins de 50 caractères
 paris-ile-de-france,Quel est le quartier administratif le plus vaste de Paris ?,La Gare,Ce quartier du 13e couvre environ 304 hectares.,47,moins de 50 caractères
 paris-ile-de-france,Quelle ville nouvelle avait été envisagée pour accueillir le stade de la Coupe du monde 1998 ?,Melun-Sénart,C'est finalement Saint-Denis qui a été retenue.,47,moins de 50 caractères
 particules-elementaires,Combien de pages comptait l'article de Gell-Mann proposant les quarks ?,Deux,"Il travaillait alors au Caltech, en Californie.",47,moins de 50 caractères
@@ -6591,6 +6747,7 @@ regions-centre-auvergne-rhone-alpes,Quel fabricant de pneus a une usine à Montl
 regions-centre-auvergne-rhone-alpes,Laquelle de ces villes est une sous-préfecture de l'Eure-et-Loir ?,Châteaudun,Les deux autres sont Dreux et Nogent-le-Rotrou.,47,moins de 50 caractères
 regions-du-sud,"Quel parfum donne-t-on aux navettes, biscuits secs du Sud ?",La fleur d'oranger,On trouve aussi dans le Sud la pompe à l'huile.,47,moins de 50 caractères
 regions-france,Combien de départements compte la région Normandie ?,Cinq,"Calvados, Eure, Manche, Orne et Seine-Maritime.",47,moins de 50 caractères
+rendu-de-monnaie,"Quelles pièces en euros sont bimétalliques, avec un anneau et un cœur de couleurs différentes ?",Celles de 1 € et de 2 €,L'anneau de la pièce de 2 € est en cupronickel.,47,moins de 50 caractères
 reptiles-de-france,Quelle forme a la pupille des couleuvres de France ?,Ronde,Les vipères ont une pupille en fente verticale.,47,moins de 50 caractères
 reptiles-volants-marins,Dans quelle province chinoise le biote de Jehol a-t-il livré des centaines de ptérosaures ?,Le Liaoning,Les fossiles y gardent souvent des tissus mous.,47,moins de 50 caractères
 reptiles-volants-marins,Combien de grands ichtyosaures a-t-on dégagés dans le gisement de Shonisaurus ?,37,Ils dateraient d'environ 227 millions d'années.,47,moins de 50 caractères
@@ -6640,6 +6797,7 @@ structure-atome,"Quelle unité, égale à 10⁻¹⁰ mètre, sert souvent à exp
 structure-atome,Quel est l'ordre de grandeur de la masse d'un atome ?,10⁻²⁶ kg,"Sa taille, elle, est de l'ordre de 10⁻¹⁰ mètre.",47,moins de 50 caractères
 systeme-lymphatique-et-immunite,Quels sont les quatre signes de l'inflammation ?,"Rougeur, chaleur, douleur et gonflement",L'inflammation fait partie de l'immunité innée.,47,moins de 50 caractères
 telecommunications,Combien de figures différentes le télégraphe Chappe pouvait-il former ?,196,Seules 92 d'entre elles servaient aux dépêches.,47,moins de 50 caractères
+telegraphe-chappe,"Quel nom la Convention donna-t-elle à Condé-sur-l'Escaut après sa reprise, en 1794 ?",Nord-Libre,Le décret repartit par télégraphe le soir même.,47,moins de 50 caractères
 telephone-et-telephones-portables,"Qu'a fabriqué Bell après l'attentat contre le président Garfield, en 1881 ?",Un détecteur de métaux pour trouver la balle,L'appareil n'a pas réussi à localiser la balle.,47,moins de 50 caractères
 telescopes,Pourquoi l'interféromètre reliant les deux télescopes Keck a-t-il été arrêté en 2012 ?,Faute de financement,Il combinait leur lumière sur une base de 85 m.,47,moins de 50 caractères
 telescopes-spatiaux,Quelle planète fut la première de taille terrestre trouvée par TESS dans une zone habitable ?,TOI-700 d,Sa découverte a été annoncée le 6 janvier 2020.,47,moins de 50 caractères
@@ -6766,6 +6924,9 @@ big-bang,Quel problème d'âge l'expansion posait-elle dans les années 1940 ?,L
 big-bang,Quelle finesse d'image avait WMAP pour cartographier le fond diffus ?,13 minutes d'arc,"Elle a succédé au satellite COBE, lancé en 1989.",48,moins de 50 caractères
 biodiversite-reserves,Pourquoi recherchait-on le duvet du grand pingouin en Europe au XVIe siècle ?,Pour garnir des oreillers,Les collectionneurs convoitaient aussi ses œufs.,48,moins de 50 caractères
 bois-papier,Quelles fibres Cai Lun conseillait-il surtout pour faire du papier ?,Le lin et le chanvre,Il citait aussi le bambou et l'écorce de mûrier.,48,moins de 50 caractères
+bouliers-et-abaques,"Dans quel sens les Égyptiens déplaçaient-ils leurs cailloux de calcul, selon Hérodote ?",De droite à gauche,On ne connaît aucune image de l'abaque égyptien.,48,moins de 50 caractères
+bouliers-et-abaques,Pourquoi certains bouliers géorgiens auraient-ils eu 20 perles par rang ?,On y comptait aussi avec les orteils,Cette anecdote est rapportée par Lev Kirischian.,48,moins de 50 caractères
+bouliers-et-abaques,Combien de faces gravées portait chacun des bâtons de Napier d'origine ?,Quatre,Chaque face portait une table de multiplication.,48,moins de 50 caractères
 bretagne-et-regions-de-l-ouest,Dans quel département se trouve le parc du Puy du Fou ?,La Vendée,On l'a élu meilleur parc d'attractions au monde.,48,moins de 50 caractères
 calendriers-astronomie,À quel moment commence un jour du calendrier hébraïque ?,Au coucher du soleil,Cette règle s'appuie sur un verset de la Genèse.,48,moins de 50 caractères
 calories-energie-aliments,Dans quelles conditions mesure-t-on le métabolisme de base ?,"À jeun, au repos et à une température neutre",C'est la dépense minimale nécessaire pour vivre.,48,moins de 50 caractères
@@ -6858,6 +7019,7 @@ creatures-legendes-d-asie,"Que ne fait jamais le dragon chinois, contrairement a
 cristaux-pierres-precieuses,"Depuis quand, selon des textes chinois de la route de la soie, attribue-t-on aux rubis un pouvoir protecteur ?",Depuis le IIe siècle av. J.-C. au moins,Des guerriers chinois en ornaient leurs armures.,48,moins de 50 caractères
 croisades,Quel conseiller de Philippe le Bel dirigea l'arrestation des Templiers ?,Guillaume de Nogaret,L'opération fut menée dans le plus grand secret.,48,moins de 50 caractères
 croisades,Contre qui fut menée la croisade des Albigeois (1209-1229) ?,Les cathares,On l'appelle aussi croisade contre les cathares.,48,moins de 50 caractères
+croissance-exponentielle,Quelle est la plus petite différence de niveau sonore que l'oreille humaine perçoit ?,Environ 1 décibel,C'est l'une des raisons du choix de cette unité.,48,moins de 50 caractères
 crustaces-et-coquillages,Quel poids peut atteindre un crabe de cocotier adulte ?,Jusqu'à 4 kg,Ses pattes étendues peuvent couvrir environ 1 m.,48,moins de 50 caractères
 crustaces-et-coquillages,Quels sens manquent à la moule ?,La vue et l'ouïe,Son système nerveux se résume à trois ganglions.,48,moins de 50 caractères
 cryptographie-et-codes-secrets,"Dans quelle institution de Bagdad travaillait Al-Kindi, pionnier du décryptage ?",La Maison de la sagesse,Ibn al-Nadim lui attribuait au moins 260 livres.,48,moins de 50 caractères
@@ -6882,6 +7044,7 @@ detecteurs,Quelle origine Enrico Fermi a-t-il proposée en 1949 pour les rayons 
 dieux-romains-et-etrusques,Sous quels surnoms Vulcain protège-t-il des incendies ?,Mitis et Quietus,Ils signifient « le doux » et « le tranquille ».,48,moins de 50 caractères
 dinosaures-a-plumes-premiers-oiseaux,Quel os en forme de boomerang l'archéoptéryx partageait-il avec les oiseaux ?,La furcula,Elle provient de la soudure des deux clavicules.,48,moins de 50 caractères
 dinosaures-a-plumes-premiers-oiseaux,"Quel dinosaure fut, en 1876, le premier restitué avec des plumes ?",Le compsognathus,On doit cette restitution à Thomas Henry Huxley.,48,moins de 50 caractères
+dirigeables-et-aerostats,En quoi la nacelle d'une montgolfière est-elle traditionnellement tressée ?,En osier ou en rotin,Sa souplesse amortit les chocs à l'atterrissage.,48,moins de 50 caractères
 distances-astronomiques,À quelle distance Bessel plaçait-il 61 du Cygne ?,"Environ 10,4 années-lumière","La distance réelle avoisine 11,2 années-lumière.",48,moins de 50 caractères
 distances-astronomiques,Combien de fois Gaia doit-il observer chaque étoile en moyenne ?,Environ 70 fois,La mission était prévue pour cinq ans au départ.,48,moins de 50 caractères
 donnees-unites-numeriques,Comment appelle-t-on le fait de présenter de vieux produits comme du « cloud » ?,Le « cloud washing »,IBM et Oracle ont été accusés de cette pratique.,48,moins de 50 caractères
@@ -7059,8 +7222,11 @@ instruments-optique,Quel sous-marin français reçut deux périscopes en 1888-18
 instruments-traditionnels,Combien de couples de sonneurs ont concouru à Vannes en 1892 ?,63,"Le concours de Brest, en 1895, en réunissait 42.",48,moins de 50 caractères
 instruments-vent,Comment s'appelle la partie de la flûte où se trouve le trou d'embouchure ?,La tête,La flûte de concert se démonte en trois parties.,48,moins de 50 caractères
 inventions-antiquite-moyen-age,De combien l'assolement triennal aurait-il accru les récoltes médiévales ?,Jusqu'à 50 %,Il se répand en Europe à partir du VIIIe siècle.,48,moins de 50 caractères
+inventions-du-xxe-siecle,"Quel fut le premier produit vendu à utiliser des transistors, en 1953 ?",Des appareils auditifs,La première radio à transistors suivit dès 1954.,48,moins de 50 caractères
+inventions-du-xxe-siecle,"Dans quel État américain le snowboard s'est-il popularisé grâce à Jake Burton, en 1978 ?",Le Vermont,"Le skateboard, lui, a la Californie pour patrie.",48,moins de 50 caractères
 inventions-quotidien,Pour quels malades John Gorrie refroidissait-il l'air d'un hôpital de Floride ?,Des malades de la fièvre jaune,Sa machine ressemblait au projet d'Oliver Evans.,48,moins de 50 caractères
 inventions-ratees,"Sous quelle catégorie le Sinclair C5 était-il vendu, sans permis ni casque obligatoire ?",Un cycle à assistance électrique,Ni assurance ni vignette n'étaient donc exigées.,48,moins de 50 caractères
+inventrices,À quoi ressemblait la solution trouble d'où Stephanie Kwolek tira le futur Kevlar ?,À du babeurre,Une solution de ce genre était d'habitude jetée.,48,moins de 50 caractères
 jeux-et-sports-traditionnels,Quelle grande place iranienne fut bâtie au XVIIe siècle comme terrain de polo ?,"La place Naqsh-e Jahan, à Ispahan",Elle a été construite sous le règne d'Abbas Ier.,48,moins de 50 caractères
 jeux-olympiques-antiques,"Que recevait une gagnante des jeux d'Héra, en plus d'une couronne d'olivier ?",Un portrait dressé sur le site,"La piste mesurait 500 pieds, soit environ 160 m.",48,moins de 50 caractères
 jeux-olympiques-modernes,Dans quel cours d'eau se sont disputées les épreuves de natation des Jeux de 1900 ?,La Seine,Elles se nageaient entre Courbevoie et Asnières.,48,moins de 50 caractères
@@ -7069,6 +7235,7 @@ jeux-video,Quelle carte d'arcade de 1979 affichait des sprites multicolores sur 
 josephine-marie-louise,Quel fils naturel Hortense a-t-elle eu en 1811 ?,Charles de Morny,Il est né de sa liaison avec Charles de Flahaut.,48,moins de 50 caractères
 lacs-d-afrique,Depuis quelle année le lac Tana est-il une réserve de biosphère de l'UNESCO ?,2015,Le lac couvre environ 3 000 km² en saison sèche.,48,moins de 50 caractères
 lacs-de-cratere,Par-dessus quel obstacle l'eau soulevée par le gaz du lac Nyos est-elle passée ?,Un promontoire de 80 m de haut,Le niveau du lac a ensuite baissé d'environ 1 m.,48,moins de 50 caractères
+lacs-du-grand-nord,"Quel poisson pêche-t-on sur la glace à Sainte-Anne-de-la-Pérade, sans permis ni limite de prises ?",Le poulamon atlantique,On le surnomme le « petit poisson des chenaux ».,48,moins de 50 caractères
 lacs-sales,"Sur quel continent se trouve l'étang Don Juan, l'un des plans d'eau les plus salés du monde ?",L'Antarctique,Il se trouve dans les vallées sèches de McMurdo.,48,moins de 50 caractères
 lacs-sales,"Comment appelle-t-on un lac salé situé au-dessus de la ligne des marées, où s'accumulent des évaporites ?",Une sebkha,"Le chott, lui, désigne un lac asséché du Sahara.",48,moins de 50 caractères
 langues-anciennes-et-disparues,À quelle famille de langues l'étrusque appartient-il ?,À aucune famille connue,On ne lui connaît ni langue mère ni descendante.,48,moins de 50 caractères
@@ -7090,6 +7257,7 @@ lichens-mousses-et-moisissures,Quelle couleur ont la plupart des lichens toxique
 lichens-mousses-et-moisissures,"Où les lichens poussent-ils le plus souvent, d'après Vikidia ?",Sur les rochers et les troncs,Ils supportent même l'étage alpin et la toundra.,48,moins de 50 caractères
 lichens-mousses-et-moisissures,"De combien la sphaigne Sphagnum fallax peut-elle pousser en un an, en plein soleil ?",32 cm,Les droséras accompagnent souvent les sphaignes.,48,moins de 50 caractères
 logique-arguments-et-sophismes,"Selon le paradoxe du lieu de Zénon, que doit-il exister si le lieu est quelque chose ?","Un lieu de ce lieu, et ainsi à l'infini",Aristote rapporte cet argument dans sa Physique.,48,moins de 50 caractères
+logique-vrai-et-faux,"De quel personnage Mary Everest, l'épouse de George Boole, était-elle la nièce ?",Sir George Everest,Ils se marièrent le 11 septembre 1855 à Wickwar.,48,moins de 50 caractères
 lois-auteurs,Combien de caractères du pois Mendel a-t-il suivis ?,Sept,Chacun existait sous deux formes bien tranchées.,48,moins de 50 caractères
 loki-et-les-ruses-des-dieux-nordiques,Quelle trace d'un culte rendu à Loki a-t-on retrouvée ?,Aucune,On le présente plutôt comme le farceur des Ases.,48,moins de 50 caractères
 loki-et-les-ruses-des-dieux-nordiques,Quel acteur incarne Loki dans les films Marvel ?,Tom Hiddleston,"Dans ces films, Loki est le fils adoptif d'Odin.",48,moins de 50 caractères
@@ -7157,6 +7325,7 @@ mythologie-nordique,Comment s'appelle le pont arc-en-ciel qui relie Asgard aux a
 mythologies-monde,Tous les combien d'années les Aztèques célébraient-ils la cérémonie du Feu nouveau ?,52 ans,Le dieu du feu Xiuhtecuhtli présidait ce rituel.,48,moins de 50 caractères
 mythologies-monde,"Pourquoi Izanami ne put-elle quitter le Yomi, le monde des morts ?",Elle avait mangé de la nourriture cuite là-bas,Izanagi boucha l'entrée du Yomi avec une pierre.,48,moins de 50 caractères
 mythologies-monde,"Sur quelle montagne de Kyushu descendit Ninigi, petit-fils d'Amaterasu ?",Le mont Takachiho,Il reçut des épis de riz pour cultiver la terre.,48,moins de 50 caractères
+naissance-des-montagnes,Quels animaux marins ont laissé des fragments dans les calcaires du sommet de l'Everest ?,Des trilobites et des crinoïdes,On y a aussi reconnu des fragments d'ostracodes.,48,moins de 50 caractères
 natalite-esperance-de-vie,Quelle part des bébés mouraient avant un an en France en 2015 ?,"Environ 0,4 %","Cela représente 3,5 décès pour 1 000 naissances.",48,moins de 50 caractères
 natalite-esperance-de-vie,Quel vaccin a contribué à la hausse de l'espérance de vie en France au début du XIXe siècle ?,Le vaccin contre la variole,"Vers 1810, l'espérance de vie avoisinait 37 ans.",48,moins de 50 caractères
 navires-grandes-decouvertes,"Quel navire était le plus rapide de la flotte de Colomb, selon la World History Encyclopedia ?",La Niña,Elle combinait voiles carrées et voiles latines.,48,moins de 50 caractères
@@ -7179,6 +7348,8 @@ oiseaux-migrateurs,"Combien de jours a duré le vol sans escale de 13 035 km d'u
 ondes-electromagnetiques,Pourquoi Röntgen appela-t-il ses rayons « X » ?,Le X désigne une inconnue en mathématiques,On les appelait alors plutôt « rayons Röntgen ».,48,moins de 50 caractères
 ondes-radio,Que représente le logo du Bluetooth ?,"Deux runes, initiales de Harald Bluetooth",Il combine les runes Hagalaz (H) et Berkano (B).,48,moins de 50 caractères
 ondes-radio,Combien de fois par seconde le Bluetooth peut-il changer de fréquence ?,Jusqu'à 1 600 fois,"Il saute entre 79 sous-canaux autour de 2,4 GHz.",48,moins de 50 caractères
+onomatopees,Quel écrivain a forgé « tattarrattat » pour un coup frappé à la porte ?,James Joyce,"Le mot apparaît dans « Ulysse », publié en 1922.",48,moins de 50 caractères
+onomatopees,Quel animal fait « miāo » en mandarin ?,Le chat,Le mot ressemble beaucoup au « miaou » français.,48,moins de 50 caractères
 opera-italien,"Quelle œuvre fut la dernière composition de Verdi, achevée en 1897 ?",Un « Stabat Mater »,Elle fait partie de ses « Quattro pezzi sacri ».,48,moins de 50 caractères
 or-ruees-vers-l-or,À quelle planète les alchimistes associaient-ils le cuivre ?,Vénus,Ce lien rappelait l'éclat et la beauté du métal.,48,moins de 50 caractères
 oracles-sanctuaires-et-religion-grecque,"À quel verbe grec les anciens rattachaient-ils le nom de Pythô, l'ancien nom de Delphes ?",Pourrir,Pythie signifie « prêtresse d'Apollon Pythien ».,48,moins de 50 caractères
@@ -7197,6 +7368,8 @@ os-articulations,"Que signifie « hyalin », le nom du principal cartilage du co
 palais-residences-royales,Quel musée de Schönbrunn expose la collection des voitures impériales ?,Le Wagenburg,Il occupe l'ancienne école d'équitation d'hiver.,48,moins de 50 caractères
 palais-residences-royales,Que signifie le mot « harem » ?,« Interdit » ou « privé »,Le harem de Topkapı comptait plus de 400 pièces.,48,moins de 50 caractères
 paleontologues-et-grandes-fouilles,Quel dinosaure a été rebaptisé en l'honneur de Gideon Mantell ?,Mantellisaurus,Il s'appelait d'abord Iguanodon atherfieldensis.,48,moins de 50 caractères
+paradoxes-probabilites,Quelle émission de télévision a testé le problème de Monty Hall ?,MythBusters,L'épisode s'intitulait « Wheel of Mythfortune ».,48,moins de 50 caractères
+paradoxes-probabilites,Que néglige-t-on d'habitude dans le calcul du paradoxe des anniversaires ?,"Les années bissextiles, les jumeaux et les saisons",Le modèle suppose 365 jours également probables.,48,moins de 50 caractères
 particules-elementaires,Combien de sortes de gluons existe-t-il ?,Huit,Ils ne diffèrent que par leur charge de couleur.,48,moins de 50 caractères
 particules-elementaires,Que révèlent les oscillations des neutrinos ?,Que les neutrinos ont une masse,Le Modèle standard ne prévoyait pas cette masse.,48,moins de 50 caractères
 patisseries-et-desserts,Quelle quantité de dulce de leche un Argentin mange-t-il en moyenne chaque année ?,Environ 3 kg,"On le tartine, et il garnit aussi les alfajores.",48,moins de 50 caractères
@@ -7271,6 +7444,7 @@ production-electricite,Quel satellite a été alimenté en 1958 par des cellules
 production-electricite,Pourquoi transporte-t-on l'électricité sous très haute tension ?,Pour réduire les pertes par effet Joule,Doubler la tension divise ces pertes par quatre.,48,moins de 50 caractères
 production-electricite,Quelle est la tension normalisée de la basse tension en France depuis 1986 ?,230/400 V,Elle a remplacé le 220/380 V généralisé en 1956.,48,moins de 50 caractères
 pulsars-quasars,Que montrent les cartes de pulsars gravées sur les plaques Pioneer et le disque d'or Voyager ?,La position du Soleil par rapport à 14 pulsars,Chaque pulsar y est reconnaissable à sa période.,48,moins de 50 caractères
+pythagore-et-thales,Comment Thalès se serait-il enrichi pour prouver l'utilité de la philosophie ?,En louant tous les pressoirs à olives avant une grosse récolte,Il les reloua plus cher au moment de la récolte.,48,moins de 50 caractères
 radio-television,"Dans combien de villes françaises a-t-on manifesté le 14 juillet 1942, à l'appel de la BBC ?",71,On a compté environ 150 000 manifestants à Lyon.,48,moins de 50 caractères
 radiotelescopes,Quel astronome a remarqué le signal Wow! en relisant les relevés du radiotélescope Big Ear ?,Jerry Ehman,Il l'a repéré quelques jours après sa réception.,48,moins de 50 caractères
 ragnarok,À quel Titan grec compare-t-on souvent Fenrir ligoté ?,Prométhée,Tous deux sont enchaînés et punis par les dieux.,48,moins de 50 caractères
@@ -7285,6 +7459,8 @@ regimes-alimentaires,Quelle île a frappé les chercheurs de l'étude des sept p
 regimes-alimentaires,Dans quel pays environ 12 % des habitants sont-ils végétariens ?,Israël,Cela représente environ un million de personnes.,48,moins de 50 caractères
 regimes-alimentaires,"Selon César, quels animaux la tradition des druides interdisait-elle de chasser et de manger ?","Le lièvre, la poule et l'oie",César le rapporte dans « La Guerre des Gaules ».,48,moins de 50 caractères
 regions-du-sud,Quelle distance sépare la Corse de la Sardaigne ?,Environ 14 km,L'île se trouve à environ 170 km au sud de Nice.,48,moins de 50 caractères
+rendu-de-monnaie,"Que représente la face commune des pièces de 1, 2 et 5 centimes ?","L'Europe sur un globe, face à l'Afrique et l'Asie",Les autres pièces portent une carte de l'Europe.,48,moins de 50 caractères
+rendu-de-monnaie,Une remise de 20 % suivie d'une remise de 10 % équivaut à quelle remise unique ?,28 %,"Les remises se multiplient : 0,80 × 0,90 = 0,72.",48,moins de 50 caractères
 reptiles,Comment s'appelle le scientifique qui étudie les reptiles et les amphibiens ?,L'herpétologue,"Le mot vient du grec herpeton, « ce qui rampe ».",48,moins de 50 caractères
 reptiles-volants-marins,À quoi ressemblait la coquille des œufs de ptérosaures ?,"Souple, comme chez les lézards",Cinq œufs de Hamipterus ont été décrits en 2014.,48,moins de 50 caractères
 reptiles-volants-marins,De quoi Darwinopterus robustidens était-il un chasseur spécialisé ?,Des coléoptères,Les ptérosaures avaient des régimes très variés.,48,moins de 50 caractères
@@ -7355,6 +7531,7 @@ telecommunications,Quelle distance séparait en général deux stations du tél�
 telecommunications,"Quels résultats le télégraphe Chappe a-t-il un temps transmis, en plus des messages officiels ?",Ceux de la loterie nationale,Le réseau restait réservé à l'État et à l'armée.,48,moins de 50 caractères
 telecommunications,Quel nom donne-t-on au téléphone américain mis à l'essai en 1965 qui transmettait aussi l'image ?,Le Picturephone,Union Carbide a commencé à le tester en juillet.,48,moins de 50 caractères
 telecommunications,"Combien de satellites géostationnaires bien placés suffisent pour couvrir le globe, hors pôles ?",Trois,Ils couvrent la Terre entre 80° nord et 80° sud.,48,moins de 50 caractères
+telegraphe-chappe,"Sur quelle ligne se trouvait la tour Chappe restaurée de Saint-Marcan, en Ille-et-Vilaine ?",Paris–Brest,Elle domine le village et fonctionne de nouveau.,48,moins de 50 caractères
 telephone-et-telephones-portables,En quelle année Antonio Meucci est-il mort ?,1889,L'Italie a émis un timbre à son effigie en 2003.,48,moins de 50 caractères
 telephone-et-telephones-portables,Combien de minutes de conversation offrait le Motorola DynaTAC 8000X ?,60 minutes,Il fallait ensuite dix heures pour le recharger.,48,moins de 50 caractères
 telephone-et-telephones-portables,"Combien de téléphones mobiles étaient en service en France en 2008, selon l'Arcep ?",Plus de 53 millions,Cela représentait environ 84 % de la population.,48,moins de 50 caractères
@@ -7481,6 +7658,7 @@ biotechnologies-et-ogm,Que faisaient les sélectionneurs à partir de 1940 pour 
 biotechnologies-et-ogm,Quel texte européen de 1997 interdit les modifications du génome humain transmissibles ?,La convention d'Oviedo,C'est son article 13 qui pose cette interdiction.,49,moins de 50 caractères
 bois-papier,"Combien de fois, en moyenne, peut-on recycler du papier ?",Environ cinq fois,Chaque cycle fait perdre environ 10 % de matière.,49,moins de 50 caractères
 bois-papier,Que signifie le mot japonais « origami » ?,Plier le papier,"On plie une seule pièce, sans découper ni coller.",49,moins de 50 caractères
+bouliers-et-abaques,Quel nom arabe porte la multiplication par jalousie ?,Shabakh,Ce mot et l'italien « gelosia » ont le même sens.,49,moins de 50 caractères
 calendriers-astronomie,Lequel de ces jours de la semaine ne peut jamais être celui de Roch Hachana ?,Le mercredi,Le dimanche et le vendredi sont eux aussi exclus.,49,moins de 50 caractères
 canaux-ecluses,En quelle année le canal du Midi a-t-il été ouvert à la navigation ?,1681,Le voyage inaugural partit de Toulouse vers Sète.,49,moins de 50 caractères
 capitales-d-amerique,Comment s'appelait Fredericton jusqu'en 1785 ?,Pointe Sainte-Anne,Le gouverneur Thomas Carleton la rebaptisa alors.,49,moins de 50 caractères
@@ -7594,6 +7772,7 @@ deserts-monde,"Où se trouvent les plus grandes dunes en croissant du monde, lar
 deserts-monde,De quel mot arabe vient le nom « fennec » ?,Fanak,Ce mot arabe aurait lui-même une origine persane.,49,moins de 50 caractères
 dieux-grecs,Quels animaux le bébé Héraclès étouffa-t-il dans son berceau ?,Deux serpents,"Héra, jalouse, les avait envoyés contre l'enfant.",49,moins de 50 caractères
 dieux-romains-et-etrusques,"Combien de fois le temple de Janus fut-il fermé sous Auguste, selon Suétone ?",Trois,Ses portes restaient ouvertes en temps de guerre.,49,moins de 50 caractères
+dirigeables-et-aerostats,Combien d'allers-retours au-dessus de l'Atlantique le Hindenburg fit-il en 1936 ?,17,Dix le menèrent aux États-Unis et sept au Brésil.,49,moins de 50 caractères
 douleur-chaleur-froid-piment,À quelle vitesse les fibres A delta conduisent-elles le message de la douleur ?,Environ 20 m/s,Elles déclenchent les réflexes de retrait rapide.,49,moins de 50 caractères
 douleur-chaleur-froid-piment,Dans quelle couche de la moelle épinière se trouve la substance gélatineuse ?,La lame II,Elle régule l'arrivée des messages de la douleur.,49,moins de 50 caractères
 drapeaux-asie-amerique,Combien de rayons rouges compte le soleil du pavillon de la marine japonaise ?,16,"Adopté en 1889, ce pavillon a été repris en 1954.",49,moins de 50 caractères
@@ -7644,6 +7823,8 @@ festivals-de-cinema,Comment les Occidentaux présentaient-ils la Berlinale à sa
 festivals-de-cinema,Combien de films détiennent le record de 11 Oscars ?,Trois,« West Side Story » les suit avec dix statuettes.,49,moins de 50 caractères
 fibre-optique-cables,Quelle matière naturelle isolait les premiers câbles sous-marins ?,La gutta-percha,William Montgomerie l'avait introduite en Europe.,49,moins de 50 caractères
 fleurs-monde,"Comment appelait-on le message secret fait d'objets et de fleurs, venu de l'Empire ottoman ?",Le sélam,Le destinataire le déchiffrait grâce à des rimes.,49,moins de 50 caractères
+fleuves-afrique-asie,D'où vient la teinte qui a donné son nom au fleuve Jaune ?,Du lœss et des limons qu'il charrie,Sa forte turbidité lui donne une couleur boueuse.,49,moins de 50 caractères
+fleuves-afrique-asie,Quelle idée Stanley a-t-il réfutée en naviguant sur le Congo ?,Que le Lualaba soit la source du Nil,Il fut le premier Européen à parcourir le fleuve.,49,moins de 50 caractères
 fleuves-et-rivieres,Quelle est la plus longue rivière qui se jette dans la Loire ?,L'Allier,"Elle mesure 410 km, contre 372 km pour la Vienne.",49,moins de 50 caractères
 fleuves-et-rivieres,Pourquoi le Valais a-t-il commencé à endiguer le Rhône au XIXe siècle ?,Pour protéger les habitants et la voie ferrée du Simplon,"Avant 1863, le fleuve changeait souvent de cours.",49,moins de 50 caractères
 foie-reins,Quelle glande fabrique l'hormone qui règle la quantité d'eau gardée par les reins ?,L'hypophyse,Cette hormone s'appelle l'hormone antidiurétique.,49,moins de 50 caractères
@@ -7723,6 +7904,8 @@ heros-grecs,Combien de vers compte environ l'Iliade ?,Plus de 15 000,"L'Odyssée
 heros-grecs,Quelle déesse Héraclès épousa-t-il une fois admis sur l'Olympe ?,Hébé,Il reçut l'immortalité et une jeunesse éternelle.,49,moins de 50 caractères
 heros-grecs,Quelle épreuve le roi Éétès impose-t-il à Jason ?,Labourer un champ avec des taureaux crachant le feu,Jason devait ensuite y semer des dents de dragon.,49,moins de 50 caractères
 hieroglyphes-et-ecriture-egyptienne,Après quel événement la pierre de Rosette passe-t-elle aux Britanniques ?,"La capitulation française en Égypte, en 1801",Les Français l'avaient trouvée deux ans plus tôt.,49,moins de 50 caractères
+histoire-de-la-langue,"Avant 1550, quelle part des livres imprimés en France était en latin ?",Près de 80 %,"Vers 1575, cette part n'était plus que de moitié.",49,moins de 50 caractères
+histoire-de-la-langue,Quel Premier ministre signe en 1998 une circulaire sur la féminisation des noms de métiers ?,Lionel Jospin,Un guide de féminisation paraît l'année suivante.,49,moins de 50 caractères
 histoire-monnaie,Quels coquillages ont servi de monnaie en Afrique comme dans la Chine ancienne ?,Les cauris,Ce sont la plus ancienne monnaie connue en Chine.,49,moins de 50 caractères
 hugo-romans,Dans quel lycée parisien Victor Hugo fait-il ses études ?,Louis-le-Grand,Il était passé auparavant par la pension Cordier.,49,moins de 50 caractères
 hugo-romans,Dans quelle ville se trouve l'auberge des Thénardier ?,Montfermeil,C'est là que Fantine leur confie sa petite fille.,49,moins de 50 caractères
@@ -7755,6 +7938,7 @@ inventions-francaises,Quelle faveur royale les frères Montgolfier ont-ils reçu
 inventions-francaises,À qui Léon Bouly a-t-il cédé en 1894 ses droits et le nom « cinématographe » ?,Aux frères Lumière,Il ne pouvait plus payer les frais de son brevet.,49,moins de 50 caractères
 inventions-quotidien,Pourquoi une allumette de sûreté ne s'enflamme-t-elle que sur sa boîte ?,Les produits d'allumage sont partagés entre la tête et le frottoir,Lundström a breveté ce principe en Suède en 1855.,49,moins de 50 caractères
 inventions-quotidien,"Dans quel bâtiment brille l'« ampoule centenaire » de Livermore, en Californie ?",Une caserne de pompiers,Elle brûle presque sans interruption depuis 1901.,49,moins de 50 caractères
+inventrices,Qu'utilisait l'essuie-glace automatique breveté par Charlotte Bridgwood ?,Des rouleaux à la place des balais,"Comme Mary Anderson, elle n'en tira aucun argent.",49,moins de 50 caractères
 jeanne-d-arc,Quelle bataille navale de 1372 vit la destruction de la flotte anglaise ?,La bataille de La Rochelle,La flotte castillane alliée y joua un grand rôle.,49,moins de 50 caractères
 jeux-de-mots-palindromes,"Quel écrivain a créé « foultitude », de « foule » et « multitude » ?",Victor Hugo,"Edmond Rostand, lui, a inventé « ridicoculiser ».",49,moins de 50 caractères
 jeux-de-mots-palindromes,"Quel mot n'est PAS un mot-valise mais un mot composé, faute de son commun ?",Pokémon,Il assemble simplement « pocket » et « monster ».,49,moins de 50 caractères
@@ -7771,6 +7955,7 @@ jupiter,Quels éléments pourraient donner aux nuages de Jupiter leurs teintes o
 jupiter,D'où la sonde Juno tire-t-elle son énergie ?,De panneaux solaires,"Ses trois panneaux mesurent chacun 8,9 m de long.",49,moins de 50 caractères
 lacs-d-afrique,D'où vient l'essentiel de l'eau du lac Victoria ?,Des pluies tombées sur le lac,Les rivières apportent moins de 20 % de ses eaux.,49,moins de 50 caractères
 lacs-de-cratere,Quel volcan domine le lac Pavin de plus de 200 m ?,Le puy de Montchal,Ce cône a fait éruption il y a environ 7 000 ans.,49,moins de 50 caractères
+lacs-du-grand-nord,Quel monument de 1966 marque le 40e kilomètre de la route de la vie ?,L'Anneau brisé,Il fait partie de la Ceinture verte de la gloire.,49,moins de 50 caractères
 lacs-sales,Pourquoi l'étang Don Juan reste-t-il liquide jusqu'à -50 °C ?,Son eau est une saumure de chlorure de calcium,Seuls quelques microbes très résistants y vivent.,49,moins de 50 caractères
 lacs-sales,Quelle dépression saharienne cachait sous sa croûte de sel des pièges de boue redoutés en 1939-1945 ?,La dépression de Qattara,Ces fondrières pouvaient engloutir des véhicules.,49,moins de 50 caractères
 lacs-sales,Depuis quand vend-on le sel blanc de surface de Guérande sous le nom de « fleur de sel » ?,Depuis la fin des années 1930,"Le gros sel, lui, est un sel gris récolté au las.",49,moins de 50 caractères
@@ -7783,12 +7968,14 @@ langues-officielles,Quelle langue est officielle dans le plus grand nombre de pa
 langues-officielles,"Quelle langue amérindienne, officielle au Paraguay, est la seule parlée par 37 % des habitants ?",Le guarani,L'espagnol est l'autre langue officielle du pays.,49,moins de 50 caractères
 lanthanides,Quel lanthanide forme couramment un dioxyde plutôt qu'un sesquioxyde ?,Le cérium,La plupart des terres rares ont une valence de 3.,49,moins de 50 caractères
 laves-eruptions,Quel indice a permis d'estimer la chaleur de la nuée qui a détruit Saint-Pierre en 1902 ?,"Le verre a fondu, mais pas le cuivre",On en a déduit une température de 700 à 1 000 °C.,49,moins de 50 caractères
+legendes-des-volcans,Qui est le père de Konohanasakuya-hime ?,Ōyamatsumi,Il avait d'abord proposé sa fille aînée à Ninigi.,49,moins de 50 caractères
 levures-fermentations,Avec quels légumes prépare-t-on le plus souvent le kimchi ?,Le chou chinois et le radis,"On l'assaisonne de piment, d'ail et de gingembre.",49,moins de 50 caractères
 levures-fermentations,Quels peuples auraient été les premiers à faire fermenter des légumes ?,Les Chinois,On appelait autrefois la fermentation « zymose ».,49,moins de 50 caractères
 lezards-cameleons,Combien d'espèces compte la famille des geckos ?,Plus de 1 000,Ils peuplent les régions tropicales et tempérées.,49,moins de 50 caractères
 lezards-cameleons,Comment certains lézards cornus récoltent-ils l'eau de pluie ?,Leurs écailles la conduisent jusqu'à leur bouche,L'eau chemine par capillarité entre les écailles.,49,moins de 50 caractères
 lichens-mousses-et-moisissures,Que font les cellules hyalines de la sphaigne ?,"Mortes, elles stockent l'eau",Leurs parois restent étanches pendant des années.,49,moins de 50 caractères
 logique-arguments-et-sophismes,Comment s'intitule le stratagème n° 16 de Schopenhauer ?,Argument ad hominem,"Le n° 30 s'appelle, lui, « Argument d'autorité ».",49,moins de 50 caractères
+logique-vrai-et-faux,"Quels appareils modernes reposent, selon Britannica, sur la logique de Boole ?",Les ordinateurs et les centraux téléphoniques,Boole n'avait pas imaginé de telles applications.,49,moins de 50 caractères
 loki-et-les-ruses-des-dieux-nordiques,Comment Snorri Sturluson décrit-il Loki ?,Beau de visage mais mauvais d'esprit,Il le juge aussi très changeant dans sa conduite.,49,moins de 50 caractères
 lune-phases,Quelle mission a rapporté en 2024 les premiers échantillons de la face cachée ?,Chang'e 6,Sa capsule est revenue sur Terre le 25 juin 2024.,49,moins de 50 caractères
 lunes-jupiter,En combien de temps le volcanisme d'Io renouvelle-t-il entièrement sa surface ?,Quelques milliers d'années,Ses volcans projettent du soufre et de l'oxygène.,49,moins de 50 caractères
@@ -7811,6 +7998,8 @@ mars,Combien de cratères de plus de 5 km de diamètre parsèment Mars ?,Environ
 materiaux-construction,Quel pont de Plougastel-Daoulas est l'œuvre d'Eugène Freyssinet ?,Le pont Albert-Louppe,Freyssinet est aussi l'auteur des hangars d'Orly.,49,moins de 50 caractères
 materiaux-construction,À quoi sert la brique réfractaire ?,À garnir fours et cheminées,On en tapisse aussi les chaudières et les foyers.,49,moins de 50 caractères
 materiaux-quotidien,Pourquoi plonge-t-on les planches de liège dans l'eau bouillante pendant une heure ?,Pour les désinfecter et les assouplir,Le liège gonfle aussi légèrement pendant ce bain.,49,moins de 50 caractères
+mathematiciens-asie-inde,"Quelle note Hardy s'attribuait-il sur son échelle du talent, où Ramanujan obtenait 100 ?",25,Il donnait 30 à Littlewood et 80 à David Hilbert.,49,moins de 50 caractères
+mathematiciens-asie-inde,Quels nombres Seki découvrit-il avant Jacques Bernoulli ?,Les nombres de Bernoulli,Ils portent pourtant le nom de Jacques Bernoulli.,49,moins de 50 caractères
 mathematiciens-de-l-antiquite,Quel élève d'Hypatie devint évêque de Ptolémaïs en 410 ?,Synésios de Cyrène,Sept de ses lettres à Hypatie ont été conservées.,49,moins de 50 caractères
 mathematiciens-modernes,Qui a dessiné la médaille Fields ?,Robert Tait McKenzie,Ce Canadien était à la fois médecin et sculpteur.,49,moins de 50 caractères
 mathematiciens-modernes,Quel mathématicien soviétique s'opposa en 1974 à la médaille Fields de Vladimir Arnold ?,Lev Pontriaguine,Arnold était soupçonné de sympathies dissidentes.,49,moins de 50 caractères
@@ -7879,6 +8068,7 @@ odeurs-parfums-nez,Quelle part de la surface de la cavité nasale la muqueuse ol
 oiseaux-de-nos-jardins,Quel compositeur a écrit le « Catalogue d'oiseaux » ?,Olivier Messiaen,Il a étudié les chants d'oiseaux du monde entier.,49,moins de 50 caractères
 ondes-electromagnetiques,Quel nom technique porte la norme de la 4G ?,LTE,"La 5G s'appuie sur la norme NR, la 3G sur l'UMTS.",49,moins de 50 caractères
 ondes-radio,"Dans quel pays se trouve le radiotélescope FAST, de 500 m de diamètre ?",En Chine,Sa surface utile équivaut à une antenne de 300 m.,49,moins de 50 caractères
+onomatopees,Quel bruit le « pew-pew » des récits de science-fiction imite-t-il ?,Un pistolet laser,Le son est devenu un cliché des combats spatiaux.,49,moins de 50 caractères
 opera-francais-et-operette,Combien de places compte environ la salle Favart actuelle ?,Environ 1 250,Elle est classée monument historique depuis 1977.,49,moins de 50 caractères
 opera-francais-et-operette,En quelle année Charles Gounod remporte-t-il le grand prix de Rome ?,1839,"À la villa Médicis, il étudie Palestrina et Bach.",49,moins de 50 caractères
 or-ruees-vers-l-or,"Quel minerai d'argent, de formule AgCl, surnomme-t-on « argent corné » ?",La chlorargyrite,"L'argentite, elle, est un sulfure d'argent, Ag₂S.",49,moins de 50 caractères
@@ -7899,6 +8089,7 @@ ours-et-animaux-polaires,Quel statut l'UICN donne-t-elle à l'ours blanc ?,Vuln�
 palais-residences-royales,Combien d'espèces végétales abrite le palmarium de Schönbrunn ?,Environ 4 500,Cette serre mesure 111 m de long et 25 m de haut.,49,moins de 50 caractères
 palais-residences-royales,De quoi est construit le Lake Palace d'Udaipur ?,De marbre blanc et de grès jaune,"Il occupe une île rocheuse d'environ 1,6 hectare.",49,moins de 50 caractères
 papillons,Combien d'œufs pond une femelle de bombyx du mûrier ?,De 300 à 700,Elle les dépose trois jours après la fécondation.,49,moins de 50 caractères
+paradoxes-probabilites,Quel créateur d'énigmes a posé le problème du « garçon né un mardi » en 2010 ?,Gary Foshee,"Il le présenta au Gathering 4 Gardner, à Atlanta.",49,moins de 50 caractères
 pavillons-de-marine,Combien de pavillons alphabétiques compte le code international des signaux ?,26,"Ils vont d'Alpha à Zulu, une lettre par pavillon.",49,moins de 50 caractères
 peche-ressources-de-la-mer,Quels poissons vise surtout le chalut pélagique ?,"Le thon, le maquereau et l'anchois","Ce chalut est tiré entre deux eaux, loin du fond.",49,moins de 50 caractères
 peintres-impressionnistes,Où Monet se réfugie-t-il pendant la guerre de 1870 ?,En Angleterre,Il y étudie les œuvres de Constable et de Turner.,49,moins de 50 caractères
@@ -7964,6 +8155,7 @@ production-electricite,Quel équipement des Trois-Gorges est le plus grand de so
 production-electricite,Combien de pales portent la plupart des éoliennes ?,3,Un nombre impair de pales améliore l'équilibrage.,49,moins de 50 caractères
 produits-du-terroir,Dans quelle province basque se trouve le village d'Espelette ?,Le Labourd,Le village compte un peu plus de 2 000 habitants.,49,moins de 50 caractères
 produits-du-terroir,Quel surnom flatteur donne-t-on à la lentille verte du Puy ?,Le caviar végétal,On l'appelle aussi la « reine des légumineuses ».,49,moins de 50 caractères
+pythagore-et-thales,"Dans un triangle ABC, (DE) est parallèle à (BC), avec AD = 2, AB = 5 et DE = 3. Combien vaut BC ?","7,5",Le petit triangle est réduit dans le rapport 2/5.,49,moins de 50 caractères
 radio-television,Quel nom porte depuis 1966 l'ancienne Radio Luxembourg ?,RTL,Elle avait commencé à émettre vers Paris en 1933.,49,moins de 50 caractères
 ragnarok,Quel lien de parenté unit Fenrir aux loups Sköll et Hati ?,Il est leur père,Hati porte d'ailleurs le surnom de Hróðvitnisson.,49,moins de 50 caractères
 rayonnements,Quelle part de son FPS une crème « résistante à l'eau » doit-elle garder après immersion ?,Au moins 50 %,Il faut quand même en remettre après la baignade.,49,moins de 50 caractères
@@ -8035,6 +8227,7 @@ symetries-et-pavages,Où se trouve le musée qui réunit la plus grande collecti
 systeme-lymphatique-et-immunite,Quelle est la cause la plus fréquente d'un ganglion qui gonfle ?,Une infection,La maladie des griffes du chat en est un exemple.,49,moins de 50 caractères
 telecommunications,Quel organisme est créé en 1979 pour les communications des navires par satellite ?,Inmarsat,"La même année, Tokyo ouvre son réseau cellulaire.",49,moins de 50 caractères
 telecommunications,Quelle bande de fréquences sert surtout à la radionavigation par satellite ?,La bande L,La bande Ku sert plutôt à diffuser la télévision.,49,moins de 50 caractères
+telegraphe-chappe,Quelle tour Chappe restaurée se dresse près du château du Haut-Barr ?,Celle de Saverne,Elle faisait partie de la ligne Paris–Strasbourg.,49,moins de 50 caractères
 telescopes,"Que pourrait en principe distinguer l'interféromètre du VLT, avec sa résolution visée ?",Un astronaute sur la Lune,"Sa résolution visée atteint 0,0005 seconde d'arc.",49,moins de 50 caractères
 telescopes,Combien de segments hexagonaux composent le miroir principal de l'ELT ?,798,"Chacun mesure environ 1,45 m et 5 cm d'épaisseur.",49,moins de 50 caractères
 temperatures,"Qui inventa le thermomètre à mercure, vers 1714 ?",Daniel Gabriel Fahrenheit,Il remplaça l'alcool des thermomètres florentins.,49,moins de 50 caractères

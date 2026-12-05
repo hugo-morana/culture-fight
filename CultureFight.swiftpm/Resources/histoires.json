@@ -8720,5 +8720,185 @@
    "baobarde",
    "creolancier"
   ]
+ },
+ {
+  "id": "oilien",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Chevalier ancien d'Homéropolis, Oïlien parle encore le français d'il y a mille ans. Il connaît les serments de Strasbourg, la langue d'oïl et la langue d'oc, l'ordonnance de Villers-Cotterêts, l'Académie française et l'évolution du français. Latinquisiteur est son ancêtre ; Patoisard son cousin.",
+  "liens": [
+   "latinquisiteur",
+   "patoisard"
+  ]
+ },
+ {
+  "id": "onomatopoete",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Poète bruyant d'Homéropolis, Onomatopoète fait boum, crac et miaou à chaque vers. Il connaît les onomatopées, les cris des animaux dans toutes les langues, les mots nés de bruits et les bruits de bande dessinée. Calembourrin rit avec lui ; Bruitagent les met en son.",
+  "liens": [
+   "calembourrin",
+   "bruitagent"
+  ]
+ },
+ {
+  "id": "caisserole",
+  "pays": "calculie",
+  "lieu": "L'Arène des Tables",
+  "histoire": "Caissier de l'Arène des Tables, Caisserole rend la monnaie avant qu'on ait fini de payer. Il connaît le rendu de monnaie, les prix, les promotions, les soldes, les prix au kilo et les astuces de calcul au marché. Pourcentinelle calcule ses remises ; Tirelirion compte ses pièces.",
+  "liens": [
+   "pourcentinelle",
+   "tirelirion"
+  ]
+ },
+ {
+  "id": "exponentitan",
+  "pays": "calculie",
+  "lieu": "La Bibliothèque infinie",
+  "histoire": "Géant de la Bibliothèque infinie, Exponentitan grandit de plus en plus vite. Il connaît la légende des grains de riz sur l'échiquier, la croissance exponentielle, les logarithmes, l'échelle de Richter et les décibels. Puissantor l'admire ; Infinitor le trouve encore petit.",
+  "liens": [
+   "puissantor",
+   "infinitor"
+  ]
+ },
+ {
+  "id": "hypotenusaure",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Dinosaure savant de Pythagopolis, Hypoténusaure calcule le plus long côté en un coup d'œil. Il connaît le théorème de Pythagore, celui de Thalès, l'hypoténuse, les triplets 3-4-5 et la mesure des hauteurs grâce aux ombres. Pythagorgone l'a éduqué ; Polygonaute trace ses triangles.",
+  "liens": [
+   "pythagorgone",
+   "polygonaute"
+  ]
+ },
+ {
+  "id": "boulieros",
+  "pays": "calculie",
+  "lieu": "Les Portes du Reste",
+  "histoire": "Héros des Portes du Reste, Bouliéros calcule plus vite qu'une calculatrice avec son boulier. Il connaît le boulier, l'abaque, les jetons romains, le soroban japonais, la multiplication par jalousie et les bâtons de Napier. Romanumérus l'utilise ; Processeigneur le trouve lent.",
+  "liens": [
+   "romanumerus",
+   "processeigneur"
+  ]
+ },
+ {
+  "id": "booleopard",
+  "pays": "calculie",
+  "lieu": "L'Arène des Tables",
+  "histoire": "Félin de l'Arène des Tables, Booléopard ne répond que par vrai ou faux. Il connaît la logique, George Boole, le ET, le OU, le NON, les tables de vérité et leur rôle dans les ordinateurs. Labyrinthier le suit ; Bitking utilise ses règles.",
+  "liens": [
+   "labyrinthier",
+   "bitking"
+  ]
+ },
+ {
+  "id": "coincidator",
+  "pays": "calculie",
+  "lieu": "L'Arène des Tables",
+  "histoire": "Gladiateur surprenant de l'Arène des Tables, Coïncidator gagne là où on croyait qu'il perdrait. Il connaît le paradoxe des anniversaires, le problème de Monty Hall, l'erreur du joueur et les coïncidences moins rares qu'on le croit. Dé-Sabreur lance ses dés ; Biaisarde l'aide à tromper.",
+  "liens": [
+   "de-sabreur",
+   "biaisarde"
+  ]
+ },
+ {
+  "id": "ramanujinn",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Génie de Pythagopolis, Ramanujinn trouve des formules en rêvant. Il connaît Ramanujan, Aryabhata, Brahmagupta, Liu Hui, Seki Takakazu et les mathématiques indiennes et chinoises. Gaussaire admire ses intuitions ; Zérhéros lui doit le zéro.",
+  "liens": [
+   "gaussaire",
+   "zerheros"
+  ]
+ },
+ {
+  "id": "laserpent",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Serpent de Pythagopolis, Laserpent découpe tout avec son regard lumineux. Il connaît le laser, le plastique, le transistor, la fermeture éclair, le stylo à bille, le nylon et les inventions du XXe siècle. Eurêkatana l'a dompté ; Électrolien lui fournit le courant.",
+  "liens": [
+   "eurekatana",
+   "electrolien"
+  ]
+ },
+ {
+  "id": "kevlarmure",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Chevalière de Pythagopolis, Kevlarmure ne laisse jamais une idée lui échapper. Elle connaît Stephanie Kwolek et le kevlar, Mary Anderson et l'essuie-glace, Marie Curie, Grace Hopper, Melitta Bentz et les inventrices. Hypatiare l'encourage ; Brevetéran dépose ses brevets.",
+  "liens": [
+   "hypatiare",
+   "breveteran"
+  ]
+ },
+ {
+  "id": "antivirage",
+  "pays": "calculie",
+  "lieu": "La Bibliothèque infinie",
+  "histoire": "Gardien de la Bibliothèque infinie, Antivirage arrête les virus avant qu'ils n'entrent. Il connaît les virus informatiques, les antivirus, le pare-feu, l'hameçonnage, les mots de passe solides et la sécurité numérique. Cryptogarde est son allié ; Bugladiateur chasse avec lui.",
+  "liens": [
+   "cryptogarde",
+   "bugladiateur"
+  ]
+ },
+ {
+  "id": "zeppeline",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Aéronaute de Pythagopolis, Zeppeline flotte au-dessus des nuages sans bruit. Elle connaît les dirigeables, le comte Zeppelin, l'Hindenburg, Henri Giffard, les aérostats et les montgolfières modernes. Montgolfiéros lui a ouvert la voie ; Hélicoptérodactyle la croise.",
+  "liens": [
+   "montgolfieros",
+   "helicopterodactyle"
+  ]
+ },
+ {
+  "id": "chappelier",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Messager de Pythagopolis, Chappelier transmet des messages d'une tour à l'autre en agitant les bras de son chapeau. Il connaît le télégraphe de Chappe, les tours de signaux, la transmission optique et la rapidité des messages en 1794. Morsaire lui succède ; Signalame lui répond par gestes.",
+  "liens": [
+   "morsaire",
+   "signalame"
+  ]
+ },
+ {
+  "id": "vulcanard",
+  "pays": "geonie",
+  "lieu": "Le Pic Brasier",
+  "histoire": "Forgeron des légendes du Pic Brasier, Vulcanard prétend que les volcans sont ses ateliers. Il connaît Vulcain, Héphaïstos, l'origine du mot volcan, les légendes de l'Etna et les mythes du feu souterrain. Golemagma l'écoute ; Fournaisier le trouve vantard.",
+  "liens": [
+   "golemagma",
+   "fournaisier"
+  ]
+ },
+ {
+  "id": "orogeneral",
+  "pays": "geonie",
+  "lieu": "La Faille de Sismonde",
+  "histoire": "Général de la Faille de Sismonde, Orogénéral fait monter les montagnes de quelques millimètres par an. Il connaît l'orogenèse, la collision de l'Inde et de l'Asie, la naissance des Alpes, les plis et les fossiles marins au sommet de l'Everest. Plaquebuster pousse pour lui ; Himalayakuza grandit grâce à lui.",
+  "liens": [
+   "plaquebuster",
+   "himalayakuza"
+  ]
+ },
+ {
+  "id": "yangtseros",
+  "pays": "geonie",
+  "lieu": "Le Delta des Mille Fleuves",
+  "histoire": "Navigateur du Delta des Mille Fleuves, Yangtséros a descendu les grands fleuves de deux continents. Il connaît le Yangtsé, le fleuve Jaune, le Mékong, le Congo, le Niger, le Zambèze et leurs records. Gangester est son voisin ; Amazone Infernale son amie.",
+  "liens": [
+   "gangester",
+   "amazone-infernale"
+  ]
+ },
+ {
+  "id": "baikalif",
+  "pays": "geonie",
+  "lieu": "Le Grand Lac Miroir",
+  "histoire": "Souverain glacé du Grand Lac Miroir, Baïkalif règne sur le lac le plus profond du monde. Il connaît le Baïkal, les lacs de Finlande et du Canada, les lacs gelés, la pêche sous la glace et les animaux uniques du Baïkal. Lémanoir est son cousin ; Banquisard le visite.",
+  "liens": [
+   "lemanoir",
+   "banquisard"
+  ]
  }
 ]
