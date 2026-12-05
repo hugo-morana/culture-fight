@@ -38794,5 +38794,936 @@
     "url": "https://en.wikipedia.org/wiki/List_of_places_on_land_with_elevations_below_sea_level"
    }
   ]
+ },
+ {
+  "id": "byzance",
+  "sources": [
+   {
+    "titre": "Basilique Sainte-Sophie de Constantinople (Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/divers/wd/142257"
+   },
+   {
+    "titre": "27 décembre 537 : consécration de Sainte-Sophie (Herodote.net)",
+    "url": "https://www.herodote.net/27_decembre_537-evenement-05371227.php"
+   },
+   {
+    "titre": "18 janvier 532 : la sédition Nika (Herodote.net)",
+    "url": "https://www.herodote.net/18_janvier_532-evenement-5320118.php"
+   },
+   {
+    "titre": "Théodora (Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Th%C3%A9odora/146511"
+   },
+   {
+    "titre": "Chute de Constantinople (Vikidia)",
+    "url": "https://fr.vikidia.org/wiki/Chute_de_Constantinople"
+   },
+   {
+    "titre": "1453 : la chute de Constantinople (World History Encyclopedia)",
+    "url": "https://www.worldhistory.org/trans/fr/2-1180/1453-la-chute-de-constantinople/"
+   },
+   {
+    "titre": "Empire byzantin (World History Encyclopedia)",
+    "url": "https://www.worldhistory.org/trans/fr/1-953/empire-byzantin/"
+   }
+  ]
+ },
+ {
+  "id": "capitales-de-la-france",
+  "sources": [
+   {
+    "titre": "Capitale de la France (copie de Wikipédia, Wikimonde)",
+    "url": "https://wikimonde.com/article/Capitale_de_la_France"
+   },
+   {
+    "titre": "Paris n'a pas toujours été la capitale (Paris Zigzag)",
+    "url": "https://www.pariszigzag.fr/insolite/histoire-insolite-paris/paris-na-pas-toujours-ete-la-capitale/"
+   },
+   {
+    "titre": "Bourges (Encyclopédie Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/ville/wd/109814"
+   },
+   {
+    "titre": "Charles VII of France (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Charles_VII_of_France"
+   }
+  ]
+ },
+ {
+  "id": "charlemagne-et-les-carolingiens",
+  "sources": [
+   {
+    "titre": "Charlemagne (Larousse, encyclopédie)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/wd/112805"
+   },
+   {
+    "titre": "Pépin le Bref (Larousse, encyclopédie)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/P%C3%A9pin_le_Bref/137560"
+   },
+   {
+    "titre": "Carolingiens (Larousse, encyclopédie)",
+    "url": "https://www.larousse.fr/encyclopedie/groupe-personnage/Carolingiens/111832"
+   },
+   {
+    "titre": "Alcuin (Larousse, encyclopédie)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Alcuin/104667"
+   },
+   {
+    "titre": "Eginhard (Larousse, encyclopédie)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Eginhard/117730"
+   },
+   {
+    "titre": "Charles Martel (Larousse, encyclopédie)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Charles_Martel/112818"
+   },
+   {
+    "titre": "Charlemagne (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Charlemagne.html"
+   },
+   {
+    "titre": "Pépin le Bref (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/P%C3%A9pin_le_Bref.html"
+   },
+   {
+    "titre": "Renaissance carolingienne (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Renaissance_carolingienne.html"
+   },
+   {
+    "titre": "Alcuin (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Alcuin.html"
+   },
+   {
+    "titre": "Éginhard (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/%C3%89ginhard.html"
+   },
+   {
+    "titre": "Louis le Pieux (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Louis_le_Pieux.html"
+   },
+   {
+    "titre": "Chapelle palatine d'Aix-la-Chapelle (Wikiwand)",
+    "url": "https://wikiwand.com/fr/Chapelle_palatine_d'Aix-la-Chapelle"
+   },
+   {
+    "titre": "25 décembre 800 : couronnement de Charlemagne (Hérodote)",
+    "url": "https://www.herodote.net/histoire/evenement.php?jour=08001225"
+   },
+   {
+    "titre": "L'empire de Charlemagne (Schoolmouv)",
+    "url": "https://www.schoolmouv.fr/cours/l-empire-de-charlemagne/"
+   },
+   {
+    "titre": "Charlemagne : l'empereur (Encyclopædia Universalis)",
+    "url": "https://www.universalis.fr/encyclopedie/charlemagne/6-l-empereur/"
+   }
+  ]
+ },
+ {
+  "id": "densite-de-population",
+  "sources": [
+   {
+    "titre": "List of cities proper by population density (Wikipédia)",
+    "url": "https://en.wikipedia.org/wiki/List_of_cities_proper_by_population_density"
+   },
+   {
+    "titre": "Population density (Wikipédia)",
+    "url": "https://en.wikipedia.org/wiki/Population_density"
+   },
+   {
+    "titre": "Empty diagonal (Wikipédia)",
+    "url": "https://en.wikipedia.org/wiki/Empty_diagonal"
+   },
+   {
+    "titre": "Pourquoi la diagonale du vide (Neozone)",
+    "url": "https://www.neozone.org/societe/pourquoi-cette-partie-de-la-france-sappelle-la-diagonale-du-vide"
+   },
+   {
+    "titre": "Kowloon Walled City (Wikiwand)",
+    "url": "https://wikiwand.com/en/Kowloon_Walled_City"
+   },
+   {
+    "titre": "The 10 least densely populated places in the world (WorldAtlas)",
+    "url": "https://worldatlas.com/geography/the-10-least-densely-populated-places-in-the-world.html"
+   },
+   {
+    "titre": "Which country is the least densely populated? (Geography Realm)",
+    "url": "https://www.geographyrealm.com/country-least-densely-populated/"
+   },
+   {
+    "titre": "Most densely populated cities (HowStuffWorks)",
+    "url": "https://history.howstuffworks.com/world-history/most-densely-populated-city.htm"
+   },
+   {
+    "titre": "Macau ranks number 1 in population density (Time Out)",
+    "url": "https://www.timeout.com/hong-kong/news/macau-ranks-number-1-in-highest-population-density-worldwide-091525"
+   },
+   {
+    "titre": "Une croissance démographique marquée dans les espaces peu denses (Insee)",
+    "url": "https://insee.fr/fr/statistiques/4267787"
+   },
+   {
+    "titre": "France, les Français dans leur territoire (Universalis)",
+    "url": "https://www.universalis.fr/encyclopedie/france-le-territoire-et-les-hommes-espace-et-societe/2-les-francais-dans-leur-territoire/"
+   },
+   {
+    "titre": "Land reclamation in Monaco (Wikiwand)",
+    "url": "https://www.wikiwand.com/en/articles/Land_reclamation_in_Monaco"
+   },
+   {
+    "titre": "Superficie de Monaco (Monte-Carlo SBM)",
+    "url": "https://www.montecarlosbm.com/fr/guide-monaco/informations/superficie"
+   },
+   {
+    "titre": "La gestion de l'espace à Singapour (Le Petit Journal)",
+    "url": "https://lepetitjournal.com/singapour/gestion-espace-Singapour-320758"
+   },
+   {
+    "titre": "Land reclamation (Wikiwand)",
+    "url": "https://wikiwand.com/en/articles/Land_reclamation"
+   }
+  ]
+ },
+ {
+  "id": "echanges-ancien-nouveau-monde",
+  "sources": [
+   {
+    "titre": "Échange colombien (Techno-Science)",
+    "url": "https://www.techno-science.net/fr/definitions/echange-colombien"
+   },
+   {
+    "titre": "Échange colombien (World History Encyclopedia)",
+    "url": "https://www.worldhistory.org/trans/fr/1-20738/echange-colombien/"
+   },
+   {
+    "titre": "Antoine Parmentier (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Antoine_Parmentier.html"
+   },
+   {
+    "titre": "Pomme de terre (Hérodote)",
+    "url": "https://www.herodote.net/Pomme_de_terre-synthese-1879.php"
+   },
+   {
+    "titre": "Pomme de terre (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Pomme_de_terre.html"
+   },
+   {
+    "titre": "The journey from poisonous curiosity to popular ingredient (FAO)",
+    "url": "https://www.fao.org/newsroom/story/The-journey-from-poisonous-curiosity-to-popular-ingredient/en"
+   },
+   {
+    "titre": "Sixteenth-century tomatoes in Europe (PeerJ)",
+    "url": "https://peerj.com/articles/12790"
+   },
+   {
+    "titre": "Tomato (Food Origins, Tenochtitlan)",
+    "url": "https://tenochtitlan.omeka.net/exhibits/show/guacamole/tomato"
+   },
+   {
+    "titre": "La saga du chocolat (Hérodote)",
+    "url": "https://www.herodote.net/La_saga_du_chocolat-synthese-657.php"
+   },
+   {
+    "titre": "Chocolate in Europe (National Geographic)",
+    "url": "https://www.nationalgeographic.com/history/world-history-magazine/article/chocolate-in-europe"
+   },
+   {
+    "titre": "Dinde (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Dinde.html"
+   }
+  ]
+ },
+ {
+  "id": "education-grece-antique",
+  "sources": [
+   {
+    "titre": "Education in ancient Greece (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Education_in_ancient_Greece"
+   },
+   {
+    "titre": "Jouets et jeux de l'Antiquité (Archéologie suisse, Locus Ludi)",
+    "url": "https://locusludi.ch/wp-content/uploads/2019/03/ARCH571-30-43-Jouets.indd_.pdf"
+   },
+   {
+    "titre": "Paedagogus (Smith, Dictionary of Greek and Roman Antiquities, LacusCurtius)",
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA*/Paedagogus.html"
+   },
+   {
+    "titre": "Paedagogus (occupation) (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Paedagogus_(occupation)"
+   },
+   {
+    "titre": "Agoge, the Spartan Education Program (World History Encyclopedia)",
+    "url": "https://www.worldhistory.org/article/342/the-spartan-education/"
+   }
+  ]
+ },
+ {
+  "id": "egyptologues-et-grandes-decouvertes",
+  "sources": [
+   {
+    "titre": "Auguste Mariette (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Auguste_Mariette"
+   },
+   {
+    "titre": "Egyptian Museum (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Egyptian_Museum"
+   },
+   {
+    "titre": "Howard Carter (Griffith Institute, Oxford)",
+    "url": "https://tutankhamun.griffith.ox.ac.uk/people/howard-carter"
+   },
+   {
+    "titre": "Découverte de la tombe de Toutânkhamon (World History Encyclopedia)",
+    "url": "https://www.worldhistory.org/trans/fr/2-2063/decouverte-de-la-tombe-de-toutankhamon/"
+   },
+   {
+    "titre": "Jean-François Champollion (Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Jean-Fran%C3%A7ois_Champollion/112654"
+   },
+   {
+    "titre": "Jean-François Champollion (MacTutor, université de St Andrews)",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Champollion/"
+   },
+   {
+    "titre": "Egypt : l'égyptologie (BnF, Bibliothèques d'Orient)",
+    "url": "https://heritage.bnf.fr/bibliothequesorient/en/egypt-5"
+   },
+   {
+    "titre": "List of Egyptologists (Wikiwand)",
+    "url": "https://www.wikiwand.com/en/List_of_Egyptologists"
+   }
+  ]
+ },
+ {
+  "id": "epargne-prets-et-banque",
+  "sources": [
+   {
+    "titre": "Tout sur le Livret A (La finance pour tous)",
+    "url": "https://www.lafinancepourtous.com/decryptages/finance-perso/epargne-et-placement/livret-a/tout-sur-le-livret-a/"
+   },
+   {
+    "titre": "Les livrets d'épargne réglementée en bref (La finance pour tous)",
+    "url": "https://lafinancepourtous.com/pratique/placements/livrets-reglementes/les-livrets-depargne-reglementee-en-bref/"
+   },
+   {
+    "titre": "Fiches d'éducation financière : définitions (La finance pour tous)",
+    "url": "https://www.lafinancepourtous.com/html/IMG/pdf/IEFP_FichesEducationFinanciere_Definitions.pdf"
+   },
+   {
+    "titre": "Tout savoir sur le découvert bancaire (Institut national de la consommation)",
+    "url": "https://www.inc-conso.fr/content/tout-savoir-sur-le-decouvert-bancaire"
+   },
+   {
+    "titre": "Taux nominal ou réel, TAEG, taux d'usure (Institut national de la consommation)",
+    "url": "https://www.inc-conso.fr/content/taux-nominal-ou-reel-taeg-taux-dusure-quest-ce-que-cest"
+   },
+   {
+    "titre": "La carte bancaire à puce (MoneyVox)",
+    "url": "https://www.moneyvox.fr/carte-bancaire/actualites/97042/carte-bancaire-a-puce-comment-cette-invention-francaise-a-conquis-le-monde"
+   },
+   {
+    "titre": "La bande noire au dos de la carte (MoneyVox)",
+    "url": "https://www.moneyvox.fr/carte-bancaire/actualites/99070/la-bande-noire-au-dos-sert-elle-encore-a-quelque-chose"
+   },
+   {
+    "titre": "Sept secrets sur la puce de la carte bancaire (MoneyVox)",
+    "url": "https://www.moneyvox.fr/carte-bancaire/actualites/97047/voici-7-petits-secrets-a-connaitre-sur-la-puce-de-votre-carte-bancaire"
+   },
+   {
+    "titre": "L'histoire de la carte de crédit (UBS)",
+    "url": "https://www.ubs.com/ch/fr/wealth-management/womens-wealth/magazine/articles/the-history-of-the-credit-card.html"
+   },
+   {
+    "titre": "L'argent de poche (La finance pour tous)",
+    "url": "https://www.lafinancepourtous.com/pratique/vie-perso/enfants-2/parler-d-argent-avec-ses-enfants/largent-de-poche"
+   },
+   {
+    "titre": "Argent de poche (Les clés de la banque)",
+    "url": "https://www.lesclesdelabanque.com/particulier/argent-de-poche/"
+   }
+  ]
+ },
+ {
+  "id": "euro-et-monnaies",
+  "sources": [
+   {
+    "titre": "Pièce de 1 euro, faces nationales (Banque centrale européenne)",
+    "url": "https://ecb.europa.eu/euro/coins/1euro/html/index.fr.html"
+   },
+   {
+    "titre": "Pièce de 2 euros, faces nationales (Banque centrale européenne)",
+    "url": "https://ecb.europa.eu/euro/coins/2euro/html/index.fr.html"
+   },
+   {
+    "titre": "Les pièces en euro (Toute l'Europe)",
+    "url": "https://www.touteleurope.eu/actualite/les-pieces-en-euro.html"
+   },
+   {
+    "titre": "Graphisme des billets en euros (Banque centrale européenne)",
+    "url": "https://ecb.europa.eu/euro/banknotes/current/design/html/index.fr.html"
+   },
+   {
+    "titre": "La série « Europe » (Banque centrale européenne)",
+    "url": "https://www.ecb.europa.eu/euro/banknotes/europa/html/index.fr.html"
+   },
+   {
+    "titre": "La première série de billets en euros (Banque d'Espagne)",
+    "url": "https://www.bde.es/wbe/es/areas-actuacion/billetes-monedas/billetes-euros/contenido/conoce-tus-billetes/primera-serie/"
+   },
+   {
+    "titre": "Banque centrale européenne (portail de l'Union européenne)",
+    "url": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/ecb_fr"
+   },
+   {
+    "titre": "Le siège de la BCE, de la conception à l'achèvement (Banque centrale européenne)",
+    "url": "https://ecb.europa.eu/ecb/visits/premises/shared/data/The_ECB_main_building_from_conception_to_completion.fr.pdf"
+   }
+  ]
+ },
+ {
+  "id": "fetes-des-morts",
+  "sources": [
+   {
+    "titre": "Histoire d'Halloween (World History Encyclopedia)",
+    "url": "https://www.worldhistory.org/trans/fr/2-1456/histoire-dhalloween/"
+   },
+   {
+    "titre": "Dix aspects et traditions d'Halloween (World History Encyclopedia)",
+    "url": "https://www.worldhistory.org/trans/fr/2-2830/dix-aspects-et-traditions-dhalloween-a-connaitre/"
+   },
+   {
+    "titre": "L'Halloween au Canada (L'Encyclopédie canadienne)",
+    "url": "https://thecanadianencyclopedia.ca/fr/article/halloween"
+   },
+   {
+    "titre": "Halloween (Hérodote)",
+    "url": "https://www.herodote.net/Halloween-synthese-2616.php"
+   },
+   {
+    "titre": "Les fêtes indigènes dédiées aux morts (UNESCO)",
+    "url": "https://ich.unesco.org/fr/RL/les-fetes-autochtones-dediees-aux-morts-00054"
+   },
+   {
+    "titre": "Día de los muertos, fête des morts à Paris (ministère de la Culture)",
+    "url": "https://www.culture.gouv.fr/Media/Thematiques/Patrimoine-culturel-immateriel/Files/Fiches-inventaire-du-PCI/dia-de-los-muertos-fete-des-morts"
+   },
+   {
+    "titre": "Top ten Day of the Dead in Mexico (National Geographic)",
+    "url": "https://www.nationalgeographic.com/culture/article/top-ten-day-of-dead-mexico"
+   }
+  ]
+ },
+ {
+  "id": "fetes-nationales-du-monde",
+  "sources": [
+   {
+    "titre": "Liste des États du monde par fête nationale (Atlasocio)",
+    "url": "https://atlasocio.com/classements/politique/nations/liste-etats-fete-nationale-monde.php"
+   },
+   {
+    "titre": "La fête nationale du Québec (L'Encyclopédie canadienne)",
+    "url": "https://thecanadianencyclopedia.ca/fr/article/la-fete-nationale-du-quebec-saint-jean-baptiste-day"
+   },
+   {
+    "titre": "Saint-Jean-Baptiste Day (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Saint-Jean-Baptiste_Day"
+   },
+   {
+    "titre": "July 4th (History.com)",
+    "url": "https://www.history.com/articles/july-4th"
+   },
+   {
+    "titre": "Le 14 Juillet, fête nationale (Herodote.net)",
+    "url": "https://www.herodote.net/histoire/synthese.php?ID=1745&get_all=1"
+   },
+   {
+    "titre": "Origine du défilé, des feux d'artifice et du bal des pompiers (Le Tribunal du Net)",
+    "url": "https://www.letribunaldunet.fr/le-saviez-vous/origine-14-juillet-defile-feux-artifice-bal-pompiers.html"
+   }
+  ]
+ },
+ {
+  "id": "fin-empire-romain",
+  "sources": [
+   {
+    "titre": "Attila (Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Attila/106591"
+   },
+   {
+    "titre": "20 juin 451 : les champs Catalauniques (Herodote.net)",
+    "url": "https://www.herodote.net/20_juin_451-evenement-4510620.php"
+   },
+   {
+    "titre": "Clovis Ier (Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/wd/187404"
+   },
+   {
+    "titre": "Clovis, le barbare qui enfanta l'Occident (Herodote.net)",
+    "url": "https://www.herodote.net/histoire/synthese.php?ID=1890"
+   },
+   {
+    "titre": "Invasions (Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/divers/invasion/62407"
+   },
+   {
+    "titre": "La chute de l'empire romain d'Occident (Herodote.net)",
+    "url": "https://www.herodote.net/La_chute_de_l_empire_romain_d_Occident-synthese-2400.php"
+   }
+  ]
+ },
+ {
+  "id": "fruits-exotiques-du-monde",
+  "sources": [
+   {
+    "titre": "Ananas (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Ananas.html"
+   },
+   {
+    "titre": "Ananas : qu'est-ce que c'est ? (Futura)",
+    "url": "https://www.futura-sciences.com/planete/definitions/botanique-ananas-7583/"
+   },
+   {
+    "titre": "Tropical and subtropical fruit (Encyclopedia.com)",
+    "url": "https://www.encyclopedia.com/food/encyclopedias-almanacs-transcripts-and-maps/tropical-and-subtropical-fruit"
+   },
+   {
+    "titre": "Fruits tropicaux, extrait (éditions Quæ)",
+    "url": "https://quae.com/extract/3266"
+   },
+   {
+    "titre": "Litchi (Vikidia)",
+    "url": "https://fr.vikidia.org/wiki/Litchi"
+   },
+   {
+    "titre": "Fruit exotique (Vikidia)",
+    "url": "https://fr.vikidia.org/wiki/Fruit_exotique"
+   },
+   {
+    "titre": "Fruits tropicaux comestibles, revue Fruits (Cirad)",
+    "url": "https://revues.cirad.fr/index.php/fruits/article/download/35332/35598/39103"
+   },
+   {
+    "titre": "Tropical and subtropical fruits (Naturalis)",
+    "url": "https://useful-plants.linnaeus.naturalis.nl/linnaeus_ng/app/views/introduction/topic.php?id=2952"
+   }
+  ]
+ },
+ {
+  "id": "grandes-cours-d-europe",
+  "sources": [
+   {
+    "titre": "Charles Quint (Larousse, encyclopédie)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/wd/112815"
+   },
+   {
+    "titre": "Charles V, dit Charles Quint (Larousse, dictionnaire du collège)",
+    "url": "https://www.larousse.fr/dictionnaires/college/Charles_V/7369"
+   },
+   {
+    "titre": "25 octobre 1555 : abdication de Charles Quint (Hérodote)",
+    "url": "https://www.herodote.net/histoire/evenement.php?jour=15551025"
+   },
+   {
+    "titre": "Charles V: resignation and abdication (habsburger.net)",
+    "url": "https://www.habsburger.net/en/chapter/charles-v-resignation-and-abdication"
+   },
+   {
+    "titre": "Henri VIII (Larousse, encyclopédie)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Henri_VIII/123617"
+   },
+   {
+    "titre": "Élisabeth Ire (Larousse, encyclopédie)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/%C3%89lisabeth_I_re/117916"
+   },
+   {
+    "titre": "Anne Boleyn (Larousse, encyclopédie)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Anne_Boleyn/105578"
+   },
+   {
+    "titre": "Marie Ire Tudor (Larousse, encyclopédie)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Marie_I_re_Tudor/131834"
+   },
+   {
+    "titre": "Soliman le Magnifique (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Soliman_le_Magnifique.html"
+   },
+   {
+    "titre": "Soliman le Magnifique (World History Encyclopedia)",
+    "url": "https://www.worldhistory.org/trans/fr/1-21599/soliman-le-magnifique/"
+   },
+   {
+    "titre": "Roxelane (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Roxelane.html"
+   }
+  ]
+ },
+ {
+  "id": "grandes-villes-d-afrique",
+  "sources": [
+   {
+    "titre": "Africanisation (copie de Wikipédia en anglais, Wikiwand)",
+    "url": "https://www.wikiwand.com/en/articles/Africanisation"
+   },
+   {
+    "titre": "Name origins of Africa's ten largest cities (The African Gourmet)",
+    "url": "https://www.theafricangourmet.com/2023/10/name-origins-of-africas-ten-largest.html?m=0"
+   },
+   {
+    "titre": "The untold stories behind African city names (Lugha Yangu)",
+    "url": "https://lughayangu.com/newsletter/from-legends-to-landmarksthe-untold-stories-behind-african-city-names"
+   },
+   {
+    "titre": "Abidjan (Techno-Science)",
+    "url": "https://www.techno-science.net/fr/definitions/abidjan"
+   },
+   {
+    "titre": "Timeline of Abidjan (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_Abidjan"
+   },
+   {
+    "titre": "Lagos (Wikipédia en anglais, archive de 2021)",
+    "url": "https://webcf.waybackmachine.org/web/20211023190642/https://en.wikipedia.org/wiki/Lagos"
+   },
+   {
+    "titre": "Johannesburg (copie de Wikipédia en anglais, Wikiwand)",
+    "url": "https://www.wikiwand.com/en/Johannesburg"
+   },
+   {
+    "titre": "Place of Gold : the story of Johannesburg (TheCollector)",
+    "url": "https://www.thecollector.com/place-gold-story-johannesburg/"
+   },
+   {
+    "titre": "Dakar, histoire et dates-clés (Routard)",
+    "url": "https://www.routard.com/fr/guide/a/histoire/afrique/senegal/dakar"
+   },
+   {
+    "titre": "Dakar, ville cosmopolite (Au Sénégal)",
+    "url": "https://www.au-senegal.com/dakar-ville-cosmopolite,022.html"
+   },
+   {
+    "titre": "La presqu'île du Cap-Vert (Au Sénégal)",
+    "url": "https://au-senegal.com/presqu-ile-du-cap-vert,021.html"
+   },
+   {
+    "titre": "History of Kinshasa (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Kinshasa"
+   },
+   {
+    "titre": "Pool Malebo (copie de Wikipédia en anglais, Wikiwand)",
+    "url": "https://www.wikiwand.com/en/articles/Pool_Malebo"
+   }
+  ]
+ },
+ {
+  "id": "josephine-marie-louise",
+  "sources": [
+   {
+    "titre": "Beauharnais, Joséphine de, impératrice des Français (Fondation Napoléon)",
+    "url": "https://www.napoleon.org/histoire-des-2-empires/biographies/beauharnais-josephine-de-1736-1814-imperatrice-des-francais"
+   },
+   {
+    "titre": "Joséphine de Beauharnais (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Jos%C3%A9phine_de_Beauharnais.html"
+   },
+   {
+    "titre": "Marie-Louise d'Autriche (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Marie-Louise_d'Autriche.html"
+   },
+   {
+    "titre": "Château de Malmaison (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Ch%C3%A2teau_de_Malmaison.html"
+   },
+   {
+    "titre": "Napoléon II (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Napol%C3%A9on_II.html"
+   },
+   {
+    "titre": "Hortense de Beauharnais (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Hortense_de_Beauharnais.html"
+   },
+   {
+    "titre": "Eugène de Beauharnais (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Eug%C3%A8ne_de_Beauharnais.html"
+   },
+   {
+    "titre": "Le Sacre de Napoléon (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Le_Sacre_de_Napol%C3%A9on.html"
+   },
+   {
+    "titre": "Sacre de l'Empereur Napoléon Ier (Fondation Napoléon)",
+    "url": "https://www.napoleon.org/histoire-des-2-empires/tableaux/5-le-sacre/"
+   },
+   {
+    "titre": "Napoleon and his court (Fondation Napoléon)",
+    "url": "https://napoleon.org/en/history-of-the-two-empires/articles/napoleon-and-his-court"
+   },
+   {
+    "titre": "La Cour impériale : le Grand Veneur (Fondation Napoléon)",
+    "url": "https://www.napoleon.org/histoire-des-2-empires/articles/la-cour-imperiale-deuxieme-partie-le-grand-veneur/"
+   },
+   {
+    "titre": "La Cour impériale : le Grand-Maître des cérémonies (Fondation Napoléon)",
+    "url": "https://www.napoleon.org/histoire-des-2-empires/articles/la-cour-imperiale-deuxieme-partie-le-grand-maitre-des-ceremonies/"
+   }
+  ]
+ },
+ {
+  "id": "langues-construites-et-esperanto",
+  "sources": [
+   {
+    "titre": "List of constructed languages (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/List_of_constructed_languages"
+   },
+   {
+    "titre": "Constructed Languages, cours PLIN0068 (University College London)",
+    "url": "https://www.homepages.ucl.ac.uk/~ucjtudo/assets/teaching/PLIN0068/1_conlang.html"
+   },
+   {
+    "titre": "Conlang : meaning and origin (Merriam-Webster)",
+    "url": "https://www.merriam-webster.com/words-at-play/conlang-meaning-origin"
+   },
+   {
+    "titre": "Louis-Lazare Zamenhof (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Louis-Lazare_Zamenhof.html"
+   },
+   {
+    "titre": "Esperanto (copie de Wikipédia en anglais, Wikiwand)",
+    "url": "https://www.wikiwand.com/en/Esperanto"
+   }
+  ]
+ },
+ {
+  "id": "maitrise-du-feu",
+  "sources": [
+   {
+    "titre": "Control of fire by early humans (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Control_of_fire_by_early_humans"
+   },
+   {
+    "titre": "Domestication du feu (Hominidés)",
+    "url": "https://hominides.com/?p=1032"
+   },
+   {
+    "titre": "Le premier feu (Hominidés)",
+    "url": "https://www.hominides.com/?p=9980"
+   },
+   {
+    "titre": "Les lampes à graisse (Hominidés)",
+    "url": "https://hominides.com/?p=19292"
+   },
+   {
+    "titre": "Lascaux : l'éclairage (ministère de la Culture)",
+    "url": "https://archeologie.culture.gouv.fr/lascaux/en/lighting"
+   },
+   {
+    "titre": "Firelight talk of the Kalahari Bushmen (ScienceDaily)",
+    "url": "https://www.sciencedaily.com/releases/2014/09/140922152809.htm"
+   }
+  ]
+ },
+ {
+  "id": "noms-des-habitants",
+  "sources": [
+   {
+    "titre": "Noms des habitants des villes (Lexilogos)",
+    "url": "https://www.lexilogos.com/noms_habitants_villes.htm"
+   },
+   {
+    "titre": "Top 10 most difficult inhabitant names in France (French Moments)",
+    "url": "https://frenchmoments.eu/top-10-most-difficult-inhabitant-names-in-france/"
+   },
+   {
+    "titre": "Dénomination des pays et de leurs habitants (ministère des Affaires étrangères)",
+    "url": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "titre": "The official name of people from your area of France (Connexion)",
+    "url": "https://www.connexionfrance.com/practical/do-you-know-the-official-name-of-people-who-come-from-your-area-of-france/724127"
+   },
+   {
+    "titre": "Le gentilé : définition, formation et exemples (QuillBot)",
+    "url": "https://quillbot.com/fr/blog/grammaire/gentile/"
+   }
+  ]
+ },
+ {
+  "id": "nouvelle-france-et-quebec",
+  "sources": [
+   {
+    "titre": "Nouvelle-France (L'Encyclopédie canadienne)",
+    "url": "https://www.thecanadianencyclopedia.ca/fr/article/nouvelle-france"
+   },
+   {
+    "titre": "Samuel de Champlain (L'Encyclopédie canadienne)",
+    "url": "https://thecanadianencyclopedia.ca/fr/article/samuel-de-champlain"
+   },
+   {
+    "titre": "Jacques Cartier (L'Encyclopédie canadienne)",
+    "url": "https://thecanadianencyclopedia.ca/fr/article/jacques-cartier"
+   },
+   {
+    "titre": "Traite des fourrures (L'Encyclopédie canadienne)",
+    "url": "https://www.thecanadianencyclopedia.ca/fr/article/traite-des-fourrures"
+   },
+   {
+    "titre": "Coureurs des bois (L'Encyclopédie canadienne)",
+    "url": "https://www.thecanadianencyclopedia.ca/fr/article/coureurs-des-bois"
+   },
+   {
+    "titre": "3 juillet 1608 : Champlain fonde Québec (Hérodote)",
+    "url": "https://www.herodote.net/histoire/evenement.php?jour=16080703"
+   },
+   {
+    "titre": "Founding Sites (Musée virtuel de la Nouvelle-France, Musée canadien de l'histoire)",
+    "url": "https://historymuseum.ca/virtual-museum-of-new-france/colonies-and-empires/founding-sites/"
+   },
+   {
+    "titre": "Origines du nom « Canada » (gouvernement du Canada)",
+    "url": "https://www.canada.ca/fr/patrimoine-canadien/services/origines-nom-canada.html"
+   },
+   {
+    "titre": "L'hivernage de 1535-1536 (Parcs Canada)",
+    "url": "https://parks.canada.ca/lhn-nhs/qc/cartierbrebeuf/culture/histoire-history/evenement-event/cartier/c"
+   },
+   {
+    "titre": "Louisiane, terre des illusions (Hérodote)",
+    "url": "https://www.herodote.net/Louisiane_terre_des_illusions-synthese-189.php"
+   },
+   {
+    "titre": "Louisiane (Larousse, encyclopédie)",
+    "url": "https://www.larousse.fr/encyclopedie/autre-region/wd/130471"
+   }
+  ]
+ },
+ {
+  "id": "paris-ile-de-france",
+  "sources": [
+   {
+    "titre": "Le nom des arrondissements de Paris (Paris ZigZag)",
+    "url": "https://www.pariszigzag.fr/insolite/histoire-insolite-paris/nom-arrondissements-paris/"
+   },
+   {
+    "titre": "Le vrai nom des arrondissements de Paris (Le Bonbon)",
+    "url": "https://www.lebonbon.fr/paris/wtf/vrai-nom-arrondissements-paris/"
+   },
+   {
+    "titre": "Quarters of Paris (Wikiwand)",
+    "url": "https://www.wikiwand.com/en/articles/Quarters_of_Paris"
+   },
+   {
+    "titre": "La future mairie du centre de Paris (Ville de Paris)",
+    "url": "https://www.paris.fr/pages/construisons-ensemble-la-future-mairie-du-centre-de-paris-5421"
+   },
+   {
+    "titre": "Île-de-France, communes (City Population)",
+    "url": "https://citypopulation.de/en/france/cities/iledefrance/"
+   },
+   {
+    "titre": "Île-de-France (Vikidia)",
+    "url": "https://fr.vikidia.org/wiki/%C3%8Ele-de-France"
+   },
+   {
+    "titre": "Île-de-France (Encyclopédie Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/region-france/%C3%8Ele-de-France/124799"
+   },
+   {
+    "titre": "Populations de référence 2023, Hauts-de-Seine (Insee)",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/8680740/PopRef2023_dep92_HAUTS-DE-SEINE.pdf"
+   },
+   {
+    "titre": "Populations de référence 2023, Île-de-France (Insee)",
+    "url": "https://www.insee.fr/fr/statistiques/fichier/8680858/PopRef2023_ILE-DE-FRANCE.pdf"
+   }
+  ]
+ },
+ {
+  "id": "pavillons-de-marine",
+  "sources": [
+   {
+    "titre": "Code international de signaux, édition française (Opus International)",
+    "url": "https://bateauecole.opus-international.fr/wp-content/uploads/2024/04/signaux.pdf"
+   },
+   {
+    "titre": "Le langage des pavillons (Figaro Nautisme)",
+    "url": "https://figaronautisme.meteoconsult.fr/actus-nautisme-lifestyle/2026-09-03/91986-le-langage-des-pavillons-comment-les-bateaux-communiquaient-avant-linvention-de-la-radio"
+   },
+   {
+    "titre": "Pavillon à bord d'un bateau (Digischool)",
+    "url": "https://www.digischool.fr/articles/bateau/pavillon-bateau/"
+   },
+   {
+    "titre": "Code international de l'alphabet des pavillons (Vikidia)",
+    "url": "https://fr.vikidia.org/wiki/Code_international_de_l%27alphabet_des_pavillons"
+   },
+   {
+    "titre": "Le Jolly Roger et autres drapeaux de pirates (World History Encyclopedia)",
+    "url": "https://www.worldhistory.org/trans/fr/2-1813/le-jolly-roger-et-autres-drapeaux-de-pirates"
+   },
+   {
+    "titre": "Pavillon de complaisance (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Pavillon_de_complaisance.html"
+   },
+   {
+    "titre": "Différences entre un phare et un sémaphore (Bateaux.com)",
+    "url": "https://www.bateaux.com/article/46150/quelles-differences-en-un-phare-et-un-semaphore"
+   },
+   {
+    "titre": "Charles Depillon, inventeur des sémaphores côtiers (Archimer, Ifremer)",
+    "url": "https://archimer.ifremer.fr/doc/00000/3419"
+   }
+  ]
+ },
+ {
+  "id": "produits-du-terroir",
+  "sources": [
+   {
+    "titre": "Fruits, légumes, fromages concernés par une IGP ou une AOP (Marques de France)",
+    "url": "https://www.marques-de-france.fr/fruits-legumes-fromages-concernes-par-une-igp-indication-geographique-protegee-ou-aop-appellation-origine-protegee/"
+   },
+   {
+    "titre": "AOP, IGP : tout savoir sur les signes de qualité (ministère de l'Agriculture)",
+    "url": "https://www.agriculture.gouv.fr/aop-igp-tout-savoir-sur-les-signes-de-qualite-europeens"
+   },
+   {
+    "titre": "La fête du piment d'Espelette (ministère de la Culture)",
+    "url": "https://www.culture.gouv.fr/Media/Thematiques/Patrimoine-culturel-immateriel/Files/Fiches-inventaire-du-PCI/La-fete-du-Piment-d-Espelette"
+   },
+   {
+    "titre": "Espelette et son piment (Tourisme 64)",
+    "url": "https://www.tourisme64.com/nos-destinations/pays-basque/espelette/"
+   },
+   {
+    "titre": "Premier légume sec distingué par une AOC (Réussir)",
+    "url": "https://www.reussir.fr/lesmarches/premier-legume-sec-etre-distingue-par-une-aoc"
+   },
+   {
+    "titre": "Le Puy green lentil (My Haute-Loire)",
+    "url": "https://www.myhauteloire.fr/en/?p=484"
+   },
+   {
+    "titre": "Lenticchie verdi di Le Puy-en-Velay (France.fr)",
+    "url": "https://www.france.fr/it/articolo/lenticchie-verdi-di-puy-velay-alvernia/"
+   },
+   {
+    "titre": "Calisson (Wikipédia)",
+    "url": "https://en.wikipedia.org/wiki/Calisson"
+   },
+   {
+    "titre": "Le calisson d'Aix et l'IGP (Made in Marseille)",
+    "url": "https://madeinmarseille.net/3926-calisson-aix-indication-geographique-protege/"
+   },
+   {
+    "titre": "IGP Nougat de Montélimar (INAO)",
+    "url": "https://www.inao.gouv.fr/en/igp-nougat-de-montelimar"
+   },
+   {
+    "titre": "Les confiseries régionales (académie de Versailles)",
+    "url": "https://www.hotellerie-restauration.ac-versailles.fr/IMG/pdf/Les_confiseries_regionales.pdf"
+   },
+   {
+    "titre": "Les bonbons français traditionnels (France Hotel Guide)",
+    "url": "https://www.france-hotel-guide.com/fr/blog/bonbons-francais/"
+   }
+  ]
  }
 ]
