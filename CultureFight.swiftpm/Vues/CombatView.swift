@@ -585,6 +585,7 @@ private struct HauteurContenu: PreferenceKey {
 
 /// Affiche son contenu en entier dans la place disponible, sans défilement :
 /// s'il est trop haut, il est réduit (jusqu'à 60 %), aligné en haut.
+/// Au-delà, il défile dans sa zone, sans jamais déborder sur la barre d'objets ni la carte du bas.
 struct AjusteSansDefilement<Contenu: View>: View {
     @ViewBuilder let contenu: Contenu
     @State private var hauteur: CGFloat = 0
@@ -592,17 +593,37 @@ struct AjusteSansDefilement<Contenu: View>: View {
     var body: some View {
         GeometryReader { geo in
             let dispo = geo.size.height
-            let echelle = hauteur > dispo && hauteur > 0 ? max(0.6, dispo / hauteur) : 1
-            contenu
-                .fixedSize(horizontal: false, vertical: true)
-                .background(GeometryReader { g in
-                    Color.clear.preference(key: HauteurContenu.self, value: g.size.height)
-                })
-                .frame(width: geo.size.width, alignment: .top)
-                .scaleEffect(echelle, anchor: .top)
-                .frame(width: geo.size.width, height: dispo, alignment: .top)
+            let echelle = hauteur > dispo && hauteur > 0 ? max(Self.echelleMin, dispo / hauteur) : 1
+            // Trop grand même réduit (long résultat + choix du combattant + Suivant) : on fait défiler
+            // dans la zone plutôt que de déborder sur la barre d'objets et la carte du bas,
+            // qui recouvraient alors le bouton Suivant et bloquaient la partie.
+            let defile = hauteur * Self.echelleMin > dispo
+            Group {
+                if defile {
+                    ScrollView(.vertical) {
+                        mesure.frame(width: geo.size.width, alignment: .top)
+                    }
+                    .scrollBounceBehavior(.basedOnSize)
+                } else {
+                    mesure
+                        .frame(width: geo.size.width, alignment: .top)
+                        .scaleEffect(echelle, anchor: .top)
+                }
+            }
+            .frame(width: geo.size.width, height: dispo, alignment: .top)
+            .clipped()
         }
         .onPreferenceChange(HauteurContenu.self) { hauteur = $0 }
+    }
+
+    private static var echelleMin: CGFloat { 0.6 }
+
+    private var mesure: some View {
+        contenu
+            .fixedSize(horizontal: false, vertical: true)
+            .background(GeometryReader { g in
+                Color.clear.preference(key: HauteurContenu.self, value: g.size.height)
+            })
     }
 }
 
