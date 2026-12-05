@@ -8522,5 +8522,203 @@
   "liens": [
    "couturion"
   ]
+ },
+ {
+  "id": "givrelame",
+  "pays": "palettia",
+  "lieu": "La Vallée des Monuments",
+  "histoire": "Sculptrice de la Vallée des Monuments, Givrelame crée des chefs-d'œuvre qui fondent au soleil. Elle connaît les sculptures de glace, les festivals de Harbin, les châteaux de sable, le land art et l'art des jardins taillés. Ciselator préfère le marbre ; Grain-de-Sabre lui fournit le sable.",
+  "liens": [
+   "ciselator",
+   "grain-de-sabre"
+  ]
+ },
+ {
+  "id": "coupolion",
+  "pays": "palettia",
+  "lieu": "La Vallée des Monuments",
+  "histoire": "Gardien des coupoles de la Vallée des Monuments, Coupolion veille sur des palais de marbre. Il connaît le Taj Mahal, l'Alhambra, la mosquée bleue, Angkor Vat, la Cité interdite et les grands monuments d'Asie. Pyramidragon le salue ; Palatin lui rend visite.",
+  "liens": [
+   "pyramidragon",
+   "palatin"
+  ]
+ },
+ {
+  "id": "boulangere",
+  "pays": "palettia",
+  "lieu": "L'Opéra de Pinceaurence",
+  "histoire": "Compositrice de l'Opéra de Pinceaurence, Boulangère écrit des œuvres que l'histoire a trop longtemps oubliées. Elle connaît Lili et Nadia Boulanger, Clara Schumann, Fanny Mendelssohn, Hildegarde de Bingen et Cécile Chaminade. Mozartilleur l'écoute ; Symphonaute dirige ses œuvres.",
+  "liens": [
+   "mozartilleur",
+   "symphonaute"
+  ]
+ },
+ {
+  "id": "bel-cantador",
+  "pays": "palettia",
+  "lieu": "L'Opéra de Pinceaurence",
+  "histoire": "Ténor de l'Opéra de Pinceaurence, Bel-Cantador fait vibrer la salle à chaque air. Il connaît Verdi, Puccini, Rossini, Bellini, la Scala de Milan, le bel canto et les opéras italiens célèbres. Ténorc est son rival ; Divaillante chante en duo avec lui.",
+  "liens": [
+   "tenorc",
+   "divaillante"
+  ]
+ },
+ {
+  "id": "theremage",
+  "pays": "palettia",
+  "lieu": "L'Opéra de Pinceaurence",
+  "histoire": "Mage de l'Opéra de Pinceaurence, Thérémage fait de la musique en agitant les mains dans le vide. Il connaît le thérémine, les ondes Martenot, le synthétiseur, la guitare électrique, la musique électronique et ses pionniers. Guitarbare branche sa guitare ; Sans-Filou capte ses ondes.",
+  "liens": [
+   "guitarbare",
+   "sans-filou"
+  ]
+ },
+ {
+  "id": "faussimage",
+  "pays": "palettia",
+  "lieu": "Le Grand Musée de Pinceaurence",
+  "histoire": "Mage du Grand Musée de Pinceaurence, Faussimage peut faire disparaître quelqu'un d'une photo. Il connaît la retouche, les photos truquées de l'histoire, le photomontage, les images créées par ordinateur et comment repérer une fausse image. Clichéros le surveille ; Faussairon l'admire.",
+  "liens": [
+   "clicheros",
+   "faussairon"
+  ]
+ },
+ {
+  "id": "macronaute",
+  "pays": "palettia",
+  "lieu": "Le Grand Musée de Pinceaurence",
+  "histoire": "Explorateur du Grand Musée de Pinceaurence, Macronaute photographie l'infiniment petit. Il connaît la macrophotographie, les photos au microscope, les flocons de Bentley, les photos de l'espace et la photographie scientifique. Zoomeur le trouve trop petit ; Cellulord pose pour lui.",
+  "liens": [
+   "zoomeur",
+   "cellulord"
+  ]
+ },
+ {
+  "id": "kurosamourai",
+  "pays": "palettia",
+  "lieu": "Pinceaurence",
+  "histoire": "Samouraï des plateaux de Pinceaurence, Kurosamouraï a filmé les plus grands duels du cinéma. Il connaît Kurosawa, Hitchcock, Fellini, Chaplin réalisateur, Spielberg, Miyazaki et les grands réalisateurs du monde. Nouvelle-Vaguerrier compare leurs styles ; Réalisabre l'admire.",
+  "liens": [
+   "nouvelle-vaguerrier",
+   "realisabre"
+  ]
+ },
+ {
+  "id": "patrimoinard",
+  "pays": "palettia",
+  "lieu": "La Vallée des Monuments",
+  "histoire": "Voyageur de la Vallée des Monuments, Patrimoinard visite chaque site protégé du monde. Il connaît le patrimoine mondial, le Mont-Saint-Michel, Venise, Petra, la Grande Muraille, les sites naturels et leur protection. Trésorcier fouille avec lui ; Restaurator répare ses trouvailles.",
+  "liens": [
+   "tresorcier",
+   "restaurator"
+  ]
+ },
+ {
+  "id": "affichevalier",
+  "pays": "palettia",
+  "lieu": "Pinceaurence",
+  "histoire": "Chevalier des rues de Pinceaurence, Affichevalier colle une œuvre d'art sur chaque mur. Il connaît Toulouse-Lautrec, Mucha, Cassandre, les affiches de l'Art nouveau, la lithographie et le design graphique. Commodore aime son style ; Bombardier peint à côté de lui.",
+  "liens": [
+   "commodore"
+  ]
+ },
+ {
+  "id": "calligriffon",
+  "pays": "palettia",
+  "lieu": "Les Jardins impressionnistes",
+  "histoire": "Créature des Jardins impressionnistes, Calligriffon trace des lettres plus belles que des dessins. Il connaît la calligraphie latine, chinoise et arabe, l'enluminure, les lettrines, la plume et le pinceau. Moinéclair partage ses encres ; Virgulator vérifie ses signes.",
+  "liens": [
+   "virgulator"
+  ]
+ },
+ {
+  "id": "baobarde",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Poète d'Homéropolis, Baobarde chante en français sur tous les continents. Il connaît Senghor, Aimé Césaire, Léon-Gontran Damas, Anne Hébert, la négritude et les poètes francophones du monde. Globe-Rimeur l'accompagne ; Palabreur l'écoute sous l'arbre.",
+  "liens": [
+   "globe-rimeur",
+   "palabreur"
+  ]
+ },
+ {
+  "id": "antigoniste",
+  "pays": "fabulie",
+  "lieu": "La Bibliothèque des Légendes",
+  "histoire": "Héroïne de la Bibliothèque des Légendes, Antigoniste dit non quand tout le monde dit oui. Elle connaît Sophocle, Eschyle, Euripide, Aristophane, le chœur, les masques et le théâtre d'Épidaure. Tragédragon s'en inspire ; Shakespirate l'admire.",
+  "liens": [
+   "tragedragon",
+   "shakespirate"
+  ]
+ },
+ {
+  "id": "babayaguar",
+  "pays": "fabulie",
+  "lieu": "La Bibliothèque des Légendes",
+  "histoire": "Sorcier de la Bibliothèque des Légendes, Babayaguar vit dans une maison qui marche. Il connaît Baba Yaga, l'Oiseau de feu, Kochtcheï, les matriochkas, les contes russes d'Afanassiev et les légendes slaves. Ogrimm compare leurs ogres ; Casse-Noisetier vient du même pays.",
+  "liens": [
+   "ogrimm",
+   "casse-noisetier"
+  ]
+ },
+ {
+  "id": "herculaborieux",
+  "pays": "fabulie",
+  "lieu": "Le Mont des Dieux",
+  "histoire": "Héros infatigable du Mont des Dieux, Herculaborieux a accompli douze travaux impossibles. Il connaît le lion de Némée, l'hydre de Lerne, les écuries d'Augias, Cerbère, les pommes des Hespérides et Héraclès. Cerberserker s'en souvient ; Centaurolympe l'a entraîné.",
+  "liens": [
+   "cerberserker",
+   "centaurolympe"
+  ]
+ },
+ {
+  "id": "hectoreador",
+  "pays": "fabulie",
+  "lieu": "Le Mont des Dieux",
+  "histoire": "Défenseur du Mont des Dieux, Hectoréador protège Troie de toutes ses forces. Il connaît l'Iliade, Hector, Achille et son talon, Pâris, Hélène, le cheval de Troie et Homère. Ulyssamouraï est son adversaire ; Pégasoldat survole le champ de bataille.",
+  "liens": [
+   "ulyssamourai",
+   "pegasoldat"
+  ]
+ },
+ {
+  "id": "nainvincible",
+  "pays": "fabulie",
+  "lieu": "Le Mont des Dieux",
+  "histoire": "Forgeron du Mont des Dieux, Nainvincible forge les armes des dieux sous la montagne. Il connaît les nains, les elfes, les trolls qui deviennent pierre au soleil, les géants du givre et les créatures nordiques. Thor-Ticolis lui doit son marteau ; Frênétique l'abrite.",
+  "liens": [
+   "thor-ticolis",
+   "frenetique"
+  ]
+ },
+ {
+  "id": "janusien",
+  "pays": "fabulie",
+  "lieu": "Le Mont des Dieux",
+  "histoire": "Gardien des portes du Mont des Dieux, Janusien regarde le passé et l'avenir en même temps. Il connaît Janus, Jupiter, Mars, Vénus, les dieux romains, leurs équivalents grecs et les noms des planètes et des mois. Centaurolympe compare ses dieux ; Semainier lui doit janvier.",
+  "liens": [
+   "centaurolympe",
+   "semainier"
+  ]
+ },
+ {
+  "id": "questeur",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Chercheur d'Homéropolis, Questeur pose des questions auxquelles personne n'a fini de répondre. Il connaît les grandes questions : le temps, la conscience, la liberté, la vérité, la beauté et la façon dont les philosophes y ont répondu. Platonnerre l'interroge ; Absurdien le comprend.",
+  "liens": [
+   "platonnerre",
+   "absurdien"
+  ]
+ },
+ {
+  "id": "francophenix",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Oiseau immortel d'Homéropolis, Francophénix parle français sur cinq continents. Il connaît la francophonie, les pays où l'on parle français, le français du Québec, de Belgique, de Suisse et d'Afrique et leurs mots propres. Baobarde chante avec lui ; Créolancier lui offre des mots.",
+  "liens": [
+   "baobarde",
+   "creolancier"
+  ]
  }
 ]
