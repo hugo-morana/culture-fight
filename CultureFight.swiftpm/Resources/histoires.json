@@ -9808,5 +9808,295 @@
    "postillon",
    "chappelier"
   ]
+ },
+ {
+  "id": "quarantenaire",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Garde des portes de Cardiopolis, Quarantenaire fait patienter chaque voyageur quarante jours. Il connaît les grandes épidémies, la peste, le choléra, la grippe espagnole et l'origine du mot quarantaine. Vaccinquisiteur le relève ; Microbandit essaie de passer la frontière.",
+  "liens": [
+   "vaccinquisiteur",
+   "microbandit"
+  ]
+ },
+ {
+  "id": "legionel",
+  "pays": "chronie",
+  "lieu": "Le Quartier antique",
+  "histoire": "Soldat d'élite du Quartier antique, Légionel marche trente kilomètres par jour avec son paquetage. Il connaît les légions, la tortue, le camp romain, les centurions et les grandes batailles de Rome. Sénatorc lui donne ses ordres ; Aquéductor lui construit ses routes.",
+  "liens": [
+   "senatorc",
+   "aqueductor"
+  ]
+ },
+ {
+  "id": "moineclair",
+  "pays": "chronie",
+  "lieu": "La Citadelle médiévale",
+  "histoire": "Copiste de la Citadelle médiévale, Moinéclair recopie un livre en un éclair, là où d'autres mettent un an. Il connaît les monastères, les abbayes, les enluminures, les ordres religieux et la vie des moines. Croisé-les-Doigts le protège ; Hugues Cape-et-Épée lui commande des chroniques.",
+  "liens": [
+   "croise-les-doigts",
+   "hugues-cape-et-epee"
+  ]
+ },
+ {
+  "id": "conquistador-lion",
+  "pays": "chronie",
+  "lieu": "Le Palais des Temps modernes",
+  "histoire": "Aventurier du Palais des Temps modernes, Conquistador-Lion a traversé l'océan pour atteindre un monde inconnu des Européens. Il connaît les conquistadors, les Aztèques, les Incas, Cortés, Pizarro et les conséquences de la conquête. Magellame lui prête son navire ; Boussolat lui trace la route.",
+  "liens": [
+   "magellame",
+   "boussolat"
+  ]
+ },
+ {
+  "id": "encyclopedard",
+  "pays": "chronie",
+  "lieu": "Le Palais des Temps modernes",
+  "histoire": "Esprit vif du Palais des Temps modernes, Encyclopédard veut rassembler tous les savoirs dans un seul livre. Il connaît les Lumières, Diderot, d'Alembert, Voltaire, Montesquieu, les salons et l'Encyclopédie. Versaillard le trouve insolent ; Descartouche l'encourage.",
+  "liens": [
+   "versaillard",
+   "descartouche"
+  ]
+ },
+ {
+  "id": "mousquetonnerre",
+  "pays": "chronie",
+  "lieu": "Le Palais des Temps modernes",
+  "histoire": "Soldat du roi au Palais des Temps modernes, Mousquetonnerre tire et charge plus vite que son ombre. Il connaît la guerre de Trente Ans, la Fronde, Vauban et ses forteresses, Rocroi et les batailles de Louis XIV. Bourbonze lui confie sa garde ; Dumasquetaire écrit ses exploits.",
+  "liens": [
+   "bourbonze",
+   "dumasquetaire"
+  ]
+ },
+ {
+  "id": "napoleonin",
+  "pays": "chronie",
+  "lieu": "Le Palais des Temps modernes",
+  "histoire": "Stratège du Palais des Temps modernes, Napoléonin surgit toujours là où on ne l'attend pas. Il connaît Bonaparte, le Consulat, le Code civil, le sacre, les institutions et les grandes réformes de l'Empire. Grognardin le suit partout ; Waterlooser préfère ne pas parler de la fin.",
+  "liens": [
+   "grognardin",
+   "waterlooser"
+  ]
+ },
+ {
+  "id": "muetadore",
+  "pays": "palettia",
+  "lieu": "Pinceaurence",
+  "histoire": "Comédien silencieux de Pinceaurence, Muetadore gagne ses duels par une chute bien placée. Il connaît le cinéma muet, Chaplin, Keaton, Max Linder, les intertitres et les pianistes de salle. Clapocalypse imite ses cascades ; Animatorc dessine ses grimaces.",
+  "liens": [
+   "clapocalypse",
+   "animatorc"
+  ]
+ },
+ {
+  "id": "effetspecial",
+  "pays": "palettia",
+  "lieu": "Pinceaurence",
+  "histoire": "Magicien des studios de Pinceaurence, Effetspécial fait apparaître des dinosaures et des vaisseaux là où il n'y a rien. Il connaît les trucages, l'image par image, les maquettes, le fond vert et les images de synthèse. Clapocalypse lui confie ses explosions ; Animatorc lui prête ses dessins.",
+  "liens": [
+   "clapocalypse",
+   "animatorc"
+  ]
+ },
+ {
+  "id": "brancardinal",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Secouriste de Cardiopolis, Brancardinal accourt dès qu'on l'appelle. Il connaît les gestes qui sauvent, les numéros d'urgence, la position latérale de sécurité, le massage cardiaque et le défibrillateur. Antibiotitan prend le relais ; Valvelancier lui doit la vie.",
+  "liens": [
+   "antibiotitan",
+   "valvelancier"
+  ]
+ },
+ {
+  "id": "lanterniere",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Infirmière de Cardiopolis, Lanternière fait sa ronde de nuit, lanterne à la main. Elle connaît Florence Nightingale, Elizabeth Blackwell, Madeleine Brès, Virginia Apgar et les grandes figures féminines de la médecine. Pasteurion l'admire ; Chirurgéant l'appelle à chaque opération.",
+  "liens": [
+   "pasteurion",
+   "chirurgeant"
+  ]
+ },
+ {
+  "id": "soixante-huitard",
+  "pays": "chronie",
+  "lieu": "Le Quartier contemporain",
+  "histoire": "Militant du Quartier contemporain, Soixante-Huitard a vécu les années de croissance et la révolte de Mai. Il connaît les Trente Glorieuses, la société de consommation, Mai 68, de Gaulle et les grandes réformes. Présidentaïkido le trouve bruyant ; Matignator note ses revendications.",
+  "liens": [
+   "presidentaikido",
+   "matignator"
+  ]
+ },
+ {
+  "id": "mobilancier",
+  "pays": "palettia",
+  "lieu": "La Galerie des Maîtres",
+  "histoire": "Lancier de la Galerie des Maîtres, Mobilancier garde l'équilibre en toutes circonstances. Il connaît Giacometti, Brancusi, Calder, Camille Claudel, Niki de Saint Phalle et la sculpture moderne. Rodinosaure lui sert de maître ; Bronzeur coule ses œuvres.",
+  "liens": [
+   "rodinosaure",
+   "bronzeur"
+  ]
+ },
+ {
+  "id": "etalonnel",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Maîtresse d'armes de Pythagopolis, Étalonnel mesure tout avant de frapper. Elle connaît le mètre, le kilogramme, la seconde, les unités anciennes, le pouce, le pied et la naissance du système métrique. Équerrier mesure ses angles ; Pi-Rate mesure ses cercles.",
+  "liens": [
+   "equerrier",
+   "pi-rate"
+  ]
+ },
+ {
+  "id": "coagulator",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Réparateur de Cardiopolis, Coagulator bouche chaque fuite en quelques minutes. Il connaît les plaquettes, la coagulation, la croûte, la cicatrisation, l'hémophilie et les pansements. Globulancier passe devant lui ; Transfusilier compte sur lui.",
+  "liens": [
+   "globulancier",
+   "transfusilier"
+  ]
+ },
+ {
+  "id": "divanturier",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Explorateur de l'esprit à Cardiopolis, Divanturier voyage sans quitter son fauteuil. Il connaît Pinel, Freud, Jung, Piaget, Françoise Dolto, la psychologie, la psychiatrie et l'histoire des soins de l'esprit. Hémisphérinx lui confie ses souvenirs ; Sommeilleur ses rêves.",
+  "liens": [
+   "hemispherinx",
+   "sommeilleur"
+  ]
+ },
+ {
+  "id": "rangerrier",
+  "pays": "sylvanie",
+  "lieu": "Darwinia",
+  "histoire": "Gardien des grands espaces de Darwinia, Rangerrier protège les parcs nationaux. Il connaît Yellowstone, premier parc national, la Vanoise, les Calanques, le Serengeti, Galápagos et les réserves du monde. Abeillécolo l'épaule ; Ourserker vit chez lui.",
+  "liens": [
+   "abeillecolo",
+   "ourserker"
+  ]
+ },
+ {
+  "id": "boutonnier",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Chevalier de Cardiopolis, Boutonnier a attrapé toutes les maladies de l'enfance. Il connaît la varicelle, la rougeole, les oreillons, la rubéole, la scarlatine et les vaccins qui les ont fait reculer. Vaccinquisiteur le protège ; Fièvrier lui tient compagnie.",
+  "liens": [
+   "vaccinquisiteur",
+   "fievrier"
+  ]
+ },
+ {
+  "id": "humanitank",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Blindé pacifique de Cardiopolis, Humanitank soigne là où les autres n'osent pas aller. Il connaît Henri Dunant, la Croix-Rouge, les médecins humanitaires, les hôpitaux de campagne et la médecine en temps de crise. Lanternière l'accompagne ; Hospitalion lui envoie du matériel.",
+  "liens": [
+   "lanterniere",
+   "hospitalion"
+  ]
+ },
+ {
+  "id": "lincolonel",
+  "pays": "chronie",
+  "lieu": "Le Palais des Temps modernes",
+  "histoire": "Officier du Palais des Temps modernes, Lincolonel a vu les États-Unis se déchirer puis se réunir. Il connaît Abraham Lincoln, la guerre de Sécession, l'abolition de l'esclavage, la conquête de l'Ouest et la ruée vers l'or. Orpaillard y était ; Bismarquis le regarde de loin.",
+  "liens": [
+   "orpaillard",
+   "bismarquis"
+  ]
+ },
+ {
+  "id": "colombattant",
+  "pays": "chronie",
+  "lieu": "Le Quartier contemporain",
+  "histoire": "Combattant du Quartier contemporain, Colombattant gagne ses combats sans jamais frapper. Il connaît Gandhi, Martin Luther King, Nelson Mandela, Rosa Parks, Malala et les prix Nobel de la paix. Suffragiste l'a inspiré ; Diplomage signe ses traités.",
+  "liens": [
+   "suffragiste",
+   "diplomage"
+  ]
+ },
+ {
+  "id": "bombardier",
+  "pays": "palettia",
+  "lieu": "Pinceaurence",
+  "histoire": "Artiste des murs de Pinceaurence, Bombardier peint une fresque géante en une nuit. Il connaît le street art, le graffiti, le pochoir, les fresques murales, les grands artistes de rue et les murs célèbres. Picassassin le respecte ; Avant-Gardien l'expose au musée.",
+  "liens": [
+   "picassassin",
+   "avant-gardien"
+  ]
+ },
+ {
+  "id": "solfegendaire",
+  "pays": "palettia",
+  "lieu": "L'Opéra de Pinceaurence",
+  "histoire": "Professeur de l'Opéra de Pinceaurence, Solfégendaire lit une partition comme un livre. Il connaît le solfège, les notes, la clé de sol et la clé de fa, les rythmes, les gammes, les tempos et les mots italiens de la musique. Saisonnet compose avec lui ; Percussionnaire bat sa mesure.",
+  "liens": [
+   "saisonnet",
+   "percussionnaire"
+  ]
+ },
+ {
+  "id": "clevaliere",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Écrivaine guerrière d'Homéropolis, Clévalière a ouvert la voie aux romancières. Elle connaît Madame de La Fayette, George Sand, Colette, Marguerite Yourcenar, Annie Ernaux et les romancières françaises. Madelame partage ses lectures ; Hugolem la respecte.",
+  "liens": [
+   "madelame",
+   "hugolem"
+  ]
+ },
+ {
+  "id": "lazaretier",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Gardien des vieux hôpitaux de Cardiopolis, Lazaretier connaît les maladies qui terrifiaient nos ancêtres. Il sait tout de la lèpre, de la tuberculose, du scorbut des marins guéri par les citrons, de la variole et des lazarets. Quarantenaire est son collègue ; Vaccinquisiteur les a fait reculer.",
+  "liens": [
+   "quarantenaire",
+   "vaccinquisiteur"
+  ]
+ },
+ {
+  "id": "caduceros",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Héros de Cardiopolis, Caducéros a appris auprès des plus grands médecins français. Il connaît Ambroise Paré, Bichat, Laennec, Claude Bernard, Charcot, Bretonneau et l'histoire de la médecine en France. Pasteurion est son voisin ; Stéthosabre lui doit son outil.",
+  "liens": [
+   "pasteurion",
+   "stethosabre"
+  ]
+ },
+ {
+  "id": "veterinator",
+  "pays": "anatomia",
+  "lieu": "Cardiopolis",
+  "histoire": "Soigneur de Cardiopolis, Vétérinator soigne aussi bien un hamster qu'un éléphant. Il connaît les vétérinaires, la première école vétérinaire de Lyon, les soins aux animaux, les vaccins des animaux et les zoonoses. Croquetaire lui fait confiance ; Ourserker un peu moins.",
+  "liens": [
+   "croquetaire",
+   "ourserker"
+  ]
+ },
+ {
+  "id": "tournesolitaire",
+  "pays": "palettia",
+  "lieu": "Les Jardins impressionnistes",
+  "histoire": "Peintre solitaire des Jardins impressionnistes, Tournesolitaire raconte la vie mouvementée des artistes. Il connaît Van Gogh, Gauguin, Frida Kahlo, Toulouse-Lautrec, Modigliani et les vies étonnantes des peintres. Chevalier Renoir l'invite ; Pointilleux l'admire.",
+  "liens": [
+   "chevalier-renoir",
+   "pointilleux"
+  ]
+ },
+ {
+  "id": "refrainqueur",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Champion des refrains d'Homéropolis, Refrainqueur gagne ses combats en chanson. Il connaît Brassens, Brel, Barbara, Piaf, Aznavour, Ferré, Gainsbourg et la chanson française à texte. Slameur l'admire ; Globe-Rimeur chante avec lui.",
+  "liens": [
+   "slameur",
+   "globe-rimeur"
+  ]
  }
 ]

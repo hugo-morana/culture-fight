@@ -45286,5 +45286,1142 @@
     "url": "https://www.wikitimbres.fr/public/stamps/pdf/CARNET-1989-2.pdf"
    }
   ]
+ },
+ {
+  "id": "batailles-grand-siecle",
+  "sources": [
+   {
+    "titre": "Guerre de Trente Ans (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Guerre_de_Trente_Ans"
+   },
+   {
+    "titre": "Guerre de Hollande (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Guerre_de_Hollande"
+   },
+   {
+    "titre": "Histoire de la France au XVIIe siècle (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_de_la_France_au_XVIIe_si%C3%A8cle"
+   },
+   {
+    "titre": "Enceinte de Rocroi (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Fortifications_de_Rocroi"
+   },
+   {
+    "titre": "Guerre de la ligue d'Augsbourg (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Guerre_de_la_ligue_d'Augsbourg"
+   },
+   {
+    "titre": "Fortifications et constructions de Vauban (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Fortifications_et_constructions_de_Vauban"
+   },
+   {
+    "titre": "Pré carré (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Pr%C3%A9_carr%C3%A9"
+   },
+   {
+    "titre": "Neuf-Brisach (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Neufbrisach"
+   },
+   {
+    "titre": "Villes créées par Vauban (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Villes_cr%C3%A9%C3%A9es_par_Vauban"
+   },
+   {
+    "titre": "Citadelle de Besançon (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Citadelle_de_Besancon"
+   },
+   {
+    "titre": "Histoire militaire de la France (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_militaire_de_la_France"
+   }
+  ]
+ },
+ {
+  "id": "chanson-a-texte",
+  "sources": [
+   {
+    "titre": "Édith Piaf (Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/%C3%89dith_Giovanna_Gassion_dite_%C3%89dith_Piaf/138051"
+   },
+   {
+    "titre": "Charles Aznavour (Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Varenagh_Aznavourian_dit_Charles_Aznavour/107001"
+   },
+   {
+    "titre": "Jacques Brel (Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/wd/110094"
+   },
+   {
+    "titre": "Jacques Brel, la voix vers l'inaccessible étoile (Herodote.net)",
+    "url": "https://www.herodote.net/La_voix_vers_l_inaccessible_etoile-synthese-3218.php"
+   },
+   {
+    "titre": "Georges Brassens (Encyclopædia Universalis)",
+    "url": "https://www.universalis.fr/encyclopedie/georges-brassens/"
+   },
+   {
+    "titre": "Léo Ferré (Encyclopædia Universalis)",
+    "url": "https://www.universalis.fr/encyclopedie/leo-ferre/"
+   },
+   {
+    "titre": "Chanson française : de Saint-Germain-des-Prés aux yéyés (Encyclopædia Universalis)",
+    "url": "https://www.universalis.fr/encyclopedie/chanson-francaise/5-de-saint-germain-des-pres-aux-yeyes/"
+   },
+   {
+    "titre": "The most famous French singers of all time (Classical Music)",
+    "url": "https://classical-music.com/features/artists/most-famous-french-singers-of-all-time"
+   }
+  ]
+ },
+ {
+  "id": "cinema-muet",
+  "sources": [
+   {
+    "titre": "Silent film (Wikipédia anglais, copie Wikiwand)",
+    "url": "https://www.wikiwand.com/en/Silent_film_era"
+   },
+   {
+    "titre": "Cinéma muet (Wikipédia, copie areq.net)",
+    "url": "https://areq.net/lang/fr/Cin%C3%A9ma_muet.html"
+   },
+   {
+    "titre": "Le burlesque au cinéma (Encyclopédie Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/divers/le_burlesque_au_cin%C3%A9ma/29369"
+   },
+   {
+    "titre": "Le Caméraman de Buster Keaton (académie de Strasbourg, Collège au cinéma)",
+    "url": "https://pedagogie.ac-strasbourg.fr/fileadmin/pedagogie/lettres/College_au_cinema/Presentation_Cameraman_Keaton_1.0.pdf"
+   }
+  ]
+ },
+ {
+  "id": "coagulation-cicatrisation",
+  "sources": [
+   {
+    "titre": "Comment le sang coagule-t-il ? (Manuel MSD, grand public)",
+    "url": "https://www.msdmanuals.com/fr/accueil/troubles-du-sang/processus-de-coagulation/comment-le-sang-coagule-t-il"
+   },
+   {
+    "titre": "Revue générale de l'hémostase (Manuel MSD, professionnels)",
+    "url": "https://www.msdmanuals.com/fr/professional/hématologie-et-oncologie/hémostase/revue-générale-de-l-hémostase"
+   },
+   {
+    "titre": "Hémophilie (Manuel MSD, professionnels)",
+    "url": "https://www.msdmanuals.com/fr/professional/hématologie/troubles-de-la-coagulation/hémophilie"
+   },
+   {
+    "titre": "Maladie de von Willebrand (Manuel MSD, professionnels)",
+    "url": "https://www.msdmanuals.com/fr/professional/hématologie/thrombopénie-et-dysfonctionnement-des-plaquettes/maladie-de-von-willebrand"
+   },
+   {
+    "titre": "Constituants du sang (Manuel MSD, grand public)",
+    "url": "https://www.msdmanuals.com/fr/accueil/troubles-du-sang/biologie-du-sang/constituants-du-sang"
+   },
+   {
+    "titre": "Hémostase, cicatrisation, cicatrice, hémophilie (définitions Futura Santé)",
+    "url": "https://www.futura-sciences.com/sante/definitions/medecine-hemostase-14352/"
+   },
+   {
+    "titre": "Clotting factors (WikiLectures)",
+    "url": "https://wikilectures.eu/w/Clotting_factors"
+   },
+   {
+    "titre": "Band-Aid (Wikipédia anglophone, copie Wikiwand)",
+    "url": "https://www.wikiwand.com/en/articles/Bandaid"
+   }
+  ]
+ },
+ {
+  "id": "conquistadors",
+  "sources": [
+   {
+    "titre": "Hernán Cortés (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Hern%c3%a1n_Cort%c3%a9s"
+   },
+   {
+    "titre": "Conquistador (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Conquistador"
+   },
+   {
+    "titre": "Fall of Tenochtitlan (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan"
+   },
+   {
+    "titre": "Francisco Pizarro (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Francisco_Pizarro"
+   },
+   {
+    "titre": "Moctezuma II (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Moctezuma_II"
+   },
+   {
+    "titre": "Bartolomé de las Casas (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas"
+   },
+   {
+    "titre": "Atahualpa (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Atahualpa"
+   },
+   {
+    "titre": "Aztèques (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Azt%C3%A8ques"
+   },
+   {
+    "titre": "Bataille de Cajamarca (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Cajamarca"
+   },
+   {
+    "titre": "Prise de Cuzco (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Prise_de_Cuzco"
+   }
+  ]
+ },
+ {
+  "id": "consulat",
+  "sources": [
+   {
+    "titre": "Consulat (World History Encyclopedia, en français)",
+    "url": "https://www.worldhistory.org/trans/fr/1-21898/consulat/"
+   },
+   {
+    "titre": "French Consulate (Wikipédia anglais, copie Wikiwand)",
+    "url": "https://www.wikiwand.com/en/articles/Consulat"
+   },
+   {
+    "titre": "Consulat (Vikidia)",
+    "url": "https://fr.vikidia.org/wiki/Consulat_(R%C3%A9volution_fran%C3%A7aise)"
+   },
+   {
+    "titre": "Premier consul (Vikidia)",
+    "url": "https://fr.vikidia.org/wiki/Premier_consul"
+   },
+   {
+    "titre": "Premier Empire (Vikidia)",
+    "url": "https://fr.vikidia.org/wiki/Premier_Empire"
+   },
+   {
+    "titre": "Le Code civil des Français : quelques points de repère (Fondation Napoléon)",
+    "url": "https://www.napoleon.org/histoire-des-2-empires/articles/le-code-civil-des-francais-21-mars-1804-quelques-points-de-repere/"
+   },
+   {
+    "titre": "Le Code civil : naissance, principes et postérité (Fondation Napoléon)",
+    "url": "https://www.napoleon.org/enseignants/documents/le-code-civil-21-mars-1804-naissance-principes-et-posterite"
+   },
+   {
+    "titre": "21 mars 1804 : le Code civil (Hérodote)",
+    "url": "https://www.herodote.net/21_mars_1804-evenement-18040322.php"
+   }
+  ]
+ },
+ {
+  "id": "effets-speciaux",
+  "sources": [
+   {
+    "titre": "Introduction à l'histoire des effets spéciaux (Ciné-Hig, Clionautes)",
+    "url": "https://cinehig.clionautes.org/wp-content/uploads/cine/2018/09/introductionhistoireeffetsspeciaux-2.pdf"
+   },
+   {
+    "titre": "Effets spéciaux : crevez l'écran ! (Cité des sciences et de l'industrie)",
+    "url": "https://www.cite-sciences.fr/fileadmin/fileadmin_CSI/fichiers/ressources-en-ligne/editions/_documents/EffetsSpeciaux_2.pdf"
+   },
+   {
+    "titre": "Les secrets des effets spéciaux (CNC, 2019)",
+    "url": "https://www.cnc.fr/cinema/actualites/les-secrets-des-effets-speciaux_1033209"
+   }
+  ]
+ },
+ {
+  "id": "femmes-medecins-infirmieres",
+  "sources": [
+   {
+    "titre": "Women in medicine (Hektoen International, 2025)",
+    "url": "https://hekint.org/2025/03/10/women-in-medicine/"
+   },
+   {
+    "titre": "13 Trailblazing Women Who Redefined Medicine (BestColleges)",
+    "url": "https://www.bestcolleges.com/blog/women-who-redefined-medicine/"
+   },
+   {
+    "titre": "The first female doctors in Britain (History UK)",
+    "url": "https://www.history.co.uk/articles/first-female-doctors-in-britain"
+   },
+   {
+    "titre": "Madeleine Brès (Wikipédia anglais, copie Wikiwand)",
+    "url": "https://www.wikiwand.com/en/articles/Madeleine_Br%C3%A8s"
+   },
+   {
+    "titre": "Il y a 150 ans, la faculté de médecine de Paris s'ouvrait aux femmes (Le Quotidien du médecin)",
+    "url": "https://www.lequotidiendumedecin.fr/archives/il-y-150-ans-la-faculte-de-medecine-de-paris-souvrait-aux-femmes"
+   }
+  ]
+ },
+ {
+  "id": "figures-de-la-paix",
+  "sources": [
+   {
+    "titre": "The Nobel Peace Prize 1901-2000 (nobelprize.org)",
+    "url": "https://www.nobelprize.org/prizes/themes/the-nobel-peace-prize-1901-2000/"
+   },
+   {
+    "titre": "Prix Nobel de la paix (Techno-Science)",
+    "url": "https://www.techno-science.net/fr/definitions/prix-nobel-de-la-paix"
+   },
+   {
+    "titre": "Nobel Peace Prize (Wikipedia for Schools, SolarSPELL)",
+    "url": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/wp/n/Nobel_Peace_Prize.htm"
+   },
+   {
+    "titre": "Martin Luther King, Jr. (Wikipedia for Schools, SolarSPELL)",
+    "url": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/wp/m/Martin_Luther_King%252C_Jr..htm"
+   },
+   {
+    "titre": "Nelson Mandela (Wikipedia for Schools, SolarSPELL)",
+    "url": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/wp/n/Nelson_Mandela.htm"
+   },
+   {
+    "titre": "Mahatma Gandhi (Wikipedia for Schools, SolarSPELL)",
+    "url": "https://solarspell-dls.sfis.asu.edu/mea/wikipedia/wp/m/Mahatma_Gandhi.htm"
+   },
+   {
+    "titre": "Rosa Parks (HISTORY.com)",
+    "url": "https://www.history.com/articles/rosa-parks"
+   },
+   {
+    "titre": "Malala Yousafzai, biographie (nobelprize.org)",
+    "url": "https://nobelprize.org/prizes/peace/2014/yousafzai/biographical"
+   },
+   {
+    "titre": "Martin Luther King Jr. Timeline (Britannica)",
+    "url": "https://www.britannica.com/summary/Martin-Luther-King-Jr-Timeline"
+   }
+  ]
+ },
+ {
+  "id": "grandes-epidemies",
+  "sources": [
+   {
+    "titre": "Quarantine (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Quarantine"
+   },
+   {
+    "titre": "Lazzarettos of Dubrovnik (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Lazzarettos_of_Dubrovnik"
+   },
+   {
+    "titre": "Black Death (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Black_Death"
+   },
+   {
+    "titre": "Spanish flu (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Spanish_flu"
+   },
+   {
+    "titre": "Plague of Justinian (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Plague_of_Justinian"
+   },
+   {
+    "titre": "List of epidemics and pandemics (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics"
+   },
+   {
+    "titre": "Peste noire (Vikidia)",
+    "url": "https://fr.vikidia.org/wiki/Peste_noire"
+   },
+   {
+    "titre": "Épidémie (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9mie"
+   },
+   {
+    "titre": "Pandémie de grippe (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Pand%C3%A9mie_de_grippe"
+   },
+   {
+    "titre": "Peste de Marseille (1720) (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Peste_de_Marseille_(1720)"
+   },
+   {
+    "titre": "Peste de 1720 en Provence et Languedoc (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Peste_de_1720"
+   },
+   {
+    "titre": "Deuxième pandémie de choléra (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Deuxi%C3%A8me_pand%C3%A9mie_de_chol%C3%A9ra"
+   },
+   {
+    "titre": "Liste des épidémies de peste (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Liste_des_%C3%A9pid%C3%A9mies_de_peste"
+   }
+  ]
+ },
+ {
+  "id": "grands-medecins-francais",
+  "sources": [
+   {
+    "titre": "Xavier Bichat (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Xavier_Bichat"
+   },
+   {
+    "titre": "Xavier Bichat (Dictionnaire Napoléon, napoleon.org)",
+    "url": "https://www.napoleon.org/fr/salle_lecture/biographies/files/xavier_bichat.asp"
+   },
+   {
+    "titre": "Jean-Martin Charcot (Encyclopædia Universalis)",
+    "url": "https://www.universalis.fr/encyclopedie/jean-martin-charcot/"
+   },
+   {
+    "titre": "Charcot, Jean Martin (Encyclopedia.com)",
+    "url": "https://www.encyclopedia.com/people/medicine/medicine-biographies/jean-martin-charcot"
+   },
+   {
+    "titre": "Pinel, Philippe (Encyclopedia.com)",
+    "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/pinel-philippe"
+   },
+   {
+    "titre": "Pierre Bretonneau (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Pierre_Bretonneau"
+   },
+   {
+    "titre": "Pierre Fidèle Bretonneau (Encyclopædia Universalis)",
+    "url": "https://www.universalis.fr/encyclopedie/pierre-fidele-bretonneau/"
+   }
+  ]
+ },
+ {
+  "id": "guerre-de-secession",
+  "sources": [
+   {
+    "titre": "Abraham Lincoln (Wikipédia anglophone, copie Wikiwand)",
+    "url": "https://wikiwand.com/en/articles/Abraham_Lincoln"
+   },
+   {
+    "titre": "Abraham Lincoln (World History Encyclopedia)",
+    "url": "https://www.worldhistory.org/trans/fr/1-21379/abraham-lincoln/"
+   },
+   {
+    "titre": "Guerre de Sécession (Vikidia)",
+    "url": "https://fr.vikidia.org/wiki/Guerre_de_Sécession"
+   },
+   {
+    "titre": "Abraham Lincoln (Vikidia)",
+    "url": "https://fr.vikidia.org/wiki/Abraham_Lincoln"
+   },
+   {
+    "titre": "Guerre de Sécession (L'Encyclopédie canadienne)",
+    "url": "https://www.thecanadianencyclopedia.ca/fr/article/guerre-de-secession"
+   },
+   {
+    "titre": "Conquête de l'Ouest (copie de Wikipédia, areq.net)",
+    "url": "https://areq.net/lang/fr/Conqu%C3%AAte_de_l'Ouest.html"
+   },
+   {
+    "titre": "Conquête de l'Ouest, repères chronologiques (Universalis)",
+    "url": "https://www.universalis.fr/encyclopedie/conquete-de-l-ouest-reperes-chronologiques/"
+   },
+   {
+    "titre": "Ouest américain (Techno-Science)",
+    "url": "https://www.techno-science.net/fr/definitions/ouest-americain"
+   }
+  ]
+ },
+ {
+  "id": "legions-romaines",
+  "sources": [
+   {
+    "titre": "Légion romaine (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/L%C3%A9gion_romaine"
+   },
+   {
+    "titre": "Légionnaire romain (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/L%C3%A9gionnaire_romain"
+   },
+   {
+    "titre": "Tortue (formation) (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Tortue_(formation)"
+   },
+   {
+    "titre": "Camp romain (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Camp_romain"
+   },
+   {
+    "titre": "Grades de l'armée romaine (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Grades_de_l%27arm%C3%A9e_romaine"
+   },
+   {
+    "titre": "Bataille de Teutobourg (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Teutobourg"
+   },
+   {
+    "titre": "Aigle romaine (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Aigle_romaine"
+   },
+   {
+    "titre": "Garde prétorienne (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Garde_pr%C3%A9torienne"
+   },
+   {
+    "titre": "Liste de batailles impliquant les Romains (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Liste_de_batailles_impliquant_les_Romains"
+   },
+   {
+    "titre": "Bataille de Cannes (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Cannes"
+   },
+   {
+    "titre": "Manipule romain (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Manipule_romain"
+   },
+   {
+    "titre": "Cohorte romaine (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Cohorte_romaine"
+   }
+  ]
+ },
+ {
+  "id": "lumieres-et-encyclopedie",
+  "sources": [
+   {
+    "titre": "Encyclopédie ou Dictionnaire raisonné des sciences, des arts et des métiers (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Encyclop%C3%A9die_ou_Dictionnaire_raisonn%C3%A9_des_sciences,_des_arts_et_des_m%C3%A9tiers"
+   },
+   {
+    "titre": "Lumières (philosophie) (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Lumi%C3%A8res_(philosophie)"
+   },
+   {
+    "titre": "Siècle des Lumières (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Si%C3%A8cle_des_Lumi%C3%A8res"
+   },
+   {
+    "titre": "Encyclopédie (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Encyclop%C3%A9die"
+   },
+   {
+    "titre": "Affaire Calas (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Affaire_Calas"
+   },
+   {
+    "titre": "Traité sur la tolérance (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_sur_la_tol%C3%A9rance"
+   },
+   {
+    "titre": "Correspondance de Voltaire (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Correspondance_de_Voltaire"
+   },
+   {
+    "titre": "Liste des œuvres de Voltaire (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Liste_des_%C5%93uvres_de_Voltaire"
+   }
+  ]
+ },
+ {
+  "id": "maladies-d-autrefois",
+  "sources": [
+   {
+    "titre": "La lèpre, à rebours des idées reçues (Herodote.net)",
+    "url": "https://www.herodote.net/La_lepre_a_rebours_des_idees_recues-synthese-2757.php"
+   },
+   {
+    "titre": "Lèpre (Dictionnaire historique de la Suisse)",
+    "url": "https://hls-dhs-dss.ch/fr/articles/007983/2009-03-19/"
+   },
+   {
+    "titre": "History of leprosy (News-Medical)",
+    "url": "https://www.news-medical.net/health/History-of-leprosy.aspx"
+   },
+   {
+    "titre": "Tuberculose (Dictionnaire historique de la Suisse)",
+    "url": "https://hls-dhs-dss.ch/fr/articles/007982/2012-12-07/"
+   },
+   {
+    "titre": "Sanatoriums (Dictionnaire historique de la Suisse)",
+    "url": "https://hls-dhs-dss.ch/fr/articles/014073/2017-05-04/"
+   },
+   {
+    "titre": "Tuberculosis through history (Britannica)",
+    "url": "https://www.britannica.com/science/tuberculosis/Tuberculosis-through-history"
+   },
+   {
+    "titre": "La lutte contre la tuberculose (Société de pathologie, Aix-Marseille Université)",
+    "url": "https://smpm.univ-amu.fr/sites/default/files/ressources_docs/La%20lutte%20contre%20la%20tuberculose%20du%20d%C3%A9but%20du%20XXe%20si%C3%A8cle%20%C3%A0%20l%27entre-deux-guerres%20.pdf"
+   },
+   {
+    "titre": "Scurvy (Wikiwand)",
+    "url": "https://wikiwand.com/en/Scurvy"
+   },
+   {
+    "titre": "Scorbut (areq.net, copie de Wikipédia)",
+    "url": "https://areq.net/lang/fr/Scorbut.html"
+   }
+  ]
+ },
+ {
+  "id": "maladies-enfance",
+  "sources": [
+   {
+    "titre": "Présentation des infections virales chez les enfants (Manuel MSD, grand public)",
+    "url": "https://www.msdmanuals.com/fr/accueil/problèmes-de-santé-infantiles/infections-virales-fréquentes-chez-les-nourrissons-et-les-enfants/présentation-des-infections-virales-chez-les-enfants"
+   },
+   {
+    "titre": "Certaines infections virales provoquant une éruption cutanée chez l'enfant (Manuel Merck)",
+    "url": "https://www.merckmanuals.com/fr-ca/accueil/multimedia/table/certaines-infections-virales-provoquant-une-éruption-cutanée-chez-lenfant"
+   },
+   {
+    "titre": "Rougeole, oreillons, rubéole, varicelle (Manuel MSD, grand public)",
+    "url": "https://www.msdmanuals.com/fr/accueil/problèmes-de-santé-infantiles/infections-virales-fréquentes-chez-les-nourrissons-et-les-enfants/rougeole"
+   },
+   {
+    "titre": "Vaccin contre la rougeole, les oreillons et la rubéole (Manuel MSD, grand public)",
+    "url": "https://www.msdmanuals.com/fr/accueil/infections/immunisation/vaccin-contre-la-rougeole-les-oreillons-et-la-rubéole"
+   },
+   {
+    "titre": "Exanthem (Wikipédia anglophone)",
+    "url": "https://en.wikipedia.org/wiki/Exanthem"
+   },
+   {
+    "titre": "Second, fifth and sixth disease (Life in the Fast Lane, eponymes médicaux)",
+    "url": "https://litfl.com/second-disease/"
+   }
+  ]
+ },
+ {
+  "id": "medecine-humanitaire",
+  "sources": [
+   {
+    "titre": "Henry Dunant (Wikipédia anglophone)",
+    "url": "https://en.wikipedia.org/wiki/Henry_Dunant"
+   },
+   {
+    "titre": "International Committee of the Red Cross (Wikipédia anglophone)",
+    "url": "https://en.wikipedia.org/wiki/International_Committee_of_the_Red_Cross"
+   },
+   {
+    "titre": "International Red Cross and Red Crescent Movement (Wikipédia anglophone)",
+    "url": "https://en.wikipedia.org/wiki/International_Red_Cross_and_Red_Crescent_Movement"
+   },
+   {
+    "titre": "Geneva Conventions (Wikipédia anglophone)",
+    "url": "https://en.wikipedia.org/wiki/Geneva_Conventions"
+   },
+   {
+    "titre": "Henry Dunant (1828-1910) (CICR)",
+    "url": "https://www.icrc.org/en/document/henry-dunant-1828-1910"
+   },
+   {
+    "titre": "Henry Dunant (Chemins de mémoire, ministère des Armées)",
+    "url": "https://www.cheminsdememoire.gouv.fr/en/henry-dunant"
+   },
+   {
+    "titre": "Our history : founding (Médecins sans frontières)",
+    "url": "https://www.doctorswithoutborders.org/who-we-are/history/founding"
+   },
+   {
+    "titre": "Médecins sans frontières, prix Nobel de la paix 1999 (Nobelprize.org)",
+    "url": "https://www.nobelprize.org/prizes/peace/1999/msf/speedread/"
+   },
+   {
+    "titre": "Doctors Without Borders: 50 years (AFP, Inquirer)",
+    "url": "https://newsinfo.inquirer.net/1442623/doctors-without-borders-50-years-of-emergency-revolt-and-dreams"
+   }
+  ]
+ },
+ {
+  "id": "monasteres-moyen-age",
+  "sources": [
+   {
+    "titre": "Abbaye de Cluny (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Abbaye_de_Cluny"
+   },
+   {
+    "titre": "Ordre cistercien (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Ordre_de_Citeaux"
+   },
+   {
+    "titre": "Abbaye de Cîteaux (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Abbaye_de_C%C3%AEteaux"
+   },
+   {
+    "titre": "Ordre des Chartreux (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Ordre_des_Chartreux"
+   },
+   {
+    "titre": "Ordre de Saint-Benoît (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Ordre_de_Saint-Beno%C3%AEt"
+   },
+   {
+    "titre": "Dominican Order (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Dominican_Order"
+   },
+   {
+    "titre": "Franciscans (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Franciscans"
+   },
+   {
+    "titre": "Mendicant orders (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Mendicant_orders"
+   },
+   {
+    "titre": "Carmelites (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Carmelites"
+   },
+   {
+    "titre": "Thomas Aquinas (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Thomas_Aquinas"
+   }
+  ]
+ },
+ {
+  "id": "parcs-nationaux",
+  "sources": [
+   {
+    "titre": "National park (Wikipédia anglophone)",
+    "url": "https://en.wikipedia.org/wiki/National_park"
+   },
+   {
+    "titre": "National park (New World Encyclopedia)",
+    "url": "https://www.newworldencyclopedia.org/entry/national_park"
+   },
+   {
+    "titre": "Yellowstone National Park (Wikipédia anglophone)",
+    "url": "https://en.wikipedia.org/wiki/Yellowstone_National_Park"
+   },
+   {
+    "titre": "Yosemite National Park (Wikipédia anglophone)",
+    "url": "https://en.wikipedia.org/wiki/Yosemite_National_Park"
+   },
+   {
+    "titre": "Swiss National Park (Wikipédia anglophone)",
+    "url": "https://en.wikipedia.org/wiki/Swiss_National_Park"
+   },
+   {
+    "titre": "Northeast Greenland National Park (Wikipédia anglophone)",
+    "url": "https://en.wikipedia.org/wiki/Northeast_Greenland_National_Park"
+   },
+   {
+    "titre": "John Muir (Wikipédia anglophone)",
+    "url": "https://en.wikipedia.org/wiki/John_Muir"
+   },
+   {
+    "titre": "The World's Best National Parks (WorldAtlas)",
+    "url": "https://www.worldatlas.com/national-parks/the-world-s-best-national-parks.html"
+   },
+   {
+    "titre": "Best national parks in the world by continent (Atlas & Boots)",
+    "url": "https://www.atlasandboots.com/best-national-parks-in-the-world-by-continent/"
+   }
+  ]
+ },
+ {
+  "id": "premiers-secours",
+  "sources": [
+   {
+    "titre": "Numéros d'urgence et d'écoute (Service-Public.fr)",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954?trk=public_post-text"
+   },
+   {
+    "titre": "Communications d'urgence (ministère de l'Économie)",
+    "url": "https://www.entreprises.gouv.fr/fr/numerique/politique-numerique/communications-d-urgence"
+   },
+   {
+    "titre": "History of CPR (American Heart Association)",
+    "url": "https://cpr.heart.org/en/resources/history-of-cpr"
+   },
+   {
+    "titre": "History of cardiopulmonary resuscitation (Life in the Fast Lane)",
+    "url": "https://litfl.com/history-of-cardiopulmonary-resuscitation"
+   },
+   {
+    "titre": "Aux origines du Samu (La Revue du Praticien)",
+    "url": "https://www.larevuedupraticien.fr/article/aux-origines-du-samu"
+   },
+   {
+    "titre": "Décès de Louis Lareng (Élysée)",
+    "url": "https://www.elysee.fr/emmanuel-macron/2019/11/04/deces-de-louis-lareng"
+   },
+   {
+    "titre": "SAMU (Encyclopédie Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/divers/SAMU/89900"
+   }
+  ]
+ },
+ {
+  "id": "psychologie-psychanalyse",
+  "sources": [
+   {
+    "titre": "Philippe Pinel (Wikipédia anglophone)",
+    "url": "https://en.wikipedia.org/wiki/Philippe_Pinel"
+   },
+   {
+    "titre": "Jean-Étienne Dominique Esquirol (Wikipédia anglophone)",
+    "url": "https://en.wikipedia.org/wiki/Jean-%C3%89tienne_Dominique_Esquirol"
+   },
+   {
+    "titre": "Psychiatry (Wikipédia anglophone)",
+    "url": "https://en.wikipedia.org/wiki/Psychiatry"
+   },
+   {
+    "titre": "Moral treatment (Wikipédia anglophone)",
+    "url": "https://en.wikipedia.org/wiki/Moral_treatment"
+   },
+   {
+    "titre": "Emil Kraepelin (Wikipédia anglophone)",
+    "url": "https://en.wikipedia.org/wiki/Emil_Kraepelin"
+   },
+   {
+    "titre": "Sigmund Freud (Encyclopédie Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Sigmund_Freud/120378"
+   },
+   {
+    "titre": "Carl Gustav Jung (Encyclopédie Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/wd/126297"
+   },
+   {
+    "titre": "Françoise Dolto (Encyclopédie Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Françoise_Dolto/116797"
+   },
+   {
+    "titre": "Jacques Lacan (Encyclopédie Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Jacques_Marie_Lacan/128309"
+   },
+   {
+    "titre": "Psychanalyse (Encyclopédie Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/divers/psychanalyse/84050"
+   }
+  ]
+ },
+ {
+  "id": "romancieres-francaises",
+  "sources": [
+   {
+    "titre": "8 French female writers whose works have become famous worldwide (Snippets of Paris)",
+    "url": "https://snippetsofparis.com/french-female-writers/"
+   },
+   {
+    "titre": "Écrivains français, classement et portraits (Universalis)",
+    "url": "https://www.universalis.fr/classification/litteratures/ecrivains/ecrivains-europeens/ecrivains-de-langue-francaise/ecrivains-francais/"
+   },
+   {
+    "titre": "Prix Goncourt (Wikipédia anglophone, copie Wikiwand)",
+    "url": "https://wikiwand.com/en/articles/Prix_Goncourt"
+   },
+   {
+    "titre": "Le prix Goncourt : histoire, fonctionnement et anecdotes (L'Éclaireur Fnac)",
+    "url": "https://leclaireur.fnac.com/article/cp72033-le-prix-goncourt-histoire-fonctionnement-et-anecdotes-du-plus-prestigieux-prix-litteraire-francai/"
+   },
+   {
+    "titre": "A black woman for the first time wins France's top literary honour (Maclean's)",
+    "url": "https://www.macleans.ca/general/a-black-woman-for-the-first-time-wins-frances-top-literary-honour/"
+   },
+   {
+    "titre": "Quand les romancières volent dans les plumes (Paris Match Belgique)",
+    "url": "https://www.parismatch.be/culture/litterature/2020/01/20/quand-les-romancieres-volent-dans-les-plumes-EB4TJUPG55DQ3JXQDWQICI3TEM/"
+   }
+  ]
+ },
+ {
+  "id": "sculpture-moderne",
+  "sources": [
+   {
+    "titre": "Alexander Calder (Wikipédia anglophone, copie Wikiwand)",
+    "url": "https://www.wikiwand.com/en/Alexander_Calder"
+   },
+   {
+    "titre": "Alexander Calder : mobiles et stabiles (Britannica)",
+    "url": "https://www.britannica.com/biography/Alexander-Calder/Mobiles-and-stabiles"
+   },
+   {
+    "titre": "Who is Alexander Calder? (Tate)",
+    "url": "https://www.tate.org.uk/art/artists/alexander-calder-848/who-is-alexander-calder"
+   },
+   {
+    "titre": "Constantin Brancusi, dossier de presse de la rétrospective de 1995 (Centre Pompidou)",
+    "url": "https://www.centrepompidou.fr/media/document/38/30/383076f200657662a14da07c48c0e9ad/normal.pdf"
+   },
+   {
+    "titre": "Préparez votre visite : collections modernes (Centre Pompidou)",
+    "url": "https://www.centrepompidou.fr/media/document/ed/0c/ed0cba6db5d9bf8b9618e81a74e73b71/normal.pdf"
+   },
+   {
+    "titre": "Parcours « Arts et techniques » (Centre Pompidou)",
+    "url": "https://www.centrepompidou.fr/media/document/81/f7/81f73522b2432b6655b8b3d90392da50/normal.pdf"
+   },
+   {
+    "titre": "Le cubisme, repenser le monde : parcours pédagogique (Centre Pompidou)",
+    "url": "https://www.centrepompidou.fr/media/document/59/03/590392f5d47dfe16048cd22b32d918ce/normal.pdf"
+   },
+   {
+    "titre": "Parcours « Arts et sacré » (Centre Pompidou)",
+    "url": "https://www.centrepompidou.fr/media/imp/M5050/CPV/b7/dc/M5050-CPV-76e6579c-a0e9-453e-b7dc-cc2c10843001.pdf"
+   },
+   {
+    "titre": "Parcours « Modernités plurielles » (Centre Pompidou)",
+    "url": "https://centrepompidou.fr/media/document/12/ef/12ef1f7dce9d8fb99680eb99dedd7bc6/normal.pdf"
+   },
+   {
+    "titre": "Sculpture, dossier de presse 2003 (Carré d'Art de Nîmes et Centre Pompidou)",
+    "url": "https://carreartmusee.com/fichier/p_media/316/media_fichier_dossier.de.presse.pdf"
+   },
+   {
+    "titre": "10 sculpteurs français à connaître (Artsper)",
+    "url": "https://blog.artsper.com/fr/inspirez-vous/10-sculpteurs-francais-a-connaitre"
+   },
+   {
+    "titre": "Le volume, tout un art : dossier pédagogique (Museum départemental des Hautes-Alpes)",
+    "url": "https://museum.hautes-alpes.fr/app/uploads/2024/11/Le-volume-tout-un-art-dossier-pedagogique-corrige.pdf"
+   }
+  ]
+ },
+ {
+  "id": "solfege",
+  "sources": [
+   {
+    "titre": "Note de musique (Vikidia)",
+    "url": "https://fr.vikidia.org/wiki/Note_de_musique"
+   },
+   {
+    "titre": "D'où viennent les notes de musique ? (RTBF)",
+    "url": "https://www.rtbf.be/article/d-ou-viennent-les-notes-de-musique-11163600"
+   },
+   {
+    "titre": "Glossaire des notions musicales (Philharmonie de Paris)",
+    "url": "https://deneb.philharmoniedeparis.fr/uploads/documents/61ea9a73931e8_GLOSSAIRE_NOTIONS_Jan.22.pdf"
+   },
+   {
+    "titre": "Musique et langage (Larousse, mémo)",
+    "url": "https://www.larousse.fr/dictionnaires/memo/Musique_et_langage/22"
+   },
+   {
+    "titre": "Les notes de musique (Musiclic)",
+    "url": "https://www.musiclic.com/note-de-musique.asp"
+   },
+   {
+    "titre": "Glossaire musical (académie de Nice)",
+    "url": "https://www.pedagogie.ac-nice.fr/dsden06/eac/wp-content/uploads/sites/5/2018/02/Note-sur-le-glossaire-musicale.pdf"
+   },
+   {
+    "titre": "Musique (Larousse, encyclopédie)",
+    "url": "https://larousse.fr/encyclopedie/divers/musique/187823"
+   },
+   {
+    "titre": "Italian Musical Terms (MusicTheory.org.uk)",
+    "url": "https://www.musictheory.org.uk/res-musical-terms/italian-musical-terms.php"
+   },
+   {
+    "titre": "Other Aspects of Notation (Open Music Theory)",
+    "url": "https://viva.pressbooks.pub/openmusictheory/chapter/other-aspects-of-notation/"
+   }
+  ]
+ },
+ {
+  "id": "street-art-et-graffiti",
+  "sources": [
+   {
+    "titre": "Street Art (The Art Story)",
+    "url": "https://theartstory.org/amp/movement/street-art/"
+   },
+   {
+    "titre": "Le street art, dossier du Fonds d'art contemporain – Paris Collections",
+    "url": "https://fondsartcontemporain.paris.fr/storage/document/14/3014_62e7f6ff5117e.pdf"
+   },
+   {
+    "titre": "The World's 12 Most Influential Graffiti Artists (TheCollector)",
+    "url": "https://www.thecollector.com/world-most-influential-graffiti-artists/"
+   },
+   {
+    "titre": "Art urbain : diffusion du writing en France (Universalis)",
+    "url": "https://www.universalis.fr/encyclopedie/art-urbain/4-diffusion-du-writing-en-france/"
+   },
+   {
+    "titre": "Street Art: birth, development, major exponents (Finestre sull'Arte)",
+    "url": "https://www.finestresullarte.info/en/ab-art-base/street-art-birth-development-major-exponents-of-street-art"
+   },
+   {
+    "titre": "Street art (EBSCO Research Starters)",
+    "url": "https://ebsco.com/research-starters/arts-and-entertainment/street-art"
+   },
+   {
+    "titre": "10 street artists que vous devez connaître (Artsper)",
+    "url": "https://blog.artsper.com/uy/la-minute-arty/10-street-artists-que-vous-devez-connaitre/"
+   },
+   {
+    "titre": "Banksy (Universalis)",
+    "url": "https://www.universalis.fr/encyclopedie/banksy/"
+   },
+   {
+    "titre": "A Brief History of Urban Art in Five Artists (Invaluable)",
+    "url": "https://www.invaluable.com/blog/a-brief-history-of-urban-art-in-five-artists/"
+   },
+   {
+    "titre": "East Side Gallery (Landesdenkmalamt Berlin)",
+    "url": "https://www.berlin.de/landesdenkmalamt/denkmale/highlight-berliner-mauer/mauer-denkmale/east-side-gallery-649762.fr.php"
+   },
+   {
+    "titre": "East Side Gallery (Wikipédia anglophone, copie Wikiwand)",
+    "url": "https://wikiwand.com/en/East_Side_Gallery"
+   }
+  ]
+ },
+ {
+  "id": "trente-glorieuses-mai-68",
+  "sources": [
+   {
+    "titre": "Les Trente Glorieuses (Facil'éco, ministère de l'Économie)",
+    "url": "https://www.economie.gouv.fr/facileco/trente-glorieuses"
+   },
+   {
+    "titre": "Trente Glorieuses (Encyclopédie Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Trente_Glorieuses/185974"
+   },
+   {
+    "titre": "Trente Glorieuses (Wikipédia anglais)",
+    "url": "https://en.wikipedia.org/wiki/Trente_Glorieuses"
+   },
+   {
+    "titre": "Events of May 1968 (Encyclopædia Britannica)",
+    "url": "https://www.Britannica.com/event/events-of-May-1968"
+   },
+   {
+    "titre": "3 mai 1968 : Mai 68 débute à la Sorbonne (Hérodote)",
+    "url": "https://www.herodote.net/3_mai_1968-evenement-19680503.php?resume=1"
+   },
+   {
+    "titre": "Mai 68 (Vikidia)",
+    "url": "https://fr.vikidia.org/wiki/Mai_68"
+   },
+   {
+    "titre": "Les 50 ans de Mai 68 (La Libre Belgique)",
+    "url": "https://www.lalibre.be/international/les-50-ans-de-mai-68-parti-de-la-fac-de-nanterre-un-grand-vent-de-liberte-souffle-sur-la-france-evocation-5ae884e6cd702e6325012ef3"
+   },
+   {
+    "titre": "L'hypermarché a soixante ans (La Vie des idées)",
+    "url": "https://laviedesidees.fr/L-hypermarche-a-soixante-ans"
+   },
+   {
+    "titre": "Le premier supermarché en France (Bonial)",
+    "url": "https://www.bonial.fr/magazine/premier-supermarche-france-histoire/"
+   }
+  ]
+ },
+ {
+  "id": "unites-de-mesure",
+  "sources": [
+   {
+    "titre": "Mètre (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/M%C3%A8tre"
+   },
+   {
+    "titre": "Histoire du mètre (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_du_m%C3%A8tre"
+   },
+   {
+    "titre": "Temps métrique (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Temps_m%C3%A9trique"
+   },
+   {
+    "titre": "Unité de mesure (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Unit%C3%A9_de_mesure"
+   },
+   {
+    "titre": "Système de mesure ancien (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_de_mesure_ancien"
+   },
+   {
+    "titre": "Anciennes unités de mesure françaises (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Anciennes_unit%C3%A9s_de_mesure_fran%C3%A7aises"
+   },
+   {
+    "titre": "Canne (unité) (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Canne_(unit%C3%A9)"
+   },
+   {
+    "titre": "Pouce (unité) (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Pouce_(unit%C3%A9)"
+   },
+   {
+    "titre": "Nœud (unité) (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/N%C5%93ud_(unit%C3%A9)"
+   },
+   {
+    "titre": "Mille marin (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Mille_marin"
+   },
+   {
+    "titre": "Graine de caroube (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Graine_de_caroube"
+   }
+  ]
+ },
+ {
+  "id": "veterinaires",
+  "sources": [
+   {
+    "titre": "Claude Bourgelat (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Claude_Bourgelat"
+   },
+   {
+    "titre": "Petite histoire de la médecine vétérinaire en France (SantéVet)",
+    "url": "https://www.santevet.com/articles/petite-histoire-de-la-medecine-veterinaire-en-france"
+   },
+   {
+    "titre": "C. Degueurce, Comptes Rendus Biologies, 2012",
+    "url": "https://comptes-rendus.academie-sciences.fr/biologies/item/10.1016/j.crvi.2012.02.005.pdf"
+   },
+   {
+    "titre": "Colloque des 250 ans de la première école vétérinaire (Comptes Rendus Biologies)",
+    "url": "https://comptes-rendus.academie-sciences.fr/biologies/item/10.1016/j.crvi.2012.04.001.pdf"
+   },
+   {
+    "titre": "Pioneering a profession (AVMA)",
+    "url": "https://www.avma.org/javma-news/2011-01-01/pioneering-profession"
+   },
+   {
+    "titre": "Comment Louis Pasteur a mis le vaccin contre l'anthrax à l'épreuve (Gavi)",
+    "url": "https://www.gavi.org/fr/vaccineswork/exament-rigoureux-spectacle-public-comment-louis-pasteur-a-mis-vaccin-contre-anthrax-epreuve"
+   },
+   {
+    "titre": "Zoonose (Futura Santé)",
+    "url": "https://www.futura-sciences.com/sante/definitions/grippe-aviaire-zoonose-288/"
+   },
+   {
+    "titre": "Contrôler les maladies zoonotiques avec l'approche « Une seule santé » (OMSA)",
+    "url": "https://woah.org/app/uploads/2024/06/controler-les-maladies-zoonotiques-avec-lapproache-une-seule-sante.pdf"
+   }
+  ]
+ },
+ {
+  "id": "vies-des-peintres",
+  "sources": [
+   {
+    "titre": "Toulouse-Lautrec (Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Toulouse-Lautrec/147170"
+   },
+   {
+    "titre": "Henri de Toulouse-Lautrec (musée Toulouse-Lautrec d'Albi)",
+    "url": "https://www.musee-toulouse-lautrec.com/en/collections/henri-de-toulouse-lautrec/"
+   },
+   {
+    "titre": "Henri de Toulouse-Lautrec (Wikipédia en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Henri_de_Toulouse-Lautrec"
+   },
+   {
+    "titre": "Frida Kahlo (Biography.com)",
+    "url": "https://www.biography.com/artists/frida-kahlo"
+   },
+   {
+    "titre": "Frida Kahlo (Centre Pompidou)",
+    "url": "https://www.centrepompidou.fr/en/ressources/personne/cGE5K89"
+   },
+   {
+    "titre": "Amedeo Modigliani (EBSCO Research Starters)",
+    "url": "https://ebsco.com/research-starters/history/amedeo-modigliani"
+   },
+   {
+    "titre": "Amedeo Modigliani (musée Thyssen-Bornemisza)",
+    "url": "https://museothyssen.org/en/node/14759"
+   },
+   {
+    "titre": "Artist Biographies (Mobile Museum of Art)",
+    "url": "https://mam.org/van-gogh-to-pollock/biographies.php"
+   }
+  ]
  }
 ]

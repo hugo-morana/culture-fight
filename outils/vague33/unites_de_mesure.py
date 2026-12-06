@@ -1,4 +1,4 @@
-"""Fiche « Unités de mesure et système métrique » (Mètre-d'Armes) : naissance du mètre et projets qui l'ont
+"""Fiche « Unités de mesure et système métrique » (Étalonnel) : naissance du mètre et projets qui l'ont
 précédé, adoption du système métrique hors de France, temps décimal, mesures anciennes (coudées, pieds,
 cannes, perches), mesures marines (nœud, mille, encablure), pouce et carat. Déjà posés ailleurs et évités :
 grave, Grand K, Delambre et Méchain, dates du SI et de la Convention du mètre (unites-si), toise, pied du roi,
