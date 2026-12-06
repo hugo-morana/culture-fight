@@ -9410,5 +9410,403 @@
    "versaillard",
    "policier-polar"
   ]
+ },
+ {
+  "id": "bastillon",
+  "pays": "chronie",
+  "lieu": "Le Palais des Temps modernes",
+  "histoire": "Foule en armure du Palais des Temps modernes, Bastillon a pris la forteresse le 14 juillet 1789. Il connaît la Bastille, les états généraux, le serment du Jeu de paume, la nuit du 4 août et la Déclaration des droits de l'homme. Grenadéclaration est son chef ; Masquefer y était enfermé.",
+  "liens": [
+   "grenadeclaration",
+   "masquefer"
+  ]
+ },
+ {
+  "id": "exilion",
+  "pays": "chronie",
+  "lieu": "Le Palais des Temps modernes",
+  "histoire": "Lion exilé du Palais des Temps modernes, Exilion est revenu une fois avant de partir pour toujours. Il connaît l'île d'Elbe, les Cent-Jours, Waterloo, Sainte-Hélène, le retour des cendres et le tombeau des Invalides. Waterlooser partage sa défaite ; Napoléonin regrette sa gloire.",
+  "liens": [
+   "waterlooser"
+  ]
+ },
+ {
+  "id": "accusabre",
+  "pays": "chronie",
+  "lieu": "Le Quartier contemporain",
+  "histoire": "Défenseur du Quartier contemporain, Accusabre se bat pour qu'un innocent soit reconnu. Il connaît l'affaire Dreyfus, « J'accuse... ! » de Zola, la réhabilitation, les dreyfusards et l'impact de l'affaire sur la République. Plumier enseigne ses leçons ; Policier-Polar admire l'enquête.",
+  "liens": [
+   "plumier",
+   "policier-polar"
+  ]
+ },
+ {
+  "id": "charlestonneur",
+  "pays": "chronie",
+  "lieu": "Le Quartier contemporain",
+  "histoire": "Danseur du Quartier contemporain, Charlestonneur a fait la fête après la Grande Guerre. Il connaît les Années folles, le charleston, le jazz, Joséphine Baker, la crise de 1929 et le Front populaire. Poilutteur revient de la guerre ; Breakdancelot invente d'autres pas.",
+  "liens": [
+   "poilutteur",
+   "breakdancelot"
+  ]
+ },
+ {
+  "id": "equestrion",
+  "pays": "palettia",
+  "lieu": "La Vallée des Monuments",
+  "histoire": "Cavalier figé de la Vallée des Monuments, Équestrion se dresse au centre des grandes places. Il connaît les statues équestres, Marc Aurèle, Jeanne d'Arc place des Pyramides, Henri IV du Pont-Neuf et l'art de faire tenir un cheval de bronze. Bronzeur l'a coulé ; Colossarde le regarde de haut.",
+  "liens": [
+   "bronzeur",
+   "colossarde"
+  ]
+ },
+ {
+  "id": "rivetier",
+  "pays": "palettia",
+  "lieu": "La Vallée des Monuments",
+  "histoire": "Bâtisseur de la Vallée des Monuments, Rivetier assemble des tours de fer en quelques mois. Il connaît Gustave Eiffel, la tour Eiffel, le Grand Palais, le Crystal Palace, les gares et les halles de fer et de verre. Gratte-Sabre lui doit tout ; Corbuserker a pris la suite.",
+  "liens": [
+   "gratte-sabre",
+   "corbuserker"
+  ]
+ },
+ {
+  "id": "prodiguerrier",
+  "pays": "palettia",
+  "lieu": "L'Opéra de Pinceaurence",
+  "histoire": "Jeune prodige de l'Opéra de Pinceaurence, Prodiguerrier jouait avant de savoir lire. Il connaît les enfants prodiges, Mozart à cinq ans, Clara Schumann, Camille Saint-Saëns, Yehudi Menuhin et les jeunes virtuoses. Mozartilleur se reconnaît en lui ; Solfégendaire l'a formé.",
+  "liens": [
+   "mozartilleur"
+  ]
+ },
+ {
+  "id": "etoilier",
+  "pays": "palettia",
+  "lieu": "L'Opéra de Pinceaurence",
+  "histoire": "Étoile de l'Opéra de Pinceaurence, Étoilier saute si haut qu'il semble voler. Il connaît Noureev, Anna Pavlova, Nijinski, Sylvie Guillem, Marie Taglioni et le titre de danseur étoile. Pointe-Lame danse avec lui ; Breakdancelot le défie.",
+  "liens": [
+   "pointe-lame",
+   "breakdancelot"
+  ]
+ },
+ {
+  "id": "lustrador",
+  "pays": "palettia",
+  "lieu": "L'Opéra de Pinceaurence",
+  "histoire": "Gardien des grandes salles de l'Opéra de Pinceaurence, Lustrador brille au-dessus de chaque spectacle. Il connaît l'Opéra Garnier et son lustre, la Scala, l'Opéra de Sydney, le Bolchoï, le Metropolitan et l'Opéra Bastille. Bel-Cantador y chante ; Étoilier y danse.",
+  "liens": [
+   "bel-cantador",
+   "etoilier"
+  ]
+ },
+ {
+  "id": "tubaikido",
+  "pays": "palettia",
+  "lieu": "L'Opéra de Pinceaurence",
+  "histoire": "Maître des cuivres de l'Opéra de Pinceaurence, Tubaïkido renverse ses adversaires d'une seule note grave. Il connaît la trompette, le trombone, le tuba, le cor, le clairon, les fanfares et les grands trompettistes. Saxofaune souffle avec lui ; Fanfaron le dirige.",
+  "liens": [
+   "saxofaune",
+   "fanfaron"
+  ]
+ },
+ {
+  "id": "orguilleux",
+  "pays": "palettia",
+  "lieu": "L'Opéra de Pinceaurence",
+  "histoire": "Musicien fier de l'Opéra de Pinceaurence, Orguilleux fait trembler les murs avec ses tuyaux. Il connaît l'orgue, les grandes orgues de Notre-Dame et de Saint-Sulpice, l'harmonium, l'orgue de Barbarie et les instruments géants. Clavassin est son cousin ; Bach-à-Sable joue sur ses claviers.",
+  "liens": [
+   "clavassin",
+   "bach-a-sable"
+  ]
+ },
+ {
+  "id": "autochromage",
+  "pays": "palettia",
+  "lieu": "Le Grand Musée de Pinceaurence",
+  "histoire": "Mage du Grand Musée de Pinceaurence, Autochromage a mis de la couleur dans les photos. Il connaît l'autochrome des frères Lumière, les premières photos en couleur, la diapositive, la pellicule couleur et Albert Kahn. Daguerrotireur les faisait en noir et blanc ; Argentyrant les développe.",
+  "liens": [
+   "daguerrotireur",
+   "argentyrant"
+  ]
+ },
+ {
+  "id": "peplumineux",
+  "pays": "palettia",
+  "lieu": "Pinceaurence",
+  "histoire": "Héros de Pinceaurence, Péplumineux change de film à chaque combat. Il connaît le western, le péplum, le film noir, la comédie musicale, l'horreur, la science-fiction et les grands genres du cinéma. Clapocalypse les produit ; Kurosamouraï les réalise.",
+  "liens": [
+   "clapocalypse",
+   "kurosamourai"
+  ]
+ },
+ {
+  "id": "pendulier",
+  "pays": "palettia",
+  "lieu": "Le Grand Musée de Pinceaurence",
+  "histoire": "Gardien des salles scientifiques du Grand Musée de Pinceaurence, Pendulier fait tourner la Terre sous nos yeux. Il connaît le pendule de Foucault, le musée des Arts et Métiers, la Cité des sciences, le Palais de la découverte et les musées de sciences. Curiositan est son voisin ; Eurêkatana y expose.",
+  "liens": [
+   "curiositan",
+   "eurekatana"
+  ]
+ },
+ {
+  "id": "laquais",
+  "pays": "palettia",
+  "lieu": "Les Jardins impressionnistes",
+  "histoire": "Serviteur raffiné des Jardins impressionnistes, Laquais fait briller chaque objet. Il connaît la laque d'Asie, les émaux de Limoges, le cloisonné, l'émail sur métal et les arts du feu. Céraminja partage son four ; Joailléopard porte ses émaux.",
+  "liens": [
+   "ceraminja",
+   "joailleopard"
+  ]
+ },
+ {
+  "id": "phylacteros",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Héros dessiné d'Homéropolis, Phylactéros vit entre les cases. Il connaît la bande dessinée franco-belge, Hergé, Goscinny et Uderzo, Moebius, le manga, Osamu Tezuka, le festival d'Angoulême et le vocabulaire de la BD. Marque-Pageot le lit ; Onomatopoète lui fournit ses bruits.",
+  "liens": [
+   "marque-pageot",
+   "onomatopoete"
+  ]
+ },
+ {
+  "id": "marivaudeur",
+  "pays": "fabulie",
+  "lieu": "La Bibliothèque des Légendes",
+  "histoire": "Séducteur de la Bibliothèque des Légendes, Marivaudeur parle si joliment qu'on en oublie de combattre. Il connaît Marivaux, Beaumarchais, Le Barbier de Séville, Le Mariage de Figaro, Le Jeu de l'amour et du hasard et le marivaudage. Molièrator l'a inspiré ; Arlesabre joue avec lui.",
+  "liens": [
+   "molierator",
+   "arlesabre"
+  ]
+ },
+ {
+  "id": "pourfendragon",
+  "pays": "fabulie",
+  "lieu": "La Bibliothèque des Légendes",
+  "histoire": "Chasseur de monstres de la Bibliothèque des Légendes, Pourfendragon a affronté tous les dragons des contes. Il connaît la Tarasque, le Graoully, la Vouivre, Gargantua, le géant Gayant et les dragons et géants des légendes. Ogrimm le craint ; Chaperougeoise lui raconte la Bête.",
+  "liens": [
+   "ogrimm",
+   "chaperougeoise"
+  ]
+ },
+ {
+  "id": "calliopee",
+  "pays": "fabulie",
+  "lieu": "Le Mont des Dieux",
+  "histoire": "Muse du Mont des Dieux, Calliopée inspire les poètes et les artistes. Elle connaît les neuf Muses, Calliope, Clio, Terpsichore, Uranie, Apollon et l'origine des mots musée et musique. Pégasoldat la porte ; Globe-Rimeur lui doit ses vers.",
+  "liens": [
+   "pegasoldat",
+   "globe-rimeur"
+  ]
+ },
+ {
+  "id": "odinosaure",
+  "pays": "fabulie",
+  "lieu": "Le Mont des Dieux",
+  "histoire": "Ancien du Mont des Dieux, Odinosaure a donné un œil pour la sagesse. Il connaît Odin, Frigg, Freyja, Baldr, Tyr, Heimdall, Asgard et les noms des jours venus des dieux nordiques. Thor-Ticolis est son fils ; Valhallebardier garde sa salle.",
+  "liens": [
+   "thor-ticolis",
+   "valhallebardier"
+  ]
+ },
+ {
+  "id": "sleipnard",
+  "pays": "fabulie",
+  "lieu": "Le Mont des Dieux",
+  "histoire": "Cavalier du Mont des Dieux, Sleipnard monte le cheval le plus rapide des neuf mondes. Il connaît Sleipnir à huit pattes, les corbeaux Hugin et Munin, les chèvres de Thor, Fenrir, Jörmungand et l'écureuil Ratatosk. Frênétique les abrite ; Odinosaure les commande.",
+  "liens": [
+   "frenetique",
+   "odinosaure"
+  ]
+ },
+ {
+  "id": "kalevalier",
+  "pays": "fabulie",
+  "lieu": "Le Mont des Dieux",
+  "histoire": "Barde chevalier du Mont des Dieux, Kalevalier chante les légendes de Finlande. Il connaît le Kalevala, Väinämöinen, le Sampo, Elias Lönnrot et les légendes finnoises et sámies. Runelame lit ses runes ; Sagaillard compare leurs sagas.",
+  "liens": [
+   "runelame",
+   "sagaillard"
+  ]
+ },
+ {
+  "id": "perunique",
+  "pays": "fabulie",
+  "lieu": "Le Mont des Dieux",
+  "histoire": "Guerrier du Mont des Dieux, Perunique fait gronder l'orage des plaines de l'Est. Il connaît les mythes slaves, Péroun, les esprits de la forêt et des eaux, les roussalki et les fêtes slaves anciennes. Babayaguar est son voisin ; Thor-Ticolis compare leurs éclairs.",
+  "liens": [
+   "babayaguar",
+   "thor-ticolis"
+  ]
+ },
+ {
+  "id": "pensivaillant",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Penseur d'Homéropolis, Pensivaillant réfléchit avant chaque coup. Il connaît Bergson, Alain, Simone Weil, Merleau-Ponty, Foucault, Lévi-Strauss et les philosophes français modernes. Absurdien discute avec lui ; Descartouche est son ancêtre.",
+  "liens": [
+   "absurdien",
+   "descartouche"
+  ]
+ },
+ {
+  "id": "neologre",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Ogre d'Homéropolis, Néologre dévore les mots qui viennent d'entrer dans le dictionnaire. Il connaît les néologismes, les mots ajoutés chaque année, la féminisation des noms de métiers, les mots-valises et les anglicismes francisés. Vocabulion le surveille ; Argotier lui donne des idées.",
+  "liens": [
+   "vocabulion",
+   "argotier"
+  ]
+ },
+ {
+  "id": "lieudisard",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Voyageur d'Homéropolis, Lieudisard sait d'où viennent les noms des villes et des villages. Il connaît la toponymie, les noms en -ac, -y et -court, les villes aux noms gaulois ou latins et les noms de lieux les plus drôles. Toponymage connaît les pays ; Patoisard les patois.",
+  "liens": [
+   "toponymage",
+   "patoisard"
+  ]
+ },
+ {
+  "id": "siglator",
+  "pays": "fabulie",
+  "lieu": "Homéropolis",
+  "histoire": "Gladiateur d'Homéropolis, Siglator parle uniquement en initiales. Il connaît les sigles, les acronymes, SNCF, ONU, laser, radar, OVNI, les abréviations et les mots nés d'initiales. Virgulator place ses points ; Code-Barbare déchiffre ses codes.",
+  "liens": [
+   "virgulator",
+   "code-barbare"
+  ]
+ },
+ {
+  "id": "moitieros",
+  "pays": "calculie",
+  "lieu": "L'Arène des Tables",
+  "histoire": "Héros de l'Arène des Tables, Moitiéros double ou partage n'importe quel nombre en un clin d'œil. Il connaît les doubles, les moitiés, les quarts, le calcul rapide, multiplier par 5, 9, 11 et les astuces de calcul. Multiplicator s'entraîne avec lui ; Divisator partage ses parts.",
+  "liens": [
+   "multiplicator",
+   "divisator"
+  ]
+ },
+ {
+  "id": "inequateur",
+  "pays": "calculie",
+  "lieu": "La Bibliothèque infinie",
+  "histoire": "Explorateur de la Bibliothèque infinie, Inéquateur ne se demande jamais si c'est égal, mais lequel est le plus grand. Il connaît les inégalités, les inéquations, la droite graduée, les intervalles et la comparaison des fractions et des négatifs. Ninjalgèbre l'accompagne ; Zérhéros lui montre les négatifs.",
+  "liens": [
+   "ninjalgebre",
+   "zerheros"
+  ]
+ },
+ {
+  "id": "signelame",
+  "pays": "calculie",
+  "lieu": "La Bibliothèque infinie",
+  "histoire": "Escrimeuse de la Bibliothèque infinie, Signelame connaît l'âge de chaque signe. Elle connaît l'invention du signe égal par Recorde, Viète et les lettres en algèbre, l'origine de +, −, × et √ et l'histoire des notations. Parenthésar l'applaudit ; Factorisator utilise ses signes.",
+  "liens": [
+   "parenthesar",
+   "factorisator"
+  ]
+ },
+ {
+  "id": "compasseur",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Chasseur de figures de Pythagopolis, Compasseur trace tout avec une règle et un compas. Il connaît la médiatrice, la bissectrice, le cercle, l'hexagone construit au compas, la quadrature du cercle impossible et les constructions d'Euclide. Euclidator l'a formé ; Polygonaute lui commande des figures.",
+  "liens": [
+   "euclidator",
+   "polygonaute"
+  ]
+ },
+ {
+  "id": "septentrion",
+  "pays": "calculie",
+  "lieu": "Les Portes du Reste",
+  "histoire": "Chevalier des Portes du Reste, Septentrion compte les nombres porte-bonheur et ceux qui font peur. Il connaît le 7 des merveilles et des jours, le 13 des superstitions, le 4 au Japon, le 8 en Chine et les nombres dans les contes. Premier Dan lui prête ses premiers ; Impairial les classe.",
+  "liens": [
+   "premier-dan",
+   "impairial"
+  ]
+ },
+ {
+  "id": "permutator",
+  "pays": "calculie",
+  "lieu": "L'Arène des Tables",
+  "histoire": "Gladiateur de l'Arène des Tables, Permutator compte toutes les façons possibles d'arranger les choses. Il connaît les permutations, les combinaisons, les codes de cadenas, les factorielles, les poignées de main et les menus à composer. Dé-Sabreur calcule ses chances ; Coïncidator lui fait confiance.",
+  "liens": [
+   "de-sabreur",
+   "coincidator"
+  ]
+ },
+ {
+  "id": "cardanseur",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Danseur savant de Pythagopolis, Cardanseur résout les équations les plus difficiles de son temps. Il connaît Cardan, Tartaglia, Viète, Fibonacci, Napier et ses logarithmes et les mathématiciens de la Renaissance. Archimédon les a précédés ; Point-de-Fuyard peint avec eux.",
+  "liens": [
+   "archimedon",
+   "point-de-fuyard"
+  ]
+ },
+ {
+  "id": "conjecturion",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Centurion de Pythagopolis, Conjecturion garde les énigmes que personne n'a encore résolues. Il connaît le dernier théorème de Fermat résolu en 1994, les problèmes du prix du millénaire, la conjecture de Goldbach et celle de Poincaré. Gaussaire les attaque ; Théorémite les étudie.",
+  "liens": [
+   "gaussaire",
+   "theoremite"
+  ]
+ },
+ {
+  "id": "clepsydragon",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Dragon de Pythagopolis, Clepsydragon mesure le temps qui passe. Il connaît le cadran solaire, la clepsydre, le sablier, l'horloge mécanique, la montre, l'horloge atomique et l'histoire de la mesure du temps. Minutaure calcule ses durées ; Moulinator a vu les premières horloges.",
+  "liens": [
+   "minutaure",
+   "moulinator"
+  ]
+ },
+ {
+  "id": "appligator",
+  "pays": "calculie",
+  "lieu": "La Bibliothèque infinie",
+  "histoire": "Reptile moderne de la Bibliothèque infinie, Appligator a une application pour tout. Il connaît les smartphones, l'écran tactile, les applications, les objets connectés, l'arrivée du premier smartphone et le temps d'écran. Allôsaure est son ancêtre ; Sans-Filou le connecte.",
+  "liens": [
+   "allosaure",
+   "sans-filou"
+  ]
+ },
+ {
+  "id": "diligencier",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Cocher de Pythagopolis, Diligencier a conduit les voyageurs avant les trains. Il connaît la diligence, la calèche, le fiacre, la chaise à porteurs, les relais de poste et la vitesse des voyages d'autrefois. Postillon change de cheval chez lui ; Locomotaure l'a remplacé.",
+  "liens": [
+   "postillon",
+   "locomotaure"
+  ]
+ },
+ {
+  "id": "emoticonquerant",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Conquérant de Pythagopolis, Émoticonquérant envoie un message plus vite que son ombre. Il connaît le premier SMS en 1992, les émoticônes, les émojis, les messageries, le langage SMS et l'histoire des messages instantanés. Allôsaure lui prête son téléphone ; Appligator ses applications.",
+  "liens": [
+   "allosaure",
+   "appligator"
+  ]
+ },
+ {
+  "id": "pigeonnaire",
+  "pays": "calculie",
+  "lieu": "Pythagopolis",
+  "histoire": "Messager de Pythagopolis, Pigeonnaire envoie ses nouvelles par les airs. Il connaît les pigeons voyageurs, leur rôle pendant les guerres et le siège de Paris, les messagers à cheval et les signaux d'autrefois. Postillon lui préfère son cheval ; Chappelier ses tours.",
+  "liens": [
+   "postillon",
+   "chappelier"
+  ]
  }
 ]
