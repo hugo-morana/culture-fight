@@ -23,6 +23,7 @@ struct ContentView: View {
         case profil
         case boutique
         case carte
+        case aventures
         case combat(CombatController)
     }
 
@@ -113,6 +114,7 @@ struct ContentView: View {
         case .profil: return "profil"
         case .boutique: return "boutique"
         case .carte: return "carte"
+        case .aventures: return "aventures"
         case .combat: return "combat"
         }
     }
@@ -138,6 +140,8 @@ struct ContentView: View {
                         boutique: { ecran = .boutique },
                         profil: { ecran = .profil },
                         carte: { ecran = .carte },
+                        aventures: { ecran = .aventures },
+                        aventuresNouvelles: joueur.aventuresNouvelles,
                         entrainement: { choixEntrainement = true },
                         remettreAZero: {
                             self.joueur = Sauvegarde.remettreAZero(dans: contexte)
@@ -150,6 +154,8 @@ struct ContentView: View {
             ProfilView(joueur: joueur, retour: { ecran = .accueil })
         case .carte:
             CarteCulturiaView(retour: { ecran = .accueil })
+        case .aventures:
+            AventuresView(joueur: joueur, retour: { ecran = .accueil })
         case .boutique:
             BoutiqueView(joueur: joueur, retour: { ecran = .accueil })
         case .selection:
@@ -184,6 +190,9 @@ struct AccueilView: View {
     let boutique: () -> Void
     let profil: () -> Void
     let carte: () -> Void
+    /// Aventures de Culturia (tâche 149) et nombre de chapitres ouverts pas encore lus.
+    var aventures: () -> Void = {}
+    var aventuresNouvelles: Int = 0
     /// Entraînement en solo : choix d'un combattant possédé.
     var entrainement: () -> Void = {}
     /// Bouton caché des testeurs (appui long de 3 s sur la ligne de version).
@@ -306,12 +315,12 @@ struct AccueilView: View {
             .offset(y: apparu ? 0 : 60)
             .opacity(apparu ? 1 : 0)
             .animation(.spring(duration: 0.6, bounce: 0.35).delay(0.62), value: apparu)
-            HStack(spacing: 12) {
+            HStack(spacing: 8) {
                 Button(action: profil) {
                     Label("Profil", systemImage: "chart.xyaxis.line")
-                        .font(.titre(17, relativeTo: .headline))
+                        .font(.titre(15, relativeTo: .headline))
                         .lineLimit(1)
-                        .minimumScaleFactor(0.7)
+                        .minimumScaleFactor(0.6)
                         .frame(maxWidth: .infinity)
                 }
                 .buttonStyle(.bordered)
@@ -320,15 +329,36 @@ struct AccueilView: View {
                 .accessibilityLabel("Profil et statistiques")
                 Button(action: carte) {
                     Label("Carte", systemImage: "map.fill")
-                        .font(.titre(17, relativeTo: .headline))
+                        .font(.titre(15, relativeTo: .headline))
                         .lineLimit(1)
-                        .minimumScaleFactor(0.7)
+                        .minimumScaleFactor(0.6)
                         .frame(maxWidth: .infinity)
                 }
                 .buttonStyle(.bordered)
                 .controlSize(.large)
                 .tint(.teal)
                 .accessibilityLabel("Carte de Culturia")
+                Button(action: aventures) {
+                    Label("Aventures", systemImage: "book.pages.fill")
+                        .font(.titre(15, relativeTo: .headline))
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.6)
+                        .frame(maxWidth: .infinity)
+                }
+                .buttonStyle(.bordered)
+                .controlSize(.large)
+                .tint(.purple)
+                .overlay(alignment: .topTrailing) {
+                    if aventuresNouvelles > 0 {
+                        Text("\(aventuresNouvelles)")
+                            .font(.caption2.weight(.heavy))
+                            .foregroundStyle(.black)
+                            .frame(minWidth: 20, minHeight: 20)
+                            .background(Circle().fill(Charte.or))
+                            .offset(x: 6, y: -6)
+                    }
+                }
+                .accessibilityLabel(aventuresNouvelles > 0 ? "Aventures, \(aventuresNouvelles) nouveau chapitre" : "Aventures de Culturia")
             }
             .opacity(apparu ? 1 : 0)
             .animation(.spring(duration: 0.6, bounce: 0.35).delay(0.7), value: apparu)

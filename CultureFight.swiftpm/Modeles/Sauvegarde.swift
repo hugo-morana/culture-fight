@@ -25,6 +25,10 @@ final class Joueur {
     /// Articles de l'offre du jour déjà achetés (identifiants d'article), pour le jour `jourAchats`.
     var achatsDuJour: [String] = []
     var jourAchats: String = ""
+    /// Aventures de Culturia lues jusqu'au bout (identifiants, tâche 149).
+    var aventuresLues: [String] = []
+    /// Meilleur score au quiz de fin de chaque aventure (identifiant → bonnes réponses sur 3).
+    var aventuresQuiz: [String: Int] = [:]
 
     @Relationship(deleteRule: .cascade, inverse: \CombattantPossede.joueur)
     var reserve: [CombattantPossede] = []
