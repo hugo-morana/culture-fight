@@ -84,6 +84,7 @@ struct CollectionView: View {
     @State private var recherche = ""
     @State private var detail: ModeleCombattant?
     @State private var albumOuvert = false
+    @State private var palaisOuvert = false
     @Namespace private var zoom
     @Query private var joueurs: [Joueur]
 
@@ -199,6 +200,12 @@ struct CollectionView: View {
                     Button("Retour", action: retour)
                 }
                 ToolbarItem(placement: .topBarTrailing) {
+                    Button { palaisOuvert = true } label: {
+                        Label("Palais mental", systemImage: "building.columns.fill")
+                    }
+                    .accessibilityHint("Visite ta collection en 3D : une pièce par domaine, 100 emplacements chacune")
+                }
+                ToolbarItem(placement: .topBarTrailing) {
                     Menu {
                         Picker("Grouper par", selection: $groupement) {
                             ForEach(GroupementCollection.allCases) { choix in
@@ -215,6 +222,9 @@ struct CollectionView: View {
                     }
                     .sensoryFeedback(.selection, trigger: groupement)
                 }
+            }
+            .fullScreenCover(isPresented: $palaisOuvert) {
+                PalaisView(possedes: possedes)
             }
             .sheet(isPresented: $albumOuvert) {
                 AlbumView(possedes: possedes)
