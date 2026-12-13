@@ -1,4 +1,5 @@
 import Foundation
+import UIKit
 
 /// Les Aventures de Culturia (tâche 149) : des histoires en cases façon BD entre combattants
 /// (`Resources/aventures.json`, format décrit dans `outils/FORMAT.md`, contrôlé par `outils/verifier.py`).
@@ -70,6 +71,13 @@ struct Aventure: Decodable, Sendable, Identifiable, Hashable {
     }
 
     var paysDuMonde: PaysDuMonde? { Univers.pays(pays) }
+
+    /// Illustration de la case `numero` (à partir de 1) : `Resources/aventure-<id>-<NN>.jpg`, ou nil si elle manque encore.
+    func illustration(case numero: Int) -> UIImage? {
+        let nom = String(format: "aventure-%@-%02d", id, numero)
+        guard let url = Bundle.module.url(forResource: nom, withExtension: "jpg") else { return nil }
+        return UIImage(contentsOfFile: url.path)
+    }
     var modeles: [ModeleCombattant] { combattants.compactMap { Catalogue.modele($0) } }
 }
 

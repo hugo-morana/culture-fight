@@ -155,7 +155,8 @@ struct LectureAventureView: View {
                     entete
                     TabView(selection: $page) {
                         ForEach(Array(aventure.cases.enumerated()), id: \.offset) { i, c in
-                            PlancheBD(planche: c, numero: i + 1, domaine: aventure.paysDuMonde?.domaine ?? "")
+                            PlancheBD(planche: c, numero: i + 1, domaine: aventure.paysDuMonde?.domaine ?? "",
+                                      illustration: aventure.illustration(case: i + 1))
                                 .tag(i)
                         }
                     }
@@ -240,6 +241,8 @@ struct PlancheBD: View {
     let planche: CaseAventure
     let numero: Int
     let domaine: String
+    /// Image de la scène (tâche 233) ; sans elle, la case garde le fond aux couleurs du domaine.
+    var illustration: UIImage? = nil
 
     @State private var visibles = 0
     @Environment(\.accessibilityReduceMotion) private var reduireAnimations
@@ -247,6 +250,14 @@ struct PlancheBD: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
+                if let illustration {
+                    Image(uiImage: illustration)
+                        .resizable()
+                        .aspectRatio(3 / 2, contentMode: .fit)
+                        .clipShape(RoundedRectangle(cornerRadius: 4))
+                        .overlay(RoundedRectangle(cornerRadius: 4).stroke(.black, lineWidth: 3))
+                        .accessibilityHidden(true)
+                }
                 HStack {
                     Label(planche.lieu, systemImage: "mappin.and.ellipse")
                         .font(.caption.weight(.bold))
