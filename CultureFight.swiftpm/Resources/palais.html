@@ -186,10 +186,64 @@ body.testing #ficheIntro{order:4}
   .f-title h2{font-size:17px}
 }
 @media (prefers-reduced-motion: reduce){*{transition:none!important}}
+/* ---------- habillage Culture Fight : bleu nuit, or, Cinzel ---------- */
+@font-face{font-family:"CinzelCF";src:url("Cinzel-Black.ttf") format("truetype");font-weight:800 900}
+@font-face{font-family:"CinzelCF";src:url("Cinzel-Bold.ttf") format("truetype");font-weight:500 700}
+:root{
+  --or:#ffc73d; --or-clair:#ffe08a; --or-sombre:#b07a16; --ivoire:#faf0d6; --marine:#08103a;
+  --ink:#faf0d6 !important; --muted:#c9bf9f !important; --accent:#ffc73d !important; --accent-ink:#08103a !important;
+  --accent-soft:rgba(255,199,61,.16) !important; --line:rgba(255,199,61,.28) !important;
+  --glass:linear-gradient(180deg,rgba(22,34,92,.92),rgba(8,16,58,.94)) !important; --glass-2:#0d1648 !important;
+  --f-display:"CinzelCF","Cinzel",Georgia,serif !important;
+  --shadow:0 6px 22px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,224,138,.25) !important;
+}
+body{background:var(--marine)}
+.glass{background:var(--glass)!important;border:1px solid rgba(255,199,61,.55)!important}
+.lbl{color:var(--or)!important;font-family:var(--f-display)!important;letter-spacing:.08em;font-weight:700}
+.room-tab b{font-family:var(--f-display)!important;font-weight:700!important;color:var(--ivoire)}
+.room-tab span{color:var(--muted)}
+.room-tab[aria-current="true"],.ibtn[aria-pressed="true"],.seg button[aria-pressed="true"],.chip[aria-pressed="true"]{
+  background:linear-gradient(180deg,var(--or-clair),var(--or) 55%,var(--or-sombre))!important;color:var(--marine)!important;
+  box-shadow:0 0 12px rgba(255,199,61,.55),inset 0 1px 0 rgba(255,255,255,.6)}
+.room-tab[aria-current="true"] b{color:var(--marine)}
+.seg button,.ibtn,#nav button{font-family:var(--f-display);font-weight:700;color:var(--ivoire);letter-spacing:.02em}
+.ibtn:active,#nav button:active,.btn:active,.mode:active{transform:scale(.94);transition:transform .08s}
+#nav button{transition:transform .2s cubic-bezier(.3,1.6,.5,1)}
+#nav button:active{background:var(--accent-soft)}
+#zoomBtn{background:linear-gradient(180deg,rgba(255,199,61,.25),rgba(255,199,61,.08))!important;border:1px solid rgba(255,199,61,.5)!important}
+#zoomBtn .lvl i.on{background:var(--or);border-color:var(--or);box-shadow:0 0 6px var(--or)}
+.btn{font-family:var(--f-display);font-weight:700;border:1px solid rgba(255,199,61,.45);background:linear-gradient(180deg,#1a2a78,#0b1546);color:var(--ivoire)}
+.btn.primary,.mode.primary{background:linear-gradient(180deg,#ffb347,#f08a24 55%,#c4580e)!important;color:#fff!important;border:1px solid #ffd27a!important;text-shadow:0 1px 2px rgba(0,0,0,.55);box-shadow:0 0 14px rgba(255,150,40,.45),inset 0 1px 0 rgba(255,255,255,.5)}
+.btn.ok{background:linear-gradient(180deg,#5fd36a,#2e9a3a)}
+.btn.bad{background:linear-gradient(180deg,#ff7b7b,#c62828)}
+.mode{background:linear-gradient(180deg,#16236a,#0a1342);border:1px solid rgba(255,199,61,.35)}
+.mode b{font-family:var(--f-display);color:var(--ivoire)}
+.f-title h2,.sheet h2,#veil h3{font-family:var(--f-display)!important;font-weight:800!important;color:var(--ivoire);text-shadow:0 2px 0 var(--marine),0 0 10px rgba(80,130,255,.6)}
+.f-title p{color:#e8d9ad}
+.tile{border-color:var(--or)!important;background:radial-gradient(circle at 50% 30%,#22348f,#0a1342)!important;box-shadow:0 0 10px rgba(255,199,61,.35)}
+.tile::after{background:var(--or)!important}
+.tile .z{font-family:var(--f-display);color:var(--or);font-size:9.5px;letter-spacing:.04em}
+.tile .sym{font-family:var(--f-display);font-weight:900;color:var(--ivoire)}
+.thumb{border:2px solid var(--or);box-shadow:0 0 10px rgba(255,199,61,.4)}
+#fiche{border-radius:20px}
+#fPoss{color:var(--or);font-weight:700}
+#legend i{border:1px solid rgba(255,199,61,.6);font-family:var(--f-display)}
+.sheet{background:linear-gradient(180deg,#14205e,#08103a)!important;border:1px solid rgba(255,199,61,.5)!important}
+.sheet h3{color:var(--or)!important;font-family:var(--f-display)!important}
+.chip{background:#0d1648;border-color:rgba(255,199,61,.3);color:var(--ivoire);font-family:var(--f-display)}
+#veil .kind{color:var(--or);font-family:var(--f-display)}
+#veil .bigz{font-family:var(--f-display);color:var(--or);text-shadow:0 0 18px rgba(255,199,61,.6)}
+#veil .qimg{border:2px solid var(--or)}
+#joy{background:radial-gradient(circle,rgba(255,199,61,.12),rgba(8,16,58,.6))!important;border:1.5px solid rgba(255,199,61,.6)!important}
+#joy .knob{background:radial-gradient(circle at 40% 35%,var(--or-clair),var(--or) 60%,var(--or-sombre));box-shadow:0 0 14px rgba(255,199,61,.7)}
+#closeBtn{font-size:16px;color:var(--or)}
+#loading{background:radial-gradient(circle at 50% 40%,#1c2d86,#08103a 70%)!important;color:var(--ivoire)!important;font-family:var(--f-display)!important;font-size:20px!important;letter-spacing:.12em!important;flex-direction:column;gap:16px}
+#loading::after{content:"";width:46px;height:46px;border-radius:50%;border:3px solid rgba(255,199,61,.25);border-top-color:var(--or);animation:tourne 0.9s linear infinite}
+@keyframes tourne{to{transform:rotate(360deg)}}
 </style>
 
 <canvas id="c" tabindex="0" aria-label="Palais mental en 3D"></canvas>
-<div id="loading">Ouverture du palais…</div>
+<div id="loading">Palais de Culturia</div>
 <div id="cross" hidden></div>
 
 <header id="top">
@@ -201,7 +255,7 @@ body.testing #ficheIntro{order:4}
       <button id="mFree" aria-pressed="false">Libre</button>
     </div>
     <button class="ibtn glass" id="chainBtn" hidden aria-pressed="false" title="Afficher la chaîne de la pièce"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 15l6-6"/><path d="M11 6.5l1.6-1.6a4 4 0 015.6 5.6L16.6 12"/><path d="M13 17.5l-1.6 1.6a4 4 0 01-5.6-5.6L7.4 12"/></svg><span class="txt">Chaîne</span></button>
-    <button class="ibtn glass" id="testsBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 3h6"/><path d="M10 3v6L5 19a1.5 1.5 0 001.3 2h11.4A1.5 1.5 0 0019 19l-5-10V3"/><path d="M7.5 14h9"/></svg><span class="txt">Tests</span></button>
+    <button class="ibtn glass" id="testsBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4l9.5 9.5M20 4l-9.5 9.5"/><path d="M4 4h3.5L14 10.5M20 4h-3.5L10 10.5"/><path d="M7 17l-3 3M17 17l3 3"/><path d="M6.5 14.5l3 3M17.5 14.5l-3 3"/></svg><span class="txt">Tests</span></button>
     <button class="ibtn glass" id="planBtn" title="Plan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg><span class="txt">Plan</span></button>
     <button class="ibtn glass" id="eyeBtn" aria-pressed="false" aria-label="Masquer les menus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
   </div>
@@ -297,8 +351,11 @@ const DIZ = ['#f5f5f2','#e53935','#fb8c00','#fdd835','#43a047','#1e88e5','#8e24a
 const DIZNAME = ['blanc','rouge','orange','jaune','vert','bleu','violet','marron','rose','gris'];
 const SURFNAME = ['mur gauche','diagonale gauche','mur du fond','diagonale droite','mur droit','sol à droite','sol au centre','sol à gauche','plafond à gauche','plafond à droite'];
 const LS = (()=>{ try{ const k='__t'; localStorage.setItem(k,'1'); localStorage.removeItem(k); return localStorage; }catch(e){ return null; } })();
-function lsGet(k,d){ try{ const v=LS&&LS.getItem(k); return v?JSON.parse(v):d; }catch(e){ return d; } }
-function lsSet(k,v){ try{ LS&&LS.setItem(k,JSON.stringify(v)); }catch(e){} }
+// Sauvegarde : localStorage, doublé dans l'app par les réglages de l'iPhone (transmis au chargement).
+const STOCK=Object.assign({},window.CF_STOCKAGE||{}); const dejaEnvoye={};
+function lsGet(k,d){ try{ const v=(LS&&LS.getItem(k))||STOCK[k]; return v?JSON.parse(v):d; }catch(e){ return d; } }
+function lsSet(k,v){ const t=JSON.stringify(v); try{ LS&&LS.setItem(k,t); }catch(e){}
+  STOCK[k]=t; if(dejaEnvoye[k]!==t && window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.culture){ dejaEnvoye[k]=t; window.webkit.messageHandlers.culture.postMessage({sauver:k,valeur:t}); } }
 const $ = id => document.getElementById(id);
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
@@ -473,14 +530,14 @@ function drawPanelCanvas(R,d){
     // cartouche : dizaine et famille
     const cx=px(-0.2), cy=py(1.72), cw=1.75*PPU, ch=0.8*PPU;
     g.fillStyle='#141a33'; g.beginPath(); g.roundRect?g.roundRect(cx,cy,cw,ch,16*f):g.rect(cx,cy,cw,ch); g.fill();
-    g.strokeStyle='#d4a943'; g.lineWidth=5*f; g.stroke();
+    g.strokeStyle='#ffc73d'; g.lineWidth=6*f; g.stroke();
     g.fillStyle='#ffffff'; g.textAlign='center'; g.textBaseline='middle';
-    g.font=`800 ${58*f}px -apple-system, "Avenir Next", "Arial Black", sans-serif`;
+    g.font=`900 ${54*f}px CinzelCF, Georgia, serif`;
     g.fillText((R.id?R.id:'')+String(d)+'x',cx+cw/2,cy+ch*0.34);
     const fam=FAMS[R.id][d]||'—';
-    let taille=30*f; g.font=`700 ${taille}px -apple-system, "Avenir Next", Arial, sans-serif`;
-    while(g.measureText(fam).width>cw-16*f && taille>12*f){ taille-=1; g.font=`700 ${taille}px -apple-system, "Avenir Next", Arial, sans-serif`; }
-    g.fillStyle='#f3d98a'; g.fillText(fam,cx+cw/2,cy+ch*0.76);
+    let taille=28*f; g.font=`700 ${taille}px CinzelCF, Georgia, serif`;
+    while(g.measureText(fam).width>cw-16*f && taille>11*f){ taille-=1; g.font=`700 ${taille}px CinzelCF, Georgia, serif`; }
+    g.fillStyle='#ffc73d'; g.fillText(fam,cx+cw/2,cy+ch*0.76);
     g.textAlign='left';
     g.lineWidth=12*f; g.strokeStyle='#5b4512'; g.strokeRect(6*f,6*f,W-12*f,Hh-12*f);
   });
@@ -632,7 +689,7 @@ function buildRoom(R){
   }
   // enseigne côté couloir, avec le logo du domaine
   const sc=document.createElement('canvas'); sc.width=1040; sc.height=200; const sg=sc.getContext('2d');
-  const dessinerEnseigne=(logo)=>{ sg.fillStyle='#141a33'; sg.fillRect(0,0,1040,200); sg.strokeStyle='#d4a943'; sg.lineWidth=8; sg.strokeRect(6,6,1028,188); if(logo) sg.drawImage(logo,24,20,160,160); sg.fillStyle='#fff'; sg.textAlign='center'; sg.textBaseline='middle'; let t=56; sg.font=`800 ${t}px -apple-system, "Avenir Next", Arial, sans-serif`; while(sg.measureText(R.name).width>780&&t>30){ t-=2; sg.font=`800 ${t}px -apple-system, "Avenir Next", Arial, sans-serif`; } sg.fillText(R.name,600,82); sg.font='600 38px ui-monospace, Menlo, monospace'; sg.fillStyle='#f3d98a'; sg.fillText(R.range,600,150); };
+  const dessinerEnseigne=(logo)=>{ sg.fillStyle='#141a33'; sg.fillRect(0,0,1040,200); sg.strokeStyle='#d4a943'; sg.lineWidth=8; sg.strokeRect(6,6,1028,188); if(logo) sg.drawImage(logo,24,20,160,160); sg.fillStyle='#fff'; sg.textAlign='center'; sg.textBaseline='middle'; let t=52; sg.font=`900 ${t}px CinzelCF, Georgia, serif`; while(sg.measureText(R.name).width>780&&t>26){ t-=2; sg.font=`900 ${t}px CinzelCF, Georgia, serif`; } sg.fillText(R.name,600,82); sg.font='600 38px ui-monospace, Menlo, monospace'; sg.fillStyle='#f3d98a'; sg.fillText(R.range,600,150); };
   dessinerEnseigne(null);
   const stx=new THREE.CanvasTexture(sc); stx.encoding=THREE.sRGBEncoding;
   const logo=new Image(); logo.onload=()=>{ dessinerEnseigne(logo); stx.needsUpdate=true; }; logo.src='domaine-'+T.slug+'.png';
@@ -1245,6 +1302,7 @@ function loop(now){
 }
 
 async function boot(){
+  try{ await Promise.race([Promise.all([document.fonts.load('900 40px CinzelCF'),document.fonts.load('700 40px CinzelCF')]),new Promise(r=>setTimeout(r,2500))]); }catch(e){}
   ROOMS.forEach(buildRoom); buildCorridor();
   renderRooms(); renderZoom();
   resize(); ready=true;
