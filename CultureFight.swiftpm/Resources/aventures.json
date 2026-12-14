@@ -660,5 +660,4502 @@
     "source": "https://www.britannica.com/biography/Galileo-Galilei/Telescopic-discoveries"
    }
   ]
+ },
+ {
+  "id": "grand-atlas-afrique-du-nord",
+  "titre": "Les six portes de l'Afrique du Nord",
+  "type": "palais",
+  "objectif": "Retenir les 6 pays de l'Afrique du Nord, leur place et leur capitale, rangés dans une salle du Grand Atlas",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "ordre": 4,
+  "combattants": [
+   "afrodecapitator",
+   "frontiero"
+  ],
+  "deblocage": {
+   "victoires": 13
+  },
+  "cases": [
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Au Grand Atlas, l'aile africaine s'ouvre sur la salle de l'Afrique du Nord. Sur la porte, une carte vivante montre 6 pays qui s'allument un à un. Chaque pays a son emplacement dans la pièce : on entre, on commence au mur ouest et on avance de voisin en voisin.",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "6 pays, 6 capitales. Qui se trompe de capitale y laisse sa tête… enfin, son chapeau."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Et moi, je vous dis qui touche qui. Un pays, ça se retient avec ses voisins."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 1 : un crocodile au bord d'une mare (la « mare aux crocs », Maroc) qui rabote une planche (Rabat). Emplacement 2 : une algue qui rit (Algérie) enroulée autour d'un phare de port : Alger, presque le même nom.",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 1 : Maroc. Capitale : Rabat."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 2 : Algérie. Capitale : Alger."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Maroc : à l'angle nord-ouest de l'Afrique, face à l'Espagne par le détroit de Gibraltar. Algérie : à l'est du Maroc, le plus grand pays d'Afrique."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 3 : un thon qui nie tout (Tunisie) ; sa capitale porte presque le même nom : Tunis. Emplacement 4 : un livre (Libye) plié en trois (tri-) et poli comme un miroir (Tripoli).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 3 : Tunisie. Capitale : Tunis."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 4 : Libye. Capitale : Tripoli."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Tunisie : petit pays entre l'Algérie et la Libye, sur la Méditerranée. Libye : à l'est de la Tunisie, en plein Sahara."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 5 : une pyramide qui s'aplatit en un carré parfait (Le Caire). Emplacement 6 : un soudeur (Soudan) qui soude un quart (khar-) de tome (-toum) de dictionnaire.",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 5 : Égypte. Capitale : Le Caire."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 6 : Soudan. Capitale : Khartoum."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Égypte : à l'angle nord-est, traversée par le Nil jusqu'à la Méditerranée. Soudan : au sud de l'Égypte, là où le Nil Blanc et le Nil Bleu se rejoignent."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Retour à la porte. On refait le tour de la salle les yeux fermés, image après image.",
+    "bulles": [
+     {
+      "combattant": "frontiero",
+      "texte": "Dans l'ordre de la visite : Maroc, Algérie, Tunisie, Libye, Égypte, Soudan."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Et leurs capitales : Rabat, Alger, Tunis, Tripoli, Le Caire, Khartoum. Toutes à leur place !"
+     }
+    ]
+   }
+  ],
+  "faits": [
+   {
+    "texte": "Maroc : capitale Rabat.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Algérie : capitale Alger.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Tunisie : capitale Tunis.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Libye : capitale Tripoli.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Égypte : capitale Le Caire.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Soudan : capitale Khartoum.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ],
+  "quiz": [
+   {
+    "enonce": "Quelle est la capitale de ce pays : Maroc ?",
+    "bonne": "Rabat",
+    "faux": [
+     "Alger",
+     "Tunis",
+     "Tripoli"
+    ],
+    "explication": "Dans la salle, c'est l'emplacement 1 : un crocodile au bord d'une mare (la « mare aux crocs », Maroc) qui rabote une planche (Rabat). Ce pays se trouve à l'angle nord-ouest de l'Afrique, face à l'Espagne par le détroit de Gibraltar.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Quel pays a pour capitale Alger ?",
+    "bonne": "Algérie",
+    "faux": [
+     "Libye",
+     "Égypte",
+     "Soudan"
+    ],
+    "explication": "Emplacement 2 de la salle : une algue qui rit (Algérie) enroulée autour d'un phare de port : Alger, presque le même nom. Pour le situer : à l'est du Maroc, le plus grand pays d'Afrique.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Lequel de ces pays fait partie de l'Afrique du Nord ?",
+    "bonne": "Tunisie",
+    "faux": [
+     "Sénégal",
+     "Liberia",
+     "Nigeria"
+    ],
+    "explication": "Tunisie occupe l'emplacement 3 de la salle (petit pays entre l'Algérie et la Libye, sur la Méditerranée) ; sa capitale est Tunis.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "grand-atlas-afrique-de-l-ouest",
+  "titre": "Les seize portes de l'Afrique de l'Ouest",
+  "type": "palais",
+  "objectif": "Retenir les 16 pays de l'Afrique de l'Ouest, leur place et leur capitale, rangés dans une salle du Grand Atlas",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "ordre": 5,
+  "combattants": [
+   "afrodecapitator",
+   "frontiero",
+   "enclavalier"
+  ],
+  "deblocage": {
+   "victoires": 16
+  },
+  "cases": [
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Au Grand Atlas, l'aile africaine s'ouvre sur la salle de l'Afrique de l'Ouest. Sur la porte, une carte vivante montre 16 pays qui s'allument un à un. Chaque pays a son emplacement dans la pièce : on entre, on commence au mur ouest et on avance de voisin en voisin.",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "16 pays, 16 capitales. Qui se trompe de capitale y laisse sa tête… enfin, son chapeau."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Et moi, je vous dis qui touche qui. Un pays, ça se retient avec ses voisins."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 1 : une marmotte qui rit (Mauritanie) en mangeant des nouilles au chocolat (Nouakchott). Emplacement 2 : un serveur de gala (Sénégal) qui répond à tout « D'accord ! » (Dakar).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 1 : Mauritanie. Capitale : Nouakchott."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 2 : Sénégal. Capitale : Dakar."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Mauritanie : au nord-ouest, entre le Sahara et le fleuve Sénégal. Sénégal : à la pointe ouest de l'Afrique, au sud de la Mauritanie."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 3 : une jambe (Gambie) qui joue du banjo (Banjul). Emplacement 4 : une guenon (Guinée) qui crie « bis ! » en sautant dans un seau (Bissau).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 3 : Gambie. Capitale : Banjul."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 4 : Guinée-Bissau. Capitale : Bissau."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Gambie : mince pays enclavé dans le Sénégal, le long du fleuve Gambie. Guinée-Bissau : au sud du Sénégal, sur l'Atlantique."
+     },
+     {
+      "combattant": "enclavalier",
+      "texte": "Gambie, c'est mon domaine : un tout petit pays qu'on oublie trop souvent. Pas moi !"
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 5 : la même guenon qui tient un cornet de glace qui crie (Conakry). Emplacement 6 : un lion (leone) sur une montagne (sierra) qui distribue des billets gratuits, free (Freetown).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 5 : Guinée. Capitale : Conakry."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 6 : Sierra Leone. Capitale : Freetown."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Guinée : au sud de la Guinée-Bissau, la plus grande des Guinées de la côte. Sierra Leone : au sud de la Guinée, sur l'Atlantique."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 7 : un prisonnier libéré (Liberia) qui s'écrie « Mon ravioli ! » (Monrovia). Emplacement 8 : une côte en ivoire (Côte d'Ivoire) où un yak mousse (yamou-) dans un sucre (-soukro).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 7 : Liberia. Capitale : Monrovia."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 8 : Côte d'Ivoire. Capitale : Yamoussoukro."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Liberia : au sud-est de la Sierra Leone. Côte d'Ivoire : à l'est du Liberia, sur le golfe de Guinée."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 9 : un gars nain (Ghana) accroché à un crochet (Accra). Emplacement 10 : un homme (Lomé) drapé dans une toge (Togo).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 9 : Ghana. Capitale : Accra."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 10 : Togo. Capitale : Lomé."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Ghana : à l'est de la Côte d'Ivoire, sur le golfe de Guinée. Togo : étroite bande de terre entre le Ghana et le Bénin."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Diagonale nord-ouest de la salle. Emplacement 11 : un bénitier (Bénin) posé sur un porte-avions tout neuf (Porto-Novo). Emplacement 12 : un nid géant (Nigeria) d'où une abeille jaillit (Abuja).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 11 : Bénin. Capitale : Porto-Novo."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 12 : Nigeria. Capitale : Abuja."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Bénin : entre le Togo et le Nigeria. Nigeria : à l'est du Bénin, le pays le plus peuplé d'Afrique."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Diagonale nord-ouest de la salle. Emplacement 13 : un nid gercé (Niger) où dorment mes amis (Niamey). Emplacement 14 : un burger (Burkina) posé sur un wagon plein de doudous (Ouagadougou).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 13 : Niger. Capitale : Niamey."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 14 : Burkina Faso. Capitale : Ouagadougou."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Niger : au nord du Nigeria, grand pays du Sahel traversé par le fleuve Niger. Burkina Faso : à l'ouest du Niger, au nord du Ghana, sans accès à la mer."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Diagonale nord-ouest de la salle. Emplacement 15 : une malle (Mali) remplie de baume à la noix de coco (Bamako). Emplacement 16 : un cap tout vert (Cap-Vert) bordé d'une plage (praia veut dire plage en portugais).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 15 : Mali. Capitale : Bamako."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 16 : Cap-Vert. Capitale : Praia."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Mali : au nord du Burkina Faso, traversé par le fleuve Niger. Cap-Vert : archipel de l'Atlantique, au large du Sénégal."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Retour à la porte. On refait le tour de la salle les yeux fermés, image après image.",
+    "bulles": [
+     {
+      "combattant": "frontiero",
+      "texte": "Dans l'ordre de la visite : Mauritanie, Sénégal, Gambie, Guinée-Bissau, Guinée, Sierra Leone, Liberia, Côte d'Ivoire, Ghana, Togo, Bénin, Nigeria, Niger, Burkina Faso, Mali, Cap-Vert."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Et leurs capitales : Nouakchott, Dakar, Banjul, Bissau, Conakry, Freetown, Monrovia, Yamoussoukro, Accra, Lomé, Porto-Novo, Abuja, Niamey, Ouagadougou, Bamako, Praia. Toutes à leur place !"
+     }
+    ]
+   }
+  ],
+  "faits": [
+   {
+    "texte": "Mauritanie : capitale Nouakchott.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Sénégal : capitale Dakar.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Gambie : capitale Banjul.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Guinée-Bissau : capitale Bissau.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Guinée : capitale Conakry.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Sierra Leone : capitale Freetown.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Liberia : capitale Monrovia.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Côte d'Ivoire : capitale Yamoussoukro.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Yamoussoukro est la capitale politique de la Côte d'Ivoire ; Abidjan en est la plus grande ville.",
+    "source": "https://www.britannica.com/place/Cote-dIvoire"
+   },
+   {
+    "texte": "Ghana : capitale Accra.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Togo : capitale Lomé.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Bénin : capitale Porto-Novo.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Porto-Novo est la capitale du Bénin ; le gouvernement siège surtout à Cotonou.",
+    "source": "https://www.britannica.com/place/Benin"
+   },
+   {
+    "texte": "Nigeria : capitale Abuja.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Niger : capitale Niamey.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Burkina Faso : capitale Ouagadougou.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Mali : capitale Bamako.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Cap-Vert : capitale Praia.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ],
+  "quiz": [
+   {
+    "enonce": "Quelle est la capitale de ce pays : Guinée-Bissau ?",
+    "bonne": "Bissau",
+    "faux": [
+     "Nouakchott",
+     "Dakar",
+     "Banjul"
+    ],
+    "explication": "Dans la salle, c'est l'emplacement 4 : une guenon (Guinée) qui crie « bis ! » en sautant dans un seau (Bissau). Ce pays se trouve au sud du Sénégal, sur l'Atlantique.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Quel pays a pour capitale Conakry ?",
+    "bonne": "Guinée",
+    "faux": [
+     "Burkina Faso",
+     "Mali",
+     "Cap-Vert"
+    ],
+    "explication": "Emplacement 5 de la salle : la même guenon qui tient un cornet de glace qui crie (Conakry). Pour le situer : au sud de la Guinée-Bissau, la plus grande des Guinées de la côte.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Lequel de ces pays fait partie de l'Afrique de l'Ouest ?",
+    "bonne": "Côte d'Ivoire",
+    "faux": [
+     "Guinée équatoriale",
+     "Angola",
+     "Somalie"
+    ],
+    "explication": "Côte d'Ivoire occupe l'emplacement 8 de la salle (à l'est du Liberia, sur le golfe de Guinée) ; sa capitale est Yamoussoukro.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "grand-atlas-afrique-centrale",
+  "titre": "Les neuf portes de l'Afrique centrale",
+  "type": "palais",
+  "objectif": "Retenir les 9 pays de l'Afrique centrale, leur place et leur capitale, rangés dans une salle du Grand Atlas",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "ordre": 6,
+  "combattants": [
+   "afrodecapitator",
+   "frontiero"
+  ],
+  "deblocage": {
+   "victoires": 19
+  },
+  "cases": [
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Au Grand Atlas, l'aile africaine s'ouvre sur la salle de l'Afrique centrale. Sur la porte, une carte vivante montre 9 pays qui s'allument un à un. Chaque pays a son emplacement dans la pièce : on entre, on commence au mur ouest et on avance de voisin en voisin.",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "9 pays, 9 capitales. Qui se trompe de capitale y laisse sa tête… enfin, son chapeau."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Et moi, je vous dis qui touche qui. Un pays, ça se retient avec ses voisins."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 1 : un chat (Tchad) qui refuse sa pâtée en criant « N'jamais, na ! » (N'Djamena). Emplacement 2 : un camée tout rond (Cameroun) qui joue au yo-yo avec un dé (Yaoundé).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 1 : Tchad. Capitale : N'Djamena."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 2 : Cameroun. Capitale : Yaoundé."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Tchad : au nord, dans le Sahel, autour du lac Tchad. Cameroun : au sud-ouest du Tchad, sur le golfe de Guinée."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 3 : un banc (ban-) couvert de gui (-gui) planté au centre d'une cible (Centrafrique). Emplacement 4 : une guenon en équilibre sur la ligne de l'équateur, qui a mal au bout du doigt (Malabo).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 3 : Centrafrique. Capitale : Bangui."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 4 : Guinée équatoriale. Capitale : Malabo."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Centrafrique : au centre exact de l'Afrique, à l'est du Cameroun. Guinée équatoriale : sur l'équateur, entre le Cameroun et le Gabon ; sa capitale est sur une île."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 5 : un seau de tomates (Sao Tomé) offert à un prince (Principe). Emplacement 6 : un gars bon (Gabon) qui libère une ville entière (Libreville).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 5 : Sao Tomé-et-Principe. Capitale : Sao Tomé."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 6 : Gabon. Capitale : Libreville."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Sao Tomé-et-Principe : petit archipel du golfe de Guinée, à l'ouest du Gabon. Gabon : sur l'équateur, au sud de la Guinée équatoriale."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 7 : un congre (Congo) qui serre une ville dans ses bras (Brazzaville). Emplacement 8 : un congre géant avec un roi-chat couronné sur la tête : king, chat (Kinshasa).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 7 : Congo. Capitale : Brazzaville."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 8 : République démocratique du Congo. Capitale : Kinshasa."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Congo : à l'est du Gabon, sur la rive droite du fleuve Congo. République démocratique du Congo : immense pays du bassin du Congo, en face de Brazzaville."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 9 : un ange (Angola) assis sur la lune (Luanda).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 9 : Angola. Capitale : Luanda."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Angola : au sud des deux Congos, sur l'Atlantique."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Retour à la porte. On refait le tour de la salle les yeux fermés, image après image.",
+    "bulles": [
+     {
+      "combattant": "frontiero",
+      "texte": "Dans l'ordre de la visite : Tchad, Cameroun, Centrafrique, Guinée équatoriale, Sao Tomé-et-Principe, Gabon, Congo, République démocratique du Congo, Angola."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Et leurs capitales : N'Djamena, Yaoundé, Bangui, Malabo, Sao Tomé, Libreville, Brazzaville, Kinshasa, Luanda. Toutes à leur place !"
+     }
+    ]
+   }
+  ],
+  "faits": [
+   {
+    "texte": "Tchad : capitale N'Djamena.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Cameroun : capitale Yaoundé.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Centrafrique : capitale Bangui.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Guinée équatoriale : capitale Malabo.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Sao Tomé-et-Principe : capitale Sao Tomé.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Gabon : capitale Libreville.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Congo : capitale Brazzaville.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Brazzaville et Kinshasa se font face, de part et d'autre du fleuve Congo.",
+    "source": "https://www.britannica.com/place/Brazzaville"
+   },
+   {
+    "texte": "République démocratique du Congo : capitale Kinshasa.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Angola : capitale Luanda.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ],
+  "quiz": [
+   {
+    "enonce": "Quelle est la capitale de ce pays : Congo ?",
+    "bonne": "Brazzaville",
+    "faux": [
+     "N'Djamena",
+     "Yaoundé",
+     "Bangui"
+    ],
+    "explication": "Dans la salle, c'est l'emplacement 7 : un congre (Congo) qui serre une ville dans ses bras (Brazzaville). Ce pays se trouve à l'est du Gabon, sur la rive droite du fleuve Congo.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Quel pays a pour capitale Kinshasa ?",
+    "bonne": "République démocratique du Congo",
+    "faux": [
+     "Gabon",
+     "Congo",
+     "Angola"
+    ],
+    "explication": "Emplacement 8 de la salle : un congre géant avec un roi-chat couronné sur la tête : king, chat (Kinshasa). Pour le situer : immense pays du bassin du Congo, en face de Brazzaville.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Lequel de ces pays fait partie de l'Afrique centrale ?",
+    "bonne": "Guinée équatoriale",
+    "faux": [
+     "Ghana",
+     "Burkina Faso",
+     "Éthiopie"
+    ],
+    "explication": "Guinée équatoriale occupe l'emplacement 4 de la salle (sur l'équateur, entre le Cameroun et le Gabon ; sa capitale est sur une île) ; sa capitale est Malabo.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "grand-atlas-afrique-de-l-est",
+  "titre": "Les quatorze portes de l'Afrique de l'Est",
+  "type": "palais",
+  "objectif": "Retenir les 14 pays de l'Afrique de l'Est, leur place et leur capitale, rangés dans une salle du Grand Atlas",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "ordre": 7,
+  "combattants": [
+   "afrodecapitator",
+   "frontiero",
+   "enclavalier"
+  ],
+  "deblocage": {
+   "victoires": 22
+  },
+  "cases": [
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Au Grand Atlas, l'aile africaine s'ouvre sur la salle de l'Afrique de l'Est. Sur la porte, une carte vivante montre 14 pays qui s'allument un à un. Chaque pays a son emplacement dans la pièce : on entre, on commence au mur ouest et on avance de voisin en voisin.",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "14 pays, 14 capitales. Qui se trompe de capitale y laisse sa tête… enfin, son chapeau."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Et moi, je vous dis qui touche qui. Un pays, ça se retient avec ses voisins."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 1 : un soudeur du sud (Soudan du Sud) qui souffle des bulles de jus (Djouba). Emplacement 2 : un hérisson qui rit (Érythrée) en trouvant des as dans sa mare (Asmara).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 1 : Soudan du Sud. Capitale : Djouba."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 2 : Érythrée. Capitale : Asmara."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Soudan du Sud : au sud du Soudan, sans accès à la mer ; le plus jeune pays d'Afrique. Érythrée : sur la mer Rouge, au nord de l'Éthiopie."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 3 : un djinn qui tient un bout de tissu (Djibouti) : même nom pour le pays et sa capitale. Emplacement 4 : une pie rangée dans un étui (Éthiopie), à qui une abeille a dit bonjour (Addis-Abeba).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 3 : Djibouti. Capitale : Djibouti."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 4 : Éthiopie. Capitale : Addis-Abeba."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Djibouti : minuscule pays à l'entrée de la mer Rouge. Éthiopie : haut plateau à l'ouest de Djibouti, sans accès à la mer."
+     },
+     {
+      "combattant": "enclavalier",
+      "texte": "Djibouti, c'est mon domaine : un tout petit pays qu'on oublie trop souvent. Pas moi !"
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 5 : un sommelier (Somalie) qui passe un disque en criant « Mon gars, disque ! » (Mogadiscio). Emplacement 6 : une quenouille (Kenya) qui tisse une robe noire (Nairobi).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 5 : Somalie. Capitale : Mogadiscio."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 6 : Kenya. Capitale : Nairobi."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Somalie : la corne de l'Afrique, longue côte sur l'océan Indien. Kenya : au sud de l'Éthiopie et de la Somalie, traversé par l'équateur."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 7 : une montagne de ouate (Ouganda) sur laquelle on plante un camp (Kampala). Emplacement 8 : une roue qui dévale mille collines (Rwanda) en criant « Qui gagne ? Ali ! » (Kigali).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 7 : Ouganda. Capitale : Kampala."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 8 : Rwanda. Capitale : Kigali."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Ouganda : à l'ouest du Kenya, au bord du lac Victoria. Rwanda : petit pays des mille collines, au sud-ouest de l'Ouganda."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 9 : un bureau où l'on dîne (Burundi) en jouant de la guitare (Gitega). Emplacement 10 : une tente (Tanzanie) où l'on fait dodo (Dodoma).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 9 : Burundi. Capitale : Gitega."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 10 : Tanzanie. Capitale : Dodoma."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Burundi : au sud du Rwanda, au bord du lac Tanganyika. Tanzanie : sur l'océan Indien, avec le Kilimandjaro et l'île de Zanzibar."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Diagonale nord-ouest de la salle. Emplacement 11 : des échelles (Seychelles) que grimpe une reine victorieuse (Victoria). Emplacement 12 : un cormoran (Comores) qui avale des macaronis (Moroni).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 11 : Seychelles. Capitale : Victoria."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 12 : Comores. Capitale : Moroni."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Seychelles : archipel de l'océan Indien, au large du Kenya. Comores : archipel du canal du Mozambique, entre l'Afrique et Madagascar."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Diagonale nord-ouest de la salle. Emplacement 13 : une dame dans un car (Madagascar) qui crie « En tas, nana, arrive ! » (Antananarivo). Emplacement 14 : un morse (Maurice) qui porte un louis d'or (Port-Louis).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 13 : Madagascar. Capitale : Antananarivo."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 14 : Maurice. Capitale : Port-Louis."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Madagascar : très grande île de l'océan Indien, au sud des Comores. Maurice : île de l'océan Indien, à l'est de Madagascar."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Retour à la porte. On refait le tour de la salle les yeux fermés, image après image.",
+    "bulles": [
+     {
+      "combattant": "frontiero",
+      "texte": "Dans l'ordre de la visite : Soudan du Sud, Érythrée, Djibouti, Éthiopie, Somalie, Kenya, Ouganda, Rwanda, Burundi, Tanzanie, Seychelles, Comores, Madagascar, Maurice."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Et leurs capitales : Djouba, Asmara, Djibouti, Addis-Abeba, Mogadiscio, Nairobi, Kampala, Kigali, Gitega, Dodoma, Victoria, Moroni, Antananarivo, Port-Louis. Toutes à leur place !"
+     }
+    ]
+   }
+  ],
+  "faits": [
+   {
+    "texte": "Soudan du Sud : capitale Djouba.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Érythrée : capitale Asmara.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Djibouti : capitale Djibouti.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Éthiopie : capitale Addis-Abeba.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Somalie : capitale Mogadiscio.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Kenya : capitale Nairobi.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Ouganda : capitale Kampala.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Rwanda : capitale Kigali.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Burundi : capitale Gitega.",
+    "source": "https://www.universalis.fr/encyclopedie/gitega/"
+   },
+   {
+    "texte": "Gitega est redevenue la capitale politique du Burundi ; Bujumbura reste sa capitale économique.",
+    "source": "https://www.universalis.fr/encyclopedie/gitega/"
+   },
+   {
+    "texte": "Tanzanie : capitale Dodoma.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Seychelles : capitale Victoria.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Comores : capitale Moroni.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Madagascar : capitale Antananarivo.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Maurice : capitale Port-Louis.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ],
+  "quiz": [
+   {
+    "enonce": "Quelle est la capitale de ce pays : Seychelles ?",
+    "bonne": "Victoria",
+    "faux": [
+     "Djouba",
+     "Asmara",
+     "Addis-Abeba"
+    ],
+    "explication": "Dans la salle, c'est l'emplacement 11 : des échelles (Seychelles) que grimpe une reine victorieuse (Victoria). Ce pays se trouve archipel de l'océan Indien, au large du Kenya.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Quel pays a pour capitale Moroni ?",
+    "bonne": "Comores",
+    "faux": [
+     "Seychelles",
+     "Madagascar",
+     "Maurice"
+    ],
+    "explication": "Emplacement 12 de la salle : un cormoran (Comores) qui avale des macaronis (Moroni). Pour le situer : archipel du canal du Mozambique, entre l'Afrique et Madagascar.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Lequel de ces pays fait partie de l'Afrique de l'Est ?",
+    "bonne": "Éthiopie",
+    "faux": [
+     "Tchad",
+     "Gabon",
+     "Afrique du Sud"
+    ],
+    "explication": "Éthiopie occupe l'emplacement 4 de la salle (haut plateau à l'ouest de Djibouti, sans accès à la mer) ; sa capitale est Addis-Abeba.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "grand-atlas-afrique-australe",
+  "titre": "Les neuf portes de l'Afrique australe",
+  "type": "palais",
+  "objectif": "Retenir les 9 pays de l'Afrique australe, leur place et leur capitale, rangés dans une salle du Grand Atlas",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "ordre": 8,
+  "combattants": [
+   "afrodecapitator",
+   "frontiero",
+   "enclavalier"
+  ],
+  "deblocage": {
+   "victoires": 25
+  },
+  "cases": [
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Au Grand Atlas, l'aile africaine s'ouvre sur la salle de l'Afrique australe. Sur la porte, une carte vivante montre 9 pays qui s'allument un à un. Chaque pays a son emplacement dans la pièce : on entre, on commence au mur ouest et on avance de voisin en voisin.",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "9 pays, 9 capitales. Qui se trompe de capitale y laisse sa tête… enfin, son chapeau."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Et moi, je vous dis qui touche qui. Un pays, ça se retient avec ses voisins."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 1 : un zèbre ami (Zambie) qui porte un lourd sac (Lusaka). Emplacement 2 : une malle qui dit oui (Malawi) d'où sort un lilas très long (Lilongwe).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 1 : Zambie. Capitale : Lusaka."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 2 : Malawi. Capitale : Lilongwe."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Zambie : au nord, sans accès à la mer ; les chutes Victoria à sa frontière. Malawi : étroit pays le long du lac Malawi, à l'est de la Zambie."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 3 : une mosaïque (Mozambique) qui forme une carte, une map, lue très tôt le matin (Maputo). Emplacement 4 : un zèbre qui bave (Zimbabwe) en riant « Ha ! Ha ! Ré ! » (Harare).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 3 : Mozambique. Capitale : Maputo."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 4 : Zimbabwe. Capitale : Harare."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Mozambique : longue côte sur l'océan Indien, face à Madagascar. Zimbabwe : entre la Zambie et l'Afrique du Sud, sans accès à la mer."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 5 : une botte (Botswana) portée par un gars tout rond (Gaborone). Emplacement 6 : un nain mi-abeille (Namibie) emporté par le vent, wind, jusqu'à un crochet, hook (Windhoek).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 5 : Botswana. Capitale : Gaborone."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 6 : Namibie. Capitale : Windhoek."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Botswana : au centre de l'Afrique australe, autour du désert du Kalahari. Namibie : sur l'Atlantique, le long du désert du Namib."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 7 : un prêtre qui rit (Pretoria) tout au bout de l'Afrique. Emplacement 8 : les sabots (Lesotho) de ma sœur (Maseru) qui grimpe la montagne.",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 7 : Afrique du Sud. Capitale : Pretoria."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 8 : Lesotho. Capitale : Maseru."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Afrique du Sud : à la pointe sud du continent. Lesotho : royaume de montagnes entièrement enclavé dans l'Afrique du Sud."
+     },
+     {
+      "combattant": "enclavalier",
+      "texte": "Lesotho, c'est mon domaine : un tout petit pays qu'on oublie trop souvent. Pas moi !"
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 9 : un essuie-tout (Eswatini) enroulé autour d'une banane (Mbabane).",
+    "bulles": [
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Emplacement 9 : Eswatini. Capitale : Mbabane."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Eswatini : petit royaume entre l'Afrique du Sud et le Mozambique, l'ancien Swaziland."
+     },
+     {
+      "combattant": "enclavalier",
+      "texte": "Eswatini, c'est mon domaine : un tout petit pays qu'on oublie trop souvent. Pas moi !"
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Retour à la porte. On refait le tour de la salle les yeux fermés, image après image.",
+    "bulles": [
+     {
+      "combattant": "frontiero",
+      "texte": "Dans l'ordre de la visite : Zambie, Malawi, Mozambique, Zimbabwe, Botswana, Namibie, Afrique du Sud, Lesotho, Eswatini."
+     },
+     {
+      "combattant": "afrodecapitator",
+      "texte": "Et leurs capitales : Lusaka, Lilongwe, Maputo, Harare, Gaborone, Windhoek, Pretoria, Maseru, Mbabane. Toutes à leur place !"
+     }
+    ]
+   }
+  ],
+  "faits": [
+   {
+    "texte": "Zambie : capitale Lusaka.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Malawi : capitale Lilongwe.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Mozambique : capitale Maputo.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Zimbabwe : capitale Harare.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Botswana : capitale Gaborone.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Namibie : capitale Windhoek.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Afrique du Sud : capitale Pretoria.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "L'Afrique du Sud a trois capitales : Pretoria (gouvernement), Le Cap (Parlement) et Bloemfontein (justice).",
+    "source": "https://www.britannica.com/place/South-Africa"
+   },
+   {
+    "texte": "Lesotho : capitale Maseru.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Eswatini : capitale Mbabane.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ],
+  "quiz": [
+   {
+    "enonce": "Quelle est la capitale de ce pays : Zimbabwe ?",
+    "bonne": "Harare",
+    "faux": [
+     "Lusaka",
+     "Lilongwe",
+     "Maputo"
+    ],
+    "explication": "Dans la salle, c'est l'emplacement 4 : un zèbre qui bave (Zimbabwe) en riant « Ha ! Ha ! Ré ! » (Harare). Ce pays se trouve entre la Zambie et l'Afrique du Sud, sans accès à la mer.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Quel pays a pour capitale Gaborone ?",
+    "bonne": "Botswana",
+    "faux": [
+     "Afrique du Sud",
+     "Lesotho",
+     "Eswatini"
+    ],
+    "explication": "Emplacement 5 de la salle : une botte (Botswana) portée par un gars tout rond (Gaborone). Pour le situer : au centre de l'Afrique australe, autour du désert du Kalahari.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Lequel de ces pays fait partie de l'Afrique australe ?",
+    "bonne": "Botswana",
+    "faux": [
+     "Congo",
+     "Éthiopie",
+     "Burundi"
+    ],
+    "explication": "Botswana occupe l'emplacement 5 de la salle (au centre de l'Afrique australe, autour du désert du Kalahari) ; sa capitale est Gaborone.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "grand-atlas-europe-du-nord",
+  "titre": "Les huit portes de l'Europe du Nord",
+  "type": "palais",
+  "objectif": "Retenir les 8 pays de l'Europe du Nord, leur place et leur capitale, rangés dans une salle du Grand Atlas",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "ordre": 9,
+  "combattants": [
+   "eurodecapitator",
+   "frontiero"
+  ],
+  "deblocage": {
+   "victoires": 28
+  },
+  "cases": [
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Au Grand Atlas, l'aile européenne s'ouvre sur la salle de l'Europe du Nord. Sur la porte, une carte vivante montre 8 pays qui s'allument un à un. Chaque pays a son emplacement dans la pièce : on entre, on commence au mur ouest et on avance de voisin en voisin.",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "8 pays, 8 capitales. J'ai fait chacune de ces portes en train de nuit. Suivez-moi sans traîner."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Et moi, je vous dis qui touche qui. Un pays, ça se retient avec ses voisins."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 1 : un roi en kayak (Reykjavik) qui pagaie lentement autour d'une île (Islande). Emplacement 2 : un os (Oslo) géant planté au nord, tout en haut (Norvège).",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 1 : Islande. Capitale : Reykjavik."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 2 : Norvège. Capitale : Oslo."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Islande : île volcanique du nord de l'Atlantique. Norvège : côte ouest de la péninsule scandinave, découpée de fjords."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 3 : un homme en sueur (Suède) qui range son stock (Stockholm). Emplacement 4 : au bout, à la fin de la lande (Finlande), un elfe qui compte jusqu'à cinq (Helsinki).",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 3 : Suède. Capitale : Stockholm."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 4 : Finlande. Capitale : Helsinki."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Suède : à l'est de la Norvège. Finlande : à l'est de la Suède, pays des mille lacs."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 5 : un talon (Tallinn) planté à l'est (Estonie). Emplacement 6 : une lettre (Lettonie) qui rigole (Riga).",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 5 : Estonie. Capitale : Tallinn."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 6 : Lettonie. Capitale : Riga."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Estonie : la plus au nord des trois pays baltes. Lettonie : au milieu des trois pays baltes."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 7 : un lit (Lituanie) où dort une ville toute nue (Vilnius). Emplacement 8 : une dame qui marque (Danemark) un copain avec une bague (Copenhague).",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 7 : Lituanie. Capitale : Vilnius."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 8 : Danemark. Capitale : Copenhague."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Lituanie : la plus au sud des pays baltes. Danemark : au sud de la Norvège et de la Suède, entre mer du Nord et Baltique."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Retour à la porte. On refait le tour de la salle les yeux fermés, image après image.",
+    "bulles": [
+     {
+      "combattant": "frontiero",
+      "texte": "Dans l'ordre de la visite : Islande, Norvège, Suède, Finlande, Estonie, Lettonie, Lituanie, Danemark."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Et leurs capitales : Reykjavik, Oslo, Stockholm, Helsinki, Tallinn, Riga, Vilnius, Copenhague. Toutes à leur place !"
+     }
+    ]
+   }
+  ],
+  "faits": [
+   {
+    "texte": "Islande : capitale Reykjavik.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Reykjavik est la capitale d'État la plus au nord du monde.",
+    "source": "https://www.britannica.com/place/Reykjavik"
+   },
+   {
+    "texte": "Norvège : capitale Oslo.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Suède : capitale Stockholm.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Finlande : capitale Helsinki.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Estonie : capitale Tallinn.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Lettonie : capitale Riga.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Lituanie : capitale Vilnius.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Danemark : capitale Copenhague.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ],
+  "quiz": [
+   {
+    "enonce": "Quelle est la capitale de ce pays : Danemark ?",
+    "bonne": "Copenhague",
+    "faux": [
+     "Reykjavik",
+     "Oslo",
+     "Stockholm"
+    ],
+    "explication": "Dans la salle, c'est l'emplacement 8 : une dame qui marque (Danemark) un copain avec une bague (Copenhague). Ce pays se trouve au sud de la Norvège et de la Suède, entre mer du Nord et Baltique.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Quel pays a pour capitale Reykjavik ?",
+    "bonne": "Islande",
+    "faux": [
+     "Lettonie",
+     "Lituanie",
+     "Danemark"
+    ],
+    "explication": "Emplacement 1 de la salle : un roi en kayak (Reykjavik) qui pagaie lentement autour d'une île (Islande). Pour le situer : île volcanique du nord de l'Atlantique.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Lequel de ces pays fait partie de l'Europe du Nord ?",
+    "bonne": "Finlande",
+    "faux": [
+     "France",
+     "Luxembourg",
+     "Andorre"
+    ],
+    "explication": "Finlande occupe l'emplacement 4 de la salle (à l'est de la Suède, pays des mille lacs) ; sa capitale est Helsinki.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "grand-atlas-europe-de-l-ouest",
+  "titre": "Les dix portes de l'Europe de l'Ouest",
+  "type": "palais",
+  "objectif": "Retenir les 10 pays de l'Europe de l'Ouest, leur place et leur capitale, rangés dans une salle du Grand Atlas",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "ordre": 10,
+  "combattants": [
+   "eurodecapitator",
+   "frontiero",
+   "enclavalier"
+  ],
+  "deblocage": {
+   "victoires": 31
+  },
+  "cases": [
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Au Grand Atlas, l'aile européenne s'ouvre sur la salle de l'Europe de l'Ouest. Sur la porte, une carte vivante montre 10 pays qui s'allument un à un. Chaque pays a son emplacement dans la pièce : on entre, on commence au mur ouest et on avance de voisin en voisin.",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "10 pays, 10 capitales. J'ai fait chacune de ces portes en train de nuit. Suivez-moi sans traîner."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Et moi, je vous dis qui touche qui. Un pays, ça se retient avec ses voisins."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 1 : un iris dans la lande (Irlande), tissé en double lin (Dublin). Emplacement 2 : un roi uni à sa reine (Royaume-Uni) qui fait des ondes dans l'eau (Londres).",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 1 : Irlande. Capitale : Dublin."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 2 : Royaume-Uni. Capitale : Londres."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Irlande : île à l'ouest de la Grande-Bretagne. Royaume-Uni : l'île de Grande-Bretagne et le nord de l'Irlande."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 3 : un coq qui fait un pari (Paris). Emplacement 4 : « Mon coco ! » (Monaco) : même nom pour le pays et sa ville.",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 3 : France. Capitale : Paris."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 4 : Monaco. Capitale : Monaco."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "France : au cœur de l'Europe de l'Ouest, entre l'Atlantique et la Méditerranée. Monaco : minuscule principauté sur la Méditerranée, enclavée dans la France."
+     },
+     {
+      "combattant": "enclavalier",
+      "texte": "Monaco, c'est mon domaine : un tout petit pays qu'on oublie trop souvent. Pas moi !"
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 5 : un ours qui berne (Berne) une saucisse suisse. Emplacement 6 : un lit qui tinte (Liechtenstein) où l'on va dormir à douze (Vaduz).",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 5 : Suisse. Capitale : Berne."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 6 : Liechtenstein. Capitale : Vaduz."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Suisse : au cœur des Alpes, sans accès à la mer. Liechtenstein : minuscule principauté entre la Suisse et l'Autriche."
+     },
+     {
+      "combattant": "enclavalier",
+      "texte": "Liechtenstein, c'est mon domaine : un tout petit pays qu'on oublie trop souvent. Pas moi !"
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 7 : une allée de manèges (Allemagne) où un ours berce du lin (Berlin). Emplacement 8 : un bourg de luxe (Luxembourg) : même nom pour le pays et sa capitale.",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 7 : Allemagne. Capitale : Berlin."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 8 : Luxembourg. Capitale : Luxembourg."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Allemagne : au centre de l'Europe, le pays le plus peuplé de l'Union européenne. Luxembourg : petit grand-duché entre l'Allemagne, la France et la Belgique."
+     },
+     {
+      "combattant": "enclavalier",
+      "texte": "Luxembourg, c'est mon domaine : un tout petit pays qu'on oublie trop souvent. Pas moi !"
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 9 : une belle gigue (Belgique) dansée bruyamment sur des ailes (Bruxelles). Emplacement 10 : un hamster (Amster-) sur une dame (-dam) au milieu d'un pays très bas (Pays-Bas).",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 9 : Belgique. Capitale : Bruxelles."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 10 : Pays-Bas. Capitale : Amsterdam."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Belgique : entre la France et les Pays-Bas, sur la mer du Nord. Pays-Bas : au nord de la Belgique, un pays tout plat sur la mer du Nord."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Retour à la porte. On refait le tour de la salle les yeux fermés, image après image.",
+    "bulles": [
+     {
+      "combattant": "frontiero",
+      "texte": "Dans l'ordre de la visite : Irlande, Royaume-Uni, France, Monaco, Suisse, Liechtenstein, Allemagne, Luxembourg, Belgique, Pays-Bas."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Et leurs capitales : Dublin, Londres, Paris, Monaco, Berne, Vaduz, Berlin, Luxembourg, Bruxelles, Amsterdam. Toutes à leur place !"
+     }
+    ]
+   }
+  ],
+  "faits": [
+   {
+    "texte": "Irlande : capitale Dublin.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Royaume-Uni : capitale Londres.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "France : capitale Paris.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Monaco : capitale Monaco.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Suisse : capitale Berne.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Liechtenstein : capitale Vaduz.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Le Liechtenstein est l'un des deux seuls pays doublement enclavés : ses voisins n'ont pas non plus d'accès à la mer.",
+    "source": "https://www.britannica.com/place/Liechtenstein"
+   },
+   {
+    "texte": "Allemagne : capitale Berlin.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Luxembourg : capitale Luxembourg.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Belgique : capitale Bruxelles.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Pays-Bas : capitale Amsterdam.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Amsterdam est la capitale des Pays-Bas ; le gouvernement siège à La Haye.",
+    "source": "https://www.britannica.com/place/Netherlands"
+   }
+  ],
+  "quiz": [
+   {
+    "enonce": "Quelle est la capitale de ce pays : France ?",
+    "bonne": "Paris",
+    "faux": [
+     "Dublin",
+     "Londres",
+     "Berne"
+    ],
+    "explication": "Dans la salle, c'est l'emplacement 3 : un coq qui fait un pari (Paris). Ce pays se trouve au cœur de l'Europe de l'Ouest, entre l'Atlantique et la Méditerranée.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Quel pays a pour capitale Berne ?",
+    "bonne": "Suisse",
+    "faux": [
+     "Allemagne",
+     "Belgique",
+     "Pays-Bas"
+    ],
+    "explication": "Emplacement 5 de la salle : un ours qui berne (Berne) une saucisse suisse. Pour le situer : au cœur des Alpes, sans accès à la mer.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Lequel de ces pays fait partie de l'Europe de l'Ouest ?",
+    "bonne": "France",
+    "faux": [
+     "Espagne",
+     "Malte",
+     "Slovénie"
+    ],
+    "explication": "France occupe l'emplacement 3 de la salle (au cœur de l'Europe de l'Ouest, entre l'Atlantique et la Méditerranée) ; sa capitale est Paris.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "grand-atlas-europe-du-sud",
+  "titre": "Les sept portes de l'Europe du Sud et de la Méditerranée",
+  "type": "palais",
+  "objectif": "Retenir les 7 pays de l'Europe du Sud et de la Méditerranée, leur place et leur capitale, rangés dans une salle du Grand Atlas",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "ordre": 11,
+  "combattants": [
+   "eurodecapitator",
+   "frontiero",
+   "enclavalier"
+  ],
+  "deblocage": {
+   "victoires": 34
+  },
+  "cases": [
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Au Grand Atlas, l'aile européenne s'ouvre sur la salle de l'Europe du Sud et de la Méditerranée. Sur la porte, une carte vivante montre 7 pays qui s'allument un à un. Chaque pays a son emplacement dans la pièce : on entre, on commence au mur ouest et on avance de voisin en voisin.",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "7 pays, 7 capitales. J'ai fait chacune de ces portes en train de nuit. Suivez-moi sans traîner."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Et moi, je vous dis qui touche qui. Un pays, ça se retient avec ses voisins."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 1 : un porc en tenue de gala (Portugal) qui lisse sa bonne robe (Lisbonne). Emplacement 2 : un épagneul (Espagne) qui tire sur ma bride (Madrid).",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 1 : Portugal. Capitale : Lisbonne."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 2 : Espagne. Capitale : Madrid."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Portugal : à l'ouest de la péninsule Ibérique, sur l'Atlantique. Espagne : la plus grande partie de la péninsule Ibérique."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 3 : une vieille dame qui dort (Andorre-la-Vieille) au sommet de la montagne. Emplacement 4 : une botte (Italie) que l'on remplit de romarin (Rome).",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 3 : Andorre. Capitale : Andorre-la-Vieille."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 4 : Italie. Capitale : Rome."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Andorre : petite principauté des Pyrénées, entre la France et l'Espagne. Italie : longue péninsule en forme de botte."
+     },
+     {
+      "combattant": "enclavalier",
+      "texte": "Andorre, c'est mon domaine : un tout petit pays qu'on oublie trop souvent. Pas moi !"
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 5 : un vase posé sur quatre cannes (Vatican), au milieu d'une place ronde. Emplacement 6 : un saint en tenue de marin (Saint-Marin) en haut d'un rocher : même nom pour la ville.",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 5 : Vatican. Capitale : Vatican."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 6 : Saint-Marin. Capitale : Saint-Marin."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Vatican : le plus petit État du monde, enclavé dans la ville de Rome. Saint-Marin : micro-État enclavé dans l'Italie, au sommet d'une montagne."
+     },
+     {
+      "combattant": "enclavalier",
+      "texte": "Vatican, c'est mon domaine : un tout petit pays qu'on oublie trop souvent. Pas moi !"
+     },
+     {
+      "combattant": "enclavalier",
+      "texte": "Saint-Marin, c'est mon domaine : un tout petit pays qu'on oublie trop souvent. Pas moi !"
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 7 : une malle (Malte) portée par un petit valet (La Valette).",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 7 : Malte. Capitale : La Valette."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Malte : archipel au sud de la Sicile, en pleine Méditerranée."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Retour à la porte. On refait le tour de la salle les yeux fermés, image après image.",
+    "bulles": [
+     {
+      "combattant": "frontiero",
+      "texte": "Dans l'ordre de la visite : Portugal, Espagne, Andorre, Italie, Vatican, Saint-Marin, Malte."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Et leurs capitales : Lisbonne, Madrid, Andorre-la-Vieille, Rome, Vatican, Saint-Marin, La Valette. Toutes à leur place !"
+     }
+    ]
+   }
+  ],
+  "faits": [
+   {
+    "texte": "Portugal : capitale Lisbonne.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Espagne : capitale Madrid.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Andorre : capitale Andorre-la-Vieille.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Italie : capitale Rome.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Vatican : capitale Vatican.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Saint-Marin : capitale Saint-Marin.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Malte : capitale La Valette.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ],
+  "quiz": [
+   {
+    "enonce": "Quelle est la capitale de ce pays : Espagne ?",
+    "bonne": "Madrid",
+    "faux": [
+     "Lisbonne",
+     "Andorre-la-Vieille",
+     "Rome"
+    ],
+    "explication": "Dans la salle, c'est l'emplacement 2 : un épagneul (Espagne) qui tire sur ma bride (Madrid). Ce pays se trouve la plus grande partie de la péninsule Ibérique.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Quel pays a pour capitale Andorre-la-Vieille ?",
+    "bonne": "Andorre",
+    "faux": [
+     "Espagne",
+     "Italie",
+     "Malte"
+    ],
+    "explication": "Emplacement 3 de la salle : une vieille dame qui dort (Andorre-la-Vieille) au sommet de la montagne. Pour le situer : petite principauté des Pyrénées, entre la France et l'Espagne.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Lequel de ces pays fait partie de l'Europe du Sud et de la Méditerranée ?",
+    "bonne": "Andorre",
+    "faux": [
+     "Hongrie",
+     "Bulgarie",
+     "Russie"
+    ],
+    "explication": "Andorre occupe l'emplacement 3 de la salle (petite principauté des Pyrénées, entre la France et l'Espagne) ; sa capitale est Andorre-la-Vieille.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "grand-atlas-europe-centrale",
+  "titre": "Les six portes de l'Europe centrale",
+  "type": "palais",
+  "objectif": "Retenir les 6 pays de l'Europe centrale, leur place et leur capitale, rangés dans une salle du Grand Atlas",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "ordre": 12,
+  "combattants": [
+   "eurodecapitator",
+   "frontiero"
+  ],
+  "deblocage": {
+   "victoires": 37
+  },
+  "cases": [
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Au Grand Atlas, l'aile européenne s'ouvre sur la salle de l'Europe centrale. Sur la porte, une carte vivante montre 6 pays qui s'allument un à un. Chaque pays a son emplacement dans la pièce : on entre, on commence au mur ouest et on avance de voisin en voisin.",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "6 pays, 6 capitales. J'ai fait chacune de ces portes en train de nuit. Suivez-moi sans traîner."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Et moi, je vous dis qui touche qui. Un pays, ça se retient avec ses voisins."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 1 : un polo qui grogne (Pologne) : « Va, sauve ta vie ! » (Varsovie). Emplacement 2 : un chèque (Tchéquie) qui pousse dans un pré, en forme de bague (Prague).",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 1 : Pologne. Capitale : Varsovie."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 2 : Tchéquie. Capitale : Prague."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Pologne : au nord, sur la Baltique, à l'est de l'Allemagne. Tchéquie : au sud de la Pologne, sans accès à la mer."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 3 : un slow (Slovaquie) dansé bras dessus, bras dessous, avant de se laver (Bratislava). Emplacement 4 : un ogre qui rit (Hongrie) et qui boude (Buda) face à une peste (Pest), de l'autre côté du Danube.",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 3 : Slovaquie. Capitale : Bratislava."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 4 : Hongrie. Capitale : Budapest."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Slovaquie : à l'est de la Tchéquie, au nord de la Hongrie. Hongrie : au sud de la Slovaquie, dans la plaine du Danube."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 5 : une autruche (Autriche) qui viendra (Vienne) danser la valse. Emplacement 6 : un slow (Slovénie) dansé en lisant un livre tout blanc (Ljubljana).",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 5 : Autriche. Capitale : Vienne."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 6 : Slovénie. Capitale : Ljubljana."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Autriche : au sud-ouest de la Hongrie, dans les Alpes. Slovénie : au sud de l'Autriche, avec une petite côte sur l'Adriatique."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Retour à la porte. On refait le tour de la salle les yeux fermés, image après image.",
+    "bulles": [
+     {
+      "combattant": "frontiero",
+      "texte": "Dans l'ordre de la visite : Pologne, Tchéquie, Slovaquie, Hongrie, Autriche, Slovénie."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Et leurs capitales : Varsovie, Prague, Bratislava, Budapest, Vienne, Ljubljana. Toutes à leur place !"
+     }
+    ]
+   }
+  ],
+  "faits": [
+   {
+    "texte": "Pologne : capitale Varsovie.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Tchéquie : capitale Prague.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Slovaquie : capitale Bratislava.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Hongrie : capitale Budapest.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Budapest est née de l'union de Buda et de Pest, de part et d'autre du Danube.",
+    "source": "https://www.britannica.com/place/Budapest"
+   },
+   {
+    "texte": "Autriche : capitale Vienne.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Slovénie : capitale Ljubljana.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ],
+  "quiz": [
+   {
+    "enonce": "Quelle est la capitale de ce pays : Pologne ?",
+    "bonne": "Varsovie",
+    "faux": [
+     "Prague",
+     "Bratislava",
+     "Budapest"
+    ],
+    "explication": "Dans la salle, c'est l'emplacement 1 : un polo qui grogne (Pologne) : « Va, sauve ta vie ! » (Varsovie). Ce pays se trouve au nord, sur la Baltique, à l'est de l'Allemagne.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Quel pays a pour capitale Prague ?",
+    "bonne": "Tchéquie",
+    "faux": [
+     "Hongrie",
+     "Autriche",
+     "Slovénie"
+    ],
+    "explication": "Emplacement 2 de la salle : un chèque (Tchéquie) qui pousse dans un pré, en forme de bague (Prague). Pour le situer : au sud de la Pologne, sans accès à la mer.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Lequel de ces pays fait partie de l'Europe centrale ?",
+    "bonne": "Pologne",
+    "faux": [
+     "Monténégro",
+     "Bulgarie",
+     "Islande"
+    ],
+    "explication": "Pologne occupe l'emplacement 1 de la salle (au nord, sur la Baltique, à l'est de l'Allemagne) ; sa capitale est Varsovie.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "grand-atlas-balkans",
+  "titre": "Les onze portes des Balkans et de la Méditerranée orientale",
+  "type": "palais",
+  "objectif": "Retenir les 11 pays des Balkans et de la Méditerranée orientale, leur place et leur capitale, rangés dans une salle du Grand Atlas",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "ordre": 13,
+  "combattants": [
+   "eurodecapitator",
+   "frontiero"
+  ],
+  "deblocage": {
+   "victoires": 40
+  },
+  "cases": [
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Au Grand Atlas, l'aile européenne s'ouvre sur la salle des Balkans et de la Méditerranée orientale. Sur la porte, une carte vivante montre 11 pays qui s'allument un à un. Chaque pays a son emplacement dans la pièce : on entre, on commence au mur ouest et on avance de voisin en voisin.",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "11 pays, 11 capitales. J'ai fait chacune de ces portes en train de nuit. Suivez-moi sans traîner."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Et moi, je vous dis qui touche qui. Un pays, ça se retient avec ses voisins."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 1 : un croissant (Croatie) dévoré par un zèbre gris (Zagreb). Emplacement 2 : une bosse (Bosnie) sur laquelle Sarah lance un javelot (Sarajevo).",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 1 : Croatie. Capitale : Zagreb."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 2 : Bosnie-Herzégovine. Capitale : Sarajevo."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Croatie : longue côte en croissant sur l'Adriatique. Bosnie-Herzégovine : au cœur des Balkans, presque entourée par la Croatie."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 3 : un cerf (Serbie) qui porte un beau grade de général (Belgrade). Emplacement 4 : un mont tout noir (Monténégro) au sommet duquel un gorille dort dans un pot (Podgorica).",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 3 : Serbie. Capitale : Belgrade."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 4 : Monténégro. Capitale : Podgorica."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Serbie : à l'est de la Bosnie-Herzégovine, sur le Danube. Monténégro : petit pays de l'Adriatique, au sud de la Bosnie-Herzégovine."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 5 : un cosaque à vélo (Kosovo) qui prie sa sœur Tina (Pristina). Emplacement 6 : un album (Albanie) dont on tire les pages en criant « Tire, Anna ! » (Tirana).",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 5 : Kosovo. Capitale : Pristina."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 6 : Albanie. Capitale : Tirana."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Kosovo : au sud de la Serbie, sans accès à la mer. Albanie : sur l'Adriatique, au sud du Monténégro."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 7 : une macédoine de légumes (Macédoine) servie à un scout pressé (Skopje). Emplacement 8 : une chouette qui glisse sur de la graisse (Grèce) : l'oiseau d'Athéna (Athènes).",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 7 : Macédoine du Nord. Capitale : Skopje."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 8 : Grèce. Capitale : Athènes."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Macédoine du Nord : au nord de la Grèce, sans accès à la mer. Grèce : au sud des Balkans, avec des milliers d'îles."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 9 : une bulle (Bulgarie) où l'on a installé un sofa (Sofia). Emplacement 10 : une roue qu'on manie (Roumanie) et un bouc qui reste dessus (Bucarest).",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 9 : Bulgarie. Capitale : Sofia."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 10 : Roumanie. Capitale : Bucarest."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Bulgarie : au nord-est de la Grèce, sur la mer Noire. Roumanie : au nord de la Bulgarie, entre le Danube et la mer Noire."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Diagonale nord-ouest de la salle. Emplacement 11 : un cyprès (Chypre) dans lequel niche une scie (Nicosie).",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 11 : Chypre. Capitale : Nicosie."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Chypre : île de la Méditerranée orientale, au sud de la Turquie."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Retour à la porte. On refait le tour de la salle les yeux fermés, image après image.",
+    "bulles": [
+     {
+      "combattant": "frontiero",
+      "texte": "Dans l'ordre de la visite : Croatie, Bosnie-Herzégovine, Serbie, Monténégro, Kosovo, Albanie, Macédoine du Nord, Grèce, Bulgarie, Roumanie, Chypre."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Et leurs capitales : Zagreb, Sarajevo, Belgrade, Podgorica, Pristina, Tirana, Skopje, Athènes, Sofia, Bucarest, Nicosie. Toutes à leur place !"
+     }
+    ]
+   }
+  ],
+  "faits": [
+   {
+    "texte": "Croatie : capitale Zagreb.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Bosnie-Herzégovine : capitale Sarajevo.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Serbie : capitale Belgrade.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Monténégro : capitale Podgorica.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Kosovo : capitale Pristina.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Le Kosovo figure dans la liste officielle française des États, avec Pristina pour capitale ; il n'est pas membre de l'ONU.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Albanie : capitale Tirana.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Macédoine du Nord : capitale Skopje.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Grèce : capitale Athènes.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Bulgarie : capitale Sofia.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Roumanie : capitale Bucarest.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Chypre : capitale Nicosie.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ],
+  "quiz": [
+   {
+    "enonce": "Quelle est la capitale de ce pays : Albanie ?",
+    "bonne": "Tirana",
+    "faux": [
+     "Zagreb",
+     "Sarajevo",
+     "Belgrade"
+    ],
+    "explication": "Dans la salle, c'est l'emplacement 6 : un album (Albanie) dont on tire les pages en criant « Tire, Anna ! » (Tirana). Ce pays se trouve sur l'Adriatique, au sud du Monténégro.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Quel pays a pour capitale Skopje ?",
+    "bonne": "Macédoine du Nord",
+    "faux": [
+     "Bulgarie",
+     "Roumanie",
+     "Chypre"
+    ],
+    "explication": "Emplacement 7 de la salle : une macédoine de légumes (Macédoine) servie à un scout pressé (Skopje). Pour le situer : au nord de la Grèce, sans accès à la mer.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Lequel de ces pays fait partie des Balkans et de la Méditerranée orientale ?",
+    "bonne": "Monténégro",
+    "faux": [
+     "Finlande",
+     "Irlande",
+     "Liechtenstein"
+    ],
+    "explication": "Monténégro occupe l'emplacement 4 de la salle (petit pays de l'Adriatique, au sud de la Bosnie-Herzégovine) ; sa capitale est Podgorica.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "grand-atlas-europe-de-l-est",
+  "titre": "Les quatre portes de l'Europe de l'Est",
+  "type": "palais",
+  "objectif": "Retenir les 4 pays de l'Europe de l'Est, leur place et leur capitale, rangés dans une salle du Grand Atlas",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "ordre": 14,
+  "combattants": [
+   "eurodecapitator",
+   "frontiero"
+  ],
+  "deblocage": {
+   "victoires": 43
+  },
+  "cases": [
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Au Grand Atlas, l'aile européenne s'ouvre sur la salle de l'Europe de l'Est. Sur la porte, une carte vivante montre 4 pays qui s'allument un à un. Chaque pays a son emplacement dans la pièce : on entre, on commence au mur ouest et on avance de voisin en voisin.",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "4 pays, 4 capitales. J'ai fait chacune de ces portes en train de nuit. Suivez-moi sans traîner."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Et moi, je vous dis qui touche qui. Un pays, ça se retient avec ses voisins."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 1 : un biberon russe (Biélorussie) tout mince (Minsk). Emplacement 2 : une sentinelle de blé qui crie « Qui vive ? » (Kyiv).",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 1 : Biélorussie. Capitale : Minsk."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 2 : Ukraine. Capitale : Kyiv."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Biélorussie : à l'est de la Pologne, sans accès à la mer. Ukraine : au sud de la Biélorussie, sur la mer Noire ; le plus grand pays entièrement européen."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 3 : un mollusque à vis (Moldavie) qui chine dans une brocante en criant « Qui chine, oh ! » (Chisinau). Emplacement 4 : un ours rusé (Russie) avec une mouche sur le cou (Moscou).",
+    "bulles": [
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 3 : Moldavie. Capitale : Chisinau."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Emplacement 4 : Russie. Capitale : Moscou."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Moldavie : entre la Roumanie et l'Ukraine, sans accès à la mer. Russie : le plus grand pays du monde, de l'Europe au Pacifique."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Retour à la porte. On refait le tour de la salle les yeux fermés, image après image.",
+    "bulles": [
+     {
+      "combattant": "frontiero",
+      "texte": "Dans l'ordre de la visite : Biélorussie, Ukraine, Moldavie, Russie."
+     },
+     {
+      "combattant": "eurodecapitator",
+      "texte": "Et leurs capitales : Minsk, Kyiv, Chisinau, Moscou. Toutes à leur place !"
+     }
+    ]
+   }
+  ],
+  "faits": [
+   {
+    "texte": "Biélorussie : capitale Minsk.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Ukraine : capitale Kyiv.",
+    "source": "https://www.culture.gouv.fr/en/mc/content/download/396373/pdf_file/Toponymie_A5_2026_SP-03-11-26.pdf?version=5"
+   },
+   {
+    "texte": "La forme française officielle de la capitale de l'Ukraine est désormais Kyiv (anciennement Kiev).",
+    "source": "https://www.culture.gouv.fr/en/mc/content/download/396373/pdf_file/Toponymie_A5_2026_SP-03-11-26.pdf?version=5"
+   },
+   {
+    "texte": "Moldavie : capitale Chisinau.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Russie : capitale Moscou.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ],
+  "quiz": [
+   {
+    "enonce": "Quelle est la capitale de ce pays : Moldavie ?",
+    "bonne": "Chisinau",
+    "faux": [
+     "Minsk",
+     "Kyiv",
+     "Moscou"
+    ],
+    "explication": "Dans la salle, c'est l'emplacement 3 : un mollusque à vis (Moldavie) qui chine dans une brocante en criant « Qui chine, oh ! » (Chisinau). Ce pays se trouve entre la Roumanie et l'Ukraine, sans accès à la mer.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Quel pays a pour capitale Moscou ?",
+    "bonne": "Russie",
+    "faux": [
+     "Biélorussie",
+     "Ukraine",
+     "Moldavie"
+    ],
+    "explication": "Emplacement 4 de la salle : un ours rusé (Russie) avec une mouche sur le cou (Moscou). Pour le situer : le plus grand pays du monde, de l'Europe au Pacifique.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Lequel de ces pays fait partie de l'Europe de l'Est ?",
+    "bonne": "Biélorussie",
+    "faux": [
+     "Danemark",
+     "Suisse",
+     "Pays-Bas"
+    ],
+    "explication": "Biélorussie occupe l'emplacement 1 de la salle (à l'est de la Pologne, sans accès à la mer) ; sa capitale est Minsk.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "grand-atlas-proche-orient",
+  "titre": "Les onze portes du Caucase et du Proche-Orient",
+  "type": "palais",
+  "objectif": "Retenir les 11 pays du Caucase et du Proche-Orient, leur place et leur capitale, rangés dans une salle du Grand Atlas",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "ordre": 15,
+  "combattants": [
+   "asiadecapitator",
+   "frontiero"
+  ],
+  "deblocage": {
+   "victoires": 46
+  },
+  "cases": [
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Au Grand Atlas, l'aile asiatique s'ouvre sur la salle du Caucase et du Proche-Orient. Sur la porte, une carte vivante montre 11 pays qui s'allument un à un. Chaque pays a son emplacement dans la pièce : on entre, on commence au mur ouest et on avance de voisin en voisin.",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "11 pays, 11 capitales. Chaque porte est éclairée d'une lanterne. Ne vous perdez pas dans l'ombre."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Et moi, je vous dis qui touche qui. Un pays, ça se retient avec ses voisins."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 1 : une dinde, turkey en anglais (Turquie), qui jette l'ancre (Ankara). Emplacement 2 : une gorge (Géorgie) qui avale des billes (Tbilissi).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 1 : Turquie. Capitale : Ankara."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 2 : Géorgie. Capitale : Tbilissi."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Turquie : à cheval sur l'Europe et l'Asie, entre la mer Noire et la Méditerranée. Géorgie : dans le Caucase, sur la mer Noire."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 3 : une armée (Arménie) qui rêve en avançant (Erevan). Emplacement 4 : un zèbre qui bâille (Azerbaïdjan) au fond d'un bac (Bakou).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 3 : Arménie. Capitale : Erevan."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 4 : Azerbaïdjan. Capitale : Bakou."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Arménie : au sud de la Géorgie, au pied du mont Ararat, sans accès à la mer. Azerbaïdjan : sur la mer Caspienne, à l'est de l'Arménie."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 5 : un iris bien rangé (Iran) : « T'es rangé ! » (Téhéran). Emplacement 6 : un rat qui rit (Irak) et qui passe une bague à son dada (Bagdad).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 5 : Iran. Capitale : Téhéran."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 6 : Irak. Capitale : Bagdad."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Iran : grand plateau entre la mer Caspienne et le golfe Persique. Irak : à l'ouest de l'Iran, entre le Tigre et l'Euphrate."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 7 : une cerise (Syrie) posée sur un tissu damassé (Damas). Emplacement 8 : un lit blanc (Liban) sous un cèdre, sur lequel on étale du beurre (Beyrouth).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 7 : Syrie. Capitale : Damas."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 8 : Liban. Capitale : Beyrouth."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Syrie : au nord-ouest de l'Irak, avec une côte sur la Méditerranée. Liban : petite côte méditerranéenne entre la Syrie et Israël, le cèdre sur son drapeau."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 9 : la mer Morte, si salée qu'on y flotte sans nager, au pied de remparts de pierre dorée. Emplacement 10 : un olivier centenaire dans une colline de pierre.",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 9 : Israël. Capitale : Jérusalem."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 10 : Palestine. Capitale : Jérusalem-Est (revendiquée)."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Israël : au sud du Liban, sur la Méditerranée. Palestine : la Cisjordanie et la bande de Gaza."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Diagonale nord-ouest de la salle. Emplacement 11 : un jardin (Jordanie) qu'une maman arrose (Amman).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 11 : Jordanie. Capitale : Amman."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Jordanie : à l'est d'Israël et de la Palestine, la cité de Petra."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Retour à la porte. On refait le tour de la salle les yeux fermés, image après image.",
+    "bulles": [
+     {
+      "combattant": "frontiero",
+      "texte": "Dans l'ordre de la visite : Turquie, Géorgie, Arménie, Azerbaïdjan, Iran, Irak, Syrie, Liban, Israël, Palestine, Jordanie."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Et leurs capitales : Ankara, Tbilissi, Erevan, Bakou, Téhéran, Bagdad, Damas, Beyrouth, Jérusalem, Jérusalem-Est (revendiquée), Amman. Toutes à leur place !"
+     }
+    ]
+   }
+  ],
+  "faits": [
+   {
+    "texte": "Turquie : capitale Ankara.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Ankara est la capitale de la Turquie ; Istanbul en est la plus grande ville.",
+    "source": "https://www.britannica.com/place/Turkey"
+   },
+   {
+    "texte": "Géorgie : capitale Tbilissi.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Arménie : capitale Erevan.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Azerbaïdjan : capitale Bakou.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Iran : capitale Téhéran.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Irak : capitale Bagdad.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Syrie : capitale Damas.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Liban : capitale Beyrouth.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Israël : capitale Jérusalem.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Israël a fixé sa capitale à Jérusalem ; en l'absence d'accord international, la plupart des ambassades, dont celle de la France, sont à Tel-Aviv.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Palestine : capitale Jérusalem-Est (revendiquée).",
+    "source": "https://www.vie-publique.fr/en-bref/299680-une-reconnaissance-prochaine-par-la-france-de-letat-de-palestine"
+   },
+   {
+    "texte": "La France a reconnu l'État de Palestine ; il revendique Jérusalem-Est comme capitale, et l'Autorité palestinienne siège à Ramallah.",
+    "source": "https://www.vie-publique.fr/en-bref/299680-une-reconnaissance-prochaine-par-la-france-de-letat-de-palestine"
+   },
+   {
+    "texte": "Jordanie : capitale Amman.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ],
+  "quiz": [
+   {
+    "enonce": "Quelle est la capitale de ce pays : Azerbaïdjan ?",
+    "bonne": "Bakou",
+    "faux": [
+     "Ankara",
+     "Tbilissi",
+     "Erevan"
+    ],
+    "explication": "Dans la salle, c'est l'emplacement 4 : un zèbre qui bâille (Azerbaïdjan) au fond d'un bac (Bakou). Ce pays se trouve sur la mer Caspienne, à l'est de l'Arménie.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Quel pays a pour capitale Téhéran ?",
+    "bonne": "Iran",
+    "faux": [
+     "Liban",
+     "Israël",
+     "Jordanie"
+    ],
+    "explication": "Emplacement 5 de la salle : un iris bien rangé (Iran) : « T'es rangé ! » (Téhéran). Pour le situer : grand plateau entre la mer Caspienne et le golfe Persique.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Lequel de ces pays fait partie du Caucase et du Proche-Orient ?",
+    "bonne": "Arménie",
+    "faux": [
+     "Vietnam",
+     "Philippines",
+     "Tadjikistan"
+    ],
+    "explication": "Arménie occupe l'emplacement 3 de la salle (au sud de la Géorgie, au pied du mont Ararat, sans accès à la mer) ; sa capitale est Erevan.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "grand-atlas-peninsule-arabique",
+  "titre": "Les sept portes de la péninsule Arabique",
+  "type": "palais",
+  "objectif": "Retenir les 7 pays de la péninsule Arabique, leur place et leur capitale, rangés dans une salle du Grand Atlas",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "ordre": 16,
+  "combattants": [
+   "asiadecapitator",
+   "frontiero",
+   "enclavalier"
+  ],
+  "deblocage": {
+   "victoires": 49
+  },
+  "cases": [
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Au Grand Atlas, l'aile asiatique s'ouvre sur la salle de la péninsule Arabique. Sur la porte, une carte vivante montre 7 pays qui s'allument un à un. Chaque pays a son emplacement dans la pièce : on entre, on commence au mur ouest et on avance de voisin en voisin.",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "7 pays, 7 capitales. Chaque porte est éclairée d'une lanterne. Ne vous perdez pas dans l'ombre."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Et moi, je vous dis qui touche qui. Un pays, ça se retient avec ses voisins."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 1 : un coq qui compte jusqu'à huit (Koweït) : même nom pour la ville. Emplacement 2 : un grand arbre (Arabie) qui rit à gorge déployée (Riyad).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 1 : Koweït. Capitale : Koweït."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 2 : Arabie saoudite. Capitale : Riyad."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Koweït : au fond du golfe Persique, entre l'Irak et l'Arabie saoudite. Arabie saoudite : la plus grande partie de la péninsule Arabique."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 3 : une île-baignoire (Bahreïn) où une maman a mal au dos (Manama). Emplacement 4 : une guitare (Qatar) qui ne joue que la note do (Doha).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 3 : Bahreïn. Capitale : Manama."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 4 : Qatar. Capitale : Doha."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Bahreïn : petit archipel du golfe, relié à l'Arabie saoudite par un pont. Qatar : presqu'île du golfe Persique."
+     },
+     {
+      "combattant": "enclavalier",
+      "texte": "Bahreïn, c'est mon domaine : un tout petit pays qu'on oublie trop souvent. Pas moi !"
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 5 : un émir qui fait un dab au bout d'une tour (Abou Dabi). Emplacement 6 : une maman (Oman) qui porte un masque (Mascate).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 5 : Émirats arabes unis. Capitale : Abou Dabi."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 6 : Oman. Capitale : Mascate."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Émirats arabes unis : sept émirats sur le golfe, dont Dubaï et Abou Dabi. Oman : à l'est de la péninsule, sur la mer d'Oman."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 7 : un yéti (Yémen) qui pense « Ça n'a pas de sens ! » (Sanaa).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 7 : Yémen. Capitale : Sanaa."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Yémen : au sud-ouest de la péninsule, entre la mer Rouge et le golfe d'Aden."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Retour à la porte. On refait le tour de la salle les yeux fermés, image après image.",
+    "bulles": [
+     {
+      "combattant": "frontiero",
+      "texte": "Dans l'ordre de la visite : Koweït, Arabie saoudite, Bahreïn, Qatar, Émirats arabes unis, Oman, Yémen."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Et leurs capitales : Koweït, Riyad, Manama, Doha, Abou Dabi, Mascate, Sanaa. Toutes à leur place !"
+     }
+    ]
+   }
+  ],
+  "faits": [
+   {
+    "texte": "Koweït : capitale Koweït.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Arabie saoudite : capitale Riyad.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Bahreïn : capitale Manama.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Qatar : capitale Doha.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Émirats arabes unis : capitale Abou Dabi.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Oman : capitale Mascate.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Yémen : capitale Sanaa.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ],
+  "quiz": [
+   {
+    "enonce": "Quelle est la capitale de ce pays : Arabie saoudite ?",
+    "bonne": "Riyad",
+    "faux": [
+     "Manama",
+     "Doha",
+     "Abou Dabi"
+    ],
+    "explication": "Dans la salle, c'est l'emplacement 2 : un grand arbre (Arabie) qui rit à gorge déployée (Riyad). Ce pays se trouve la plus grande partie de la péninsule Arabique.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Quel pays a pour capitale Manama ?",
+    "bonne": "Bahreïn",
+    "faux": [
+     "Émirats arabes unis",
+     "Oman",
+     "Yémen"
+    ],
+    "explication": "Emplacement 3 de la salle : une île-baignoire (Bahreïn) où une maman a mal au dos (Manama). Pour le situer : petit archipel du golfe, relié à l'Arabie saoudite par un pont.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Lequel de ces pays fait partie de la péninsule Arabique ?",
+    "bonne": "Yémen",
+    "faux": [
+     "Turkménistan",
+     "Inde",
+     "Maldives"
+    ],
+    "explication": "Yémen occupe l'emplacement 7 de la salle (au sud-ouest de la péninsule, entre la mer Rouge et le golfe d'Aden) ; sa capitale est Sanaa.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "grand-atlas-asie-centrale",
+  "titre": "Les cinq portes de l'Asie centrale",
+  "type": "palais",
+  "objectif": "Retenir les 5 pays de l'Asie centrale, leur place et leur capitale, rangés dans une salle du Grand Atlas",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "ordre": 17,
+  "combattants": [
+   "asiadecapitator",
+   "frontiero"
+  ],
+  "deblocage": {
+   "victoires": 52
+  },
+  "cases": [
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Au Grand Atlas, l'aile asiatique s'ouvre sur la salle de l'Asie centrale. Sur la porte, une carte vivante montre 5 pays qui s'allument un à un. Chaque pays a son emplacement dans la pièce : on entre, on commence au mur ouest et on avance de voisin en voisin.",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "5 pays, 5 capitales. Chaque porte est éclairée d'une lanterne. Ne vous perdez pas dans l'ombre."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Et moi, je vous dis qui touche qui. Un pays, ça se retient avec ses voisins."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 1 : une casaque (Kazakhstan) d'astronaute (Astana). Emplacement 2 : un oiseau au long bec (Ouzbékistan) couvert de cent taches (Tachkent).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 1 : Kazakhstan. Capitale : Astana."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 2 : Ouzbékistan. Capitale : Tachkent."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Kazakhstan : immense steppe, le plus grand pays sans accès à la mer. Ouzbékistan : au sud du Kazakhstan, au bord de la mer d'Aral."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 3 : un ménestrel (Turkménistan) qui coupe un gâteau à la hache (Achgabat). Emplacement 4 : une biche (Bichkek) qui fait son numéro dans un cirque (Kirghizistan).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 3 : Turkménistan. Capitale : Achgabat."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 4 : Kirghizistan. Capitale : Bichkek."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Turkménistan : au sud-ouest de l'Ouzbékistan, sur la mer Caspienne. Kirghizistan : dans les montagnes du Tian Shan, à l'est de l'Ouzbékistan."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 5 : un tas de jeux (Tadjikistan) oubliés sous la douche (Douchanbé).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 5 : Tadjikistan. Capitale : Douchanbé."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Tadjikistan : dans les montagnes du Pamir, au sud du Kirghizistan."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Retour à la porte. On refait le tour de la salle les yeux fermés, image après image.",
+    "bulles": [
+     {
+      "combattant": "frontiero",
+      "texte": "Dans l'ordre de la visite : Kazakhstan, Ouzbékistan, Turkménistan, Kirghizistan, Tadjikistan."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Et leurs capitales : Astana, Tachkent, Achgabat, Bichkek, Douchanbé. Toutes à leur place !"
+     }
+    ]
+   }
+  ],
+  "faits": [
+   {
+    "texte": "Kazakhstan : capitale Astana.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Le Kazakhstan est le plus grand pays du monde sans accès à la mer.",
+    "source": "https://www.britannica.com/place/Kazakhstan"
+   },
+   {
+    "texte": "Ouzbékistan : capitale Tachkent.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Turkménistan : capitale Achgabat.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Kirghizistan : capitale Bichkek.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Tadjikistan : capitale Douchanbé.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ],
+  "quiz": [
+   {
+    "enonce": "Quelle est la capitale de ce pays : Tadjikistan ?",
+    "bonne": "Douchanbé",
+    "faux": [
+     "Astana",
+     "Tachkent",
+     "Achgabat"
+    ],
+    "explication": "Dans la salle, c'est l'emplacement 5 : un tas de jeux (Tadjikistan) oubliés sous la douche (Douchanbé). Ce pays se trouve dans les montagnes du Pamir, au sud du Kirghizistan.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Quel pays a pour capitale Astana ?",
+    "bonne": "Kazakhstan",
+    "faux": [
+     "Turkménistan",
+     "Kirghizistan",
+     "Tadjikistan"
+    ],
+    "explication": "Emplacement 1 de la salle : une casaque (Kazakhstan) d'astronaute (Astana). Pour le situer : immense steppe, le plus grand pays sans accès à la mer.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Lequel de ces pays fait partie de l'Asie centrale ?",
+    "bonne": "Turkménistan",
+    "faux": [
+     "Qatar",
+     "Inde",
+     "Maldives"
+    ],
+    "explication": "Turkménistan occupe l'emplacement 3 de la salle (au sud-ouest de l'Ouzbékistan, sur la mer Caspienne) ; sa capitale est Achgabat.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "grand-atlas-asie-du-sud",
+  "titre": "Les huit portes de l'Asie du Sud",
+  "type": "palais",
+  "objectif": "Retenir les 8 pays de l'Asie du Sud, leur place et leur capitale, rangés dans une salle du Grand Atlas",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "ordre": 18,
+  "combattants": [
+   "asiadecapitator",
+   "frontiero"
+  ],
+  "deblocage": {
+   "victoires": 55
+  },
+  "cases": [
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Au Grand Atlas, l'aile asiatique s'ouvre sur la salle de l'Asie du Sud. Sur la porte, une carte vivante montre 8 pays qui s'allument un à un. Chaque pays a son emplacement dans la pièce : on entre, on commence au mur ouest et on avance de voisin en voisin.",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "8 pays, 8 capitales. Chaque porte est éclairée d'une lanterne. Ne vous perdez pas dans l'ombre."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Et moi, je vous dis qui touche qui. Un pays, ça se retient avec ses voisins."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 1 : un gant (Afghanistan) qui lance une boule (Kaboul). Emplacement 2 : un paquet (Pakistan) qui débarque sur une île, isle en anglais (Islamabad).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 1 : Afghanistan. Capitale : Kaboul."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 2 : Pakistan. Capitale : Islamabad."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Afghanistan : dans les montagnes de l'Hindou Kouch, sans accès à la mer. Pakistan : au sud-est de l'Afghanistan, dans la vallée de l'Indus."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 3 : un nouveau délice au curry (New Delhi) qu'on déguste au milieu du sous-continent. Emplacement 4 : un nez pâle (Népal) réchauffé par quatre mains douces (Katmandou).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 3 : Inde. Capitale : New Delhi."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 4 : Népal. Capitale : Katmandou."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Inde : le grand sous-continent, entre la mer d'Oman et le golfe du Bengale. Népal : dans l'Himalaya, entre l'Inde et la Chine, avec l'Everest."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 5 : un bout (Bhoutan) de timbre fou (Thimphou). Emplacement 6 : un banc glacé (Bangladesh) où tout le monde dit « D'accord ! » (Dacca).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 5 : Bhoutan. Capitale : Thimphou."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 6 : Bangladesh. Capitale : Dacca."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Bhoutan : petit royaume de l'Himalaya, à l'est du Népal. Bangladesh : dans le delta du Gange, presque entouré par l'Inde."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 7 : un sourire (Sri) qui garde la côte (Kotte). Emplacement 8 : une malle de divas (Maldives) pleine de mâles (Malé).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 7 : Sri Lanka. Capitale : Sri Jayewardenepura Kotte."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 8 : Maldives. Capitale : Malé."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Sri Lanka : île au sud-est de l'Inde. Maldives : archipel de l'océan Indien, au sud-ouest de l'Inde, très peu au-dessus de la mer."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Retour à la porte. On refait le tour de la salle les yeux fermés, image après image.",
+    "bulles": [
+     {
+      "combattant": "frontiero",
+      "texte": "Dans l'ordre de la visite : Afghanistan, Pakistan, Inde, Népal, Bhoutan, Bangladesh, Sri Lanka, Maldives."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Et leurs capitales : Kaboul, Islamabad, New Delhi, Katmandou, Thimphou, Dacca, Sri Jayewardenepura Kotte, Malé. Toutes à leur place !"
+     }
+    ]
+   }
+  ],
+  "faits": [
+   {
+    "texte": "Afghanistan : capitale Kaboul.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Pakistan : capitale Islamabad.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Inde : capitale New Delhi.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Népal : capitale Katmandou.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Bhoutan : capitale Thimphou.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Bangladesh : capitale Dacca.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Sri Lanka : capitale Sri Jayewardenepura Kotte.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Sri Jayewardenepura Kotte est la capitale du Sri Lanka ; Colombo en est la plus grande ville.",
+    "source": "https://www.britannica.com/place/Sri-Lanka"
+   },
+   {
+    "texte": "Maldives : capitale Malé.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ],
+  "quiz": [
+   {
+    "enonce": "Quelle est la capitale de ce pays : Inde ?",
+    "bonne": "New Delhi",
+    "faux": [
+     "Kaboul",
+     "Islamabad",
+     "Katmandou"
+    ],
+    "explication": "Dans la salle, c'est l'emplacement 3 : un nouveau délice au curry (New Delhi) qu'on déguste au milieu du sous-continent. Ce pays se trouve le grand sous-continent, entre la mer d'Oman et le golfe du Bengale.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Quel pays a pour capitale Katmandou ?",
+    "bonne": "Népal",
+    "faux": [
+     "Bangladesh",
+     "Sri Lanka",
+     "Maldives"
+    ],
+    "explication": "Emplacement 4 de la salle : un nez pâle (Népal) réchauffé par quatre mains douces (Katmandou). Pour le situer : dans l'Himalaya, entre l'Inde et la Chine, avec l'Everest.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Lequel de ces pays fait partie de l'Asie du Sud ?",
+    "bonne": "Afghanistan",
+    "faux": [
+     "Vietnam",
+     "Philippines",
+     "Azerbaïdjan"
+    ],
+    "explication": "Afghanistan occupe l'emplacement 1 de la salle (dans les montagnes de l'Hindou Kouch, sans accès à la mer) ; sa capitale est Kaboul.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "grand-atlas-asie-de-l-est",
+  "titre": "Les cinq portes de l'Asie de l'Est",
+  "type": "palais",
+  "objectif": "Retenir les 5 pays de l'Asie de l'Est, leur place et leur capitale, rangés dans une salle du Grand Atlas",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "ordre": 19,
+  "combattants": [
+   "asiadecapitator",
+   "frontiero"
+  ],
+  "deblocage": {
+   "victoires": 58
+  },
+  "cases": [
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Au Grand Atlas, l'aile asiatique s'ouvre sur la salle de l'Asie de l'Est. Sur la porte, une carte vivante montre 5 pays qui s'allument un à un. Chaque pays a son emplacement dans la pièce : on entre, on commence au mur ouest et on avance de voisin en voisin.",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "5 pays, 5 capitales. Chaque porte est éclairée d'une lanterne. Ne vous perdez pas dans l'ombre."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Et moi, je vous dis qui touche qui. Un pays, ça se retient avec ses voisins."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 1 : une hulotte qui pilote un bateau (Oulan-Bator) sur un mont joli (Mongolie). Emplacement 2 : une chaîne (Chine) qui pique (Pékin).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 1 : Mongolie. Capitale : Oulan-Bator."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 2 : Chine. Capitale : Pékin."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Mongolie : entre la Russie et la Chine, terre de steppes, sans accès à la mer. Chine : immense pays de l'Asie de l'Est."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 3 : un corps tout raide (Corée) qui joue au ping-pong (Pyongyang), au nord. Emplacement 4 : le même corps raide, au sud, qui se sent bien seul (Séoul).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 3 : Corée du Nord. Capitale : Pyongyang."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 4 : Corée du Sud. Capitale : Séoul."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Corée du Nord : le nord de la péninsule coréenne. Corée du Sud : le sud de la péninsule coréenne."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 5 : un jambon (Japon) coiffé d'une toque (Tokyo).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 5 : Japon. Capitale : Tokyo."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Japon : archipel à l'est de la Corée."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Retour à la porte. On refait le tour de la salle les yeux fermés, image après image.",
+    "bulles": [
+     {
+      "combattant": "frontiero",
+      "texte": "Dans l'ordre de la visite : Mongolie, Chine, Corée du Nord, Corée du Sud, Japon."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Et leurs capitales : Oulan-Bator, Pékin, Pyongyang, Séoul, Tokyo. Toutes à leur place !"
+     }
+    ]
+   }
+  ],
+  "faits": [
+   {
+    "texte": "Mongolie : capitale Oulan-Bator.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Chine : capitale Pékin.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Corée du Nord : capitale Pyongyang.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Corée du Sud : capitale Séoul.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Japon : capitale Tokyo.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ],
+  "quiz": [
+   {
+    "enonce": "Quelle est la capitale de ce pays : Mongolie ?",
+    "bonne": "Oulan-Bator",
+    "faux": [
+     "Pékin",
+     "Pyongyang",
+     "Séoul"
+    ],
+    "explication": "Dans la salle, c'est l'emplacement 1 : une hulotte qui pilote un bateau (Oulan-Bator) sur un mont joli (Mongolie). Ce pays se trouve entre la Russie et la Chine, terre de steppes, sans accès à la mer.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Quel pays a pour capitale Pékin ?",
+    "bonne": "Chine",
+    "faux": [
+     "Corée du Nord",
+     "Corée du Sud",
+     "Japon"
+    ],
+    "explication": "Emplacement 2 de la salle : une chaîne (Chine) qui pique (Pékin). Pour le situer : immense pays de l'Asie de l'Est.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Lequel de ces pays fait partie de l'Asie de l'Est ?",
+    "bonne": "Corée du Nord",
+    "faux": [
+     "Bhoutan",
+     "Thaïlande",
+     "Singapour"
+    ],
+    "explication": "Corée du Nord occupe l'emplacement 3 de la salle (le nord de la péninsule coréenne) ; sa capitale est Pyongyang.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "grand-atlas-asie-du-sud-est",
+  "titre": "Les onze portes de l'Asie du Sud-Est",
+  "type": "palais",
+  "objectif": "Retenir les 11 pays de l'Asie du Sud-Est, leur place et leur capitale, rangés dans une salle du Grand Atlas",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "ordre": 20,
+  "combattants": [
+   "asiadecapitator",
+   "frontiero",
+   "enclavalier"
+  ],
+  "deblocage": {
+   "victoires": 61
+  },
+  "cases": [
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Au Grand Atlas, l'aile asiatique s'ouvre sur la salle de l'Asie du Sud-Est. Sur la porte, une carte vivante montre 11 pays qui s'allument un à un. Chaque pays a son emplacement dans la pièce : on entre, on commence au mur ouest et on avance de voisin en voisin.",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "11 pays, 11 capitales. Chaque porte est éclairée d'une lanterne. Ne vous perdez pas dans l'ombre."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Et moi, je vous dis qui touche qui. Un pays, ça se retient avec ses voisins."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 1 : un nid de pie (Naypyidaw) qu'on manie avec soin (Birmanie). Emplacement 2 : une lande taillée (Thaïlande) où un banc de coqs (Bangkok) chante.",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 1 : Birmanie. Capitale : Naypyidaw."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 2 : Thaïlande. Capitale : Bangkok."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Birmanie : à l'ouest de la Thaïlande, sur le golfe du Bengale. Thaïlande : au centre de la péninsule indochinoise."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 3 : un lasso (Laos) qui attrape un ami : « Viens, tiens ! » (Vientiane). Emplacement 4 : une came qui bouge (Cambodge) dans un pain (Phnom Penh).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 3 : Laos. Capitale : Vientiane."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 4 : Cambodge. Capitale : Phnom Penh."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Laos : le long du Mékong, sans accès à la mer. Cambodge : au sud du Laos, avec les temples d'Angkor."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 5 : un vieux nain (Vietnam) qui trouve une noix : « Ah, noix ! » (Hanoï). Emplacement 6 : un koala (Kuala) mal à l'aise (Malaisie) dans une lumière pure (Lumpur).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 5 : Vietnam. Capitale : Hanoï."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 6 : Malaisie. Capitale : Kuala Lumpur."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Vietnam : longue bande en forme de S le long de la mer de Chine. Malaisie : une péninsule et le nord de l'île de Bornéo."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 7 : un singe prêt à tout pour (Singapour) une banane : même nom pour la ville. Emplacement 8 : un indice caché (Indonésie) dans la carte que tient Jacques (Jakarta).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 7 : Singapour. Capitale : Singapour."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 8 : Indonésie. Capitale : Jakarta."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Singapour : cité-État à la pointe de la péninsule malaise. Indonésie : le plus grand archipel du monde, de Sumatra à la Nouvelle-Guinée."
+     },
+     {
+      "combattant": "enclavalier",
+      "texte": "Singapour, c'est mon domaine : un tout petit pays qu'on oublie trop souvent. Pas moi !"
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 9 : un nez tout brun (Brunei) serré dans un bandeau (Bandar Seri) fleuri de bégonias (Begawan). Emplacement 10 : des fils et des épingles (Philippines) accrochés à une manivelle (Manille).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 9 : Brunei. Capitale : Bandar Seri Begawan."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 10 : Philippines. Capitale : Manille."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Brunei : petit sultanat sur l'île de Bornéo, enclavé dans la Malaisie. Philippines : archipel de milliers d'îles, à l'est de la mer de Chine."
+     },
+     {
+      "combattant": "enclavalier",
+      "texte": "Brunei, c'est mon domaine : un tout petit pays qu'on oublie trop souvent. Pas moi !"
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Diagonale nord-ouest de la salle. Emplacement 11 : un timon de charrette tourné vers l'est (Timor oriental) posé sur un lit (Dili).",
+    "bulles": [
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Emplacement 11 : Timor oriental. Capitale : Dili."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Timor oriental : moitié est de l'île de Timor, au nord de l'Australie."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Retour à la porte. On refait le tour de la salle les yeux fermés, image après image.",
+    "bulles": [
+     {
+      "combattant": "frontiero",
+      "texte": "Dans l'ordre de la visite : Birmanie, Thaïlande, Laos, Cambodge, Vietnam, Malaisie, Singapour, Indonésie, Brunei, Philippines, Timor oriental."
+     },
+     {
+      "combattant": "asiadecapitator",
+      "texte": "Et leurs capitales : Naypyidaw, Bangkok, Vientiane, Phnom Penh, Hanoï, Kuala Lumpur, Singapour, Jakarta, Bandar Seri Begawan, Manille, Dili. Toutes à leur place !"
+     }
+    ]
+   }
+  ],
+  "faits": [
+   {
+    "texte": "Birmanie : capitale Naypyidaw.",
+    "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/birmanie/presentation-de-la-birmanie"
+   },
+   {
+    "texte": "Naypyidaw (Nay Pyi Taw) a remplacé Rangoun comme capitale de la Birmanie.",
+    "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/birmanie/presentation-de-la-birmanie"
+   },
+   {
+    "texte": "Thaïlande : capitale Bangkok.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Laos : capitale Vientiane.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Cambodge : capitale Phnom Penh.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Vietnam : capitale Hanoï.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Malaisie : capitale Kuala Lumpur.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Singapour : capitale Singapour.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Indonésie : capitale Jakarta.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Brunei : capitale Bandar Seri Begawan.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Philippines : capitale Manille.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Timor oriental : capitale Dili.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ],
+  "quiz": [
+   {
+    "enonce": "Quelle est la capitale de ce pays : Philippines ?",
+    "bonne": "Manille",
+    "faux": [
+     "Naypyidaw",
+     "Bangkok",
+     "Vientiane"
+    ],
+    "explication": "Dans la salle, c'est l'emplacement 10 : des fils et des épingles (Philippines) accrochés à une manivelle (Manille). Ce pays se trouve archipel de milliers d'îles, à l'est de la mer de Chine.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Quel pays a pour capitale Dili ?",
+    "bonne": "Timor oriental",
+    "faux": [
+     "Indonésie",
+     "Brunei",
+     "Philippines"
+    ],
+    "explication": "Emplacement 11 de la salle : un timon de charrette tourné vers l'est (Timor oriental) posé sur un lit (Dili). Pour le situer : moitié est de l'île de Timor, au nord de l'Australie.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Lequel de ces pays fait partie de l'Asie du Sud-Est ?",
+    "bonne": "Malaisie",
+    "faux": [
+     "Bahreïn",
+     "Kazakhstan",
+     "Afghanistan"
+    ],
+    "explication": "Malaisie occupe l'emplacement 6 de la salle (une péninsule et le nord de l'île de Bornéo) ; sa capitale est Kuala Lumpur.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "grand-atlas-amerique-du-nord-et-centrale",
+  "titre": "Les dix portes de l'Amérique du Nord et centrale",
+  "type": "palais",
+  "objectif": "Retenir les 10 pays de l'Amérique du Nord et centrale, leur place et leur capitale, rangés dans une salle du Grand Atlas",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "ordre": 21,
+  "combattants": [
+   "bogotador",
+   "frontiero"
+  ],
+  "deblocage": {
+   "victoires": 64
+  },
+  "cases": [
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Au Grand Atlas, l'aile des Amériques s'ouvre sur la salle de l'Amérique du Nord et centrale. Sur la porte, une carte vivante montre 10 pays qui s'allument un à un. Chaque pays a son emplacement dans la pièce : on entre, on commence au mur ouest et on avance de voisin en voisin.",
+    "bulles": [
+     {
+      "combattant": "bogotador",
+      "texte": "10 pays, 10 capitales. ¡Olé ! Chaque capitale brille sur ma muleta. Regardez bien."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Et moi, je vous dis qui touche qui. Un pays, ça se retient avec ses voisins."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 1 : un canard (Canada) qui monte dans une auto en criant « Auto, wa ! » (Ottawa). Emplacement 2 : un lave-linge, washing machine, qui fait tourner des étoiles et des bandes (Washington).",
+    "bulles": [
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 1 : Canada. Capitale : Ottawa."
+     },
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 2 : États-Unis. Capitale : Washington."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Canada : le nord de l'Amérique, deuxième plus grand pays du monde. États-Unis : de l'Atlantique au Pacifique, au sud du Canada."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 3 : un sombrero géant : Mexico est le nom espagnol du pays et de sa capitale. Emplacement 4 : un gars tout mal à l'aise (Guatemala) : même nom pour la capitale.",
+    "bulles": [
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 3 : Mexique. Capitale : Mexico."
+     },
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 4 : Guatemala. Capitale : Guatemala."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Mexique : au sud des États-Unis. Guatemala : au sud-est du Mexique."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 5 : une belle (Belize) qui fait « pan ! » avec un beau mot (Belmopan). Emplacement 6 : un sauveur (Salvador) devenu saint (San Salvador).",
+    "bulles": [
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 5 : Belize. Capitale : Belmopan."
+     },
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 6 : Salvador. Capitale : San Salvador."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Belize : sur la mer des Caraïbes, à l'est du Guatemala. Salvador : le plus petit pays d'Amérique centrale, sur le Pacifique."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 7 : un cheval aux ondulations dures (Honduras) qui galope (Tegucigalpa). Emplacement 8 : un nid (Nicaragua) rempli d'eau, agua, de manne (Managua).",
+    "bulles": [
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 7 : Honduras. Capitale : Tegucigalpa."
+     },
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 8 : Nicaragua. Capitale : Managua."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Honduras : au nord du Nicaragua, sur la mer des Caraïbes. Nicaragua : le plus grand pays d'Amérique centrale, avec ses grands lacs."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 9 : une côte riche (Costa Rica) où se repose saint José (San José). Emplacement 10 : un chapeau panama posé sur le canal : même nom pour la ville.",
+    "bulles": [
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 9 : Costa Rica. Capitale : San José."
+     },
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 10 : Panama. Capitale : Panama."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Costa Rica : entre le Nicaragua et le Panama. Panama : l'isthme et son canal entre deux océans."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Retour à la porte. On refait le tour de la salle les yeux fermés, image après image.",
+    "bulles": [
+     {
+      "combattant": "frontiero",
+      "texte": "Dans l'ordre de la visite : Canada, États-Unis, Mexique, Guatemala, Belize, Salvador, Honduras, Nicaragua, Costa Rica, Panama."
+     },
+     {
+      "combattant": "bogotador",
+      "texte": "Et leurs capitales : Ottawa, Washington, Mexico, Guatemala, Belmopan, San Salvador, Tegucigalpa, Managua, San José, Panama. Toutes à leur place !"
+     }
+    ]
+   }
+  ],
+  "faits": [
+   {
+    "texte": "Canada : capitale Ottawa.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "États-Unis : capitale Washington.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Mexique : capitale Mexico.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Guatemala : capitale Guatemala.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Belize : capitale Belmopan.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Salvador : capitale San Salvador.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Honduras : capitale Tegucigalpa.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Nicaragua : capitale Managua.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Costa Rica : capitale San José.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Panama : capitale Panama.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ],
+  "quiz": [
+   {
+    "enonce": "Quelle est la capitale de ce pays : Belize ?",
+    "bonne": "Belmopan",
+    "faux": [
+     "Ottawa",
+     "Washington",
+     "Mexico"
+    ],
+    "explication": "Dans la salle, c'est l'emplacement 5 : une belle (Belize) qui fait « pan ! » avec un beau mot (Belmopan). Ce pays se trouve sur la mer des Caraïbes, à l'est du Guatemala.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Quel pays a pour capitale San Salvador ?",
+    "bonne": "Salvador",
+    "faux": [
+     "Honduras",
+     "Nicaragua",
+     "Costa Rica"
+    ],
+    "explication": "Emplacement 6 de la salle : un sauveur (Salvador) devenu saint (San Salvador). Pour le situer : le plus petit pays d'Amérique centrale, sur le Pacifique.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Lequel de ces pays fait partie de l'Amérique du Nord et centrale ?",
+    "bonne": "Nicaragua",
+    "faux": [
+     "Venezuela",
+     "Guyana",
+     "Suriname"
+    ],
+    "explication": "Nicaragua occupe l'emplacement 8 de la salle (le plus grand pays d'Amérique centrale, avec ses grands lacs) ; sa capitale est Managua.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "grand-atlas-caraibes",
+  "titre": "Les treize portes des Caraïbes",
+  "type": "palais",
+  "objectif": "Retenir les 13 pays des Caraïbes, leur place et leur capitale, rangés dans une salle du Grand Atlas",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "ordre": 22,
+  "combattants": [
+   "bogotador",
+   "frontiero"
+  ],
+  "deblocage": {
+   "victoires": 67
+  },
+  "cases": [
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Au Grand Atlas, l'aile des Amériques s'ouvre sur la salle des Caraïbes. Sur la porte, une carte vivante montre 13 pays qui s'allument un à un. Chaque pays a son emplacement dans la pièce : on entre, on commence au mur ouest et on avance de voisin en voisin.",
+    "bulles": [
+     {
+      "combattant": "bogotador",
+      "texte": "13 pays, 13 capitales. ¡Olé ! Chaque capitale brille sur ma muleta. Regardez bien."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Et moi, je vous dis qui touche qui. Un pays, ça se retient avec ses voisins."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 1 : des bas accrochés à des mâts (Bahamas) au-dessus d'une nasse et d'un seau (Nassau). Emplacement 2 : un cube (Cuba) qui lance une vanne (La Havane).",
+    "bulles": [
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 1 : Bahamas. Capitale : Nassau."
+     },
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 2 : Cuba. Capitale : La Havane."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Bahamas : archipel au sud-est de la Floride. Cuba : la plus grande île des Caraïbes, au sud des Bahamas."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 3 : un roi d'une tonne, king-ton (Kingston), qui crie « J'ai mon hic ! » (Jamaïque). Emplacement 4 : un « Aïe ! » (Haïti) poussé par un prince qu'on porte (Port-au-Prince).",
+    "bulles": [
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 3 : Jamaïque. Capitale : Kingston."
+     },
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 4 : Haïti. Capitale : Port-au-Prince."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Jamaïque : île au sud de Cuba. Haïti : l'ouest de l'île d'Hispaniola, à l'est de Cuba."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 5 : un domino (dominicaine) tenu par un saint (Saint-Domingue). Emplacement 6 : un saint qui porte un enfant sur ses épaules (Saint-Christophe) et marche sur une terre basse (Basseterre).",
+    "bulles": [
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 5 : République dominicaine. Capitale : Saint-Domingue."
+     },
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 6 : Saint-Christophe-et-Niévès. Capitale : Basseterre."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "République dominicaine : l'est de l'île d'Hispaniola. Saint-Christophe-et-Niévès : deux petites îles au nord des Petites Antilles."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 7 : une antiquité (Antigua) barbue (Barbuda) qui s'appelle saint Jean (Saint John's). Emplacement 8 : un domino unique (Dominique) caché dans les roseaux (Roseau).",
+    "bulles": [
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 7 : Antigua-et-Barbuda. Capitale : Saint John's."
+     },
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 8 : Dominique. Capitale : Roseau."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Antigua-et-Barbuda : deux îles au nord-est des Petites Antilles. Dominique : île des Petites Antilles, entre la Guadeloupe et la Martinique."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 9 : une sainte (Sainte-Lucie) qui casse un œuf en riant (Castries). Emplacement 10 : un saint qui sert vingt sirops de grenadine au roi de la ville, la king town (Kingstown).",
+    "bulles": [
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 9 : Sainte-Lucie. Capitale : Castries."
+     },
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 10 : Saint-Vincent-et-les-Grenadines. Capitale : Kingstown."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Sainte-Lucie : île au sud de la Martinique. Saint-Vincent-et-les-Grenadines : une île et un chapelet d'îlots au sud de Sainte-Lucie."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Diagonale nord-ouest de la salle. Emplacement 11 : une barbe (Barbade) qui sert de pont, bridge, à une ville (Bridgetown). Emplacement 12 : une grenade (le fruit) tenue par saint Georges (Saint-Georges).",
+    "bulles": [
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 11 : Barbade. Capitale : Bridgetown."
+     },
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 12 : Grenade. Capitale : Saint-Georges."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Barbade : île la plus à l'est des Petites Antilles. Grenade : île au sud de Saint-Vincent-et-les-Grenadines."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Diagonale nord-ouest de la salle. Emplacement 13 : trois toboggans (Trinité-et-Tobago) qui glissent jusqu'au port d'Espagne (Port-d'Espagne).",
+    "bulles": [
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 13 : Trinité-et-Tobago. Capitale : Port-d'Espagne."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Trinité-et-Tobago : deux îles au large du Venezuela."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Retour à la porte. On refait le tour de la salle les yeux fermés, image après image.",
+    "bulles": [
+     {
+      "combattant": "frontiero",
+      "texte": "Dans l'ordre de la visite : Bahamas, Cuba, Jamaïque, Haïti, République dominicaine, Saint-Christophe-et-Niévès, Antigua-et-Barbuda, Dominique, Sainte-Lucie, Saint-Vincent-et-les-Grenadines, Barbade, Grenade, Trinité-et-Tobago."
+     },
+     {
+      "combattant": "bogotador",
+      "texte": "Et leurs capitales : Nassau, La Havane, Kingston, Port-au-Prince, Saint-Domingue, Basseterre, Saint John's, Roseau, Castries, Kingstown, Bridgetown, Saint-Georges, Port-d'Espagne. Toutes à leur place !"
+     }
+    ]
+   }
+  ],
+  "faits": [
+   {
+    "texte": "Bahamas : capitale Nassau.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Cuba : capitale La Havane.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Jamaïque : capitale Kingston.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Haïti : capitale Port-au-Prince.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "République dominicaine : capitale Saint-Domingue.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Saint-Christophe-et-Niévès : capitale Basseterre.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Antigua-et-Barbuda : capitale Saint John's.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Dominique : capitale Roseau.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Sainte-Lucie : capitale Castries.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Saint-Vincent-et-les-Grenadines : capitale Kingstown.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Barbade : capitale Bridgetown.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Grenade : capitale Saint-Georges.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Trinité-et-Tobago : capitale Port-d'Espagne.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ],
+  "quiz": [
+   {
+    "enonce": "Quelle est la capitale de ce pays : Jamaïque ?",
+    "bonne": "Kingston",
+    "faux": [
+     "Nassau",
+     "La Havane",
+     "Port-au-Prince"
+    ],
+    "explication": "Dans la salle, c'est l'emplacement 3 : un roi d'une tonne, king-ton (Kingston), qui crie « J'ai mon hic ! » (Jamaïque). Ce pays se trouve île au sud de Cuba.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Quel pays a pour capitale Port-au-Prince ?",
+    "bonne": "Haïti",
+    "faux": [
+     "Barbade",
+     "Grenade",
+     "Trinité-et-Tobago"
+    ],
+    "explication": "Emplacement 4 de la salle : un « Aïe ! » (Haïti) poussé par un prince qu'on porte (Port-au-Prince). Pour le situer : l'ouest de l'île d'Hispaniola, à l'est de Cuba.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Lequel de ces pays fait partie des Caraïbes ?",
+    "bonne": "Cuba",
+    "faux": [
+     "Canada",
+     "États-Unis",
+     "Salvador"
+    ],
+    "explication": "Cuba occupe l'emplacement 2 de la salle (la plus grande île des Caraïbes, au sud des Bahamas) ; sa capitale est La Havane.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "grand-atlas-amerique-du-sud",
+  "titre": "Les douze portes de l'Amérique du Sud",
+  "type": "palais",
+  "objectif": "Retenir les 12 pays de l'Amérique du Sud, leur place et leur capitale, rangés dans une salle du Grand Atlas",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "ordre": 23,
+  "combattants": [
+   "bogotador",
+   "frontiero"
+  ],
+  "deblocage": {
+   "victoires": 70
+  },
+  "cases": [
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Au Grand Atlas, l'aile des Amériques s'ouvre sur la salle de l'Amérique du Sud. Sur la porte, une carte vivante montre 12 pays qui s'allument un à un. Chaque pays a son emplacement dans la pièce : on entre, on commence au mur ouest et on avance de voisin en voisin.",
+    "bulles": [
+     {
+      "combattant": "bogotador",
+      "texte": "12 pays, 12 capitales. ¡Olé ! Chaque capitale brille sur ma muleta. Regardez bien."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Et moi, je vous dis qui touche qui. Un pays, ça se retient avec ses voisins."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 1 : une colombe (Colombie) chaussée de bottes (Bogota). Emplacement 2 : une carapace (Caracas) qui crie « Venez, là ! » (Venezuela).",
+    "bulles": [
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 1 : Colombie. Capitale : Bogota."
+     },
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 2 : Venezuela. Capitale : Caracas."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Colombie : au nord-ouest, sur la mer des Caraïbes et le Pacifique. Venezuela : à l'est de la Colombie, sur la mer des Caraïbes."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 3 : une branche de gui (Guyana) offerte à la ville de George (Georgetown). Emplacement 4 : un âne souriant (Suriname) sous un parapluie, avec son mari beau (Paramaribo).",
+    "bulles": [
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 3 : Guyana. Capitale : Georgetown."
+     },
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 4 : Suriname. Capitale : Paramaribo."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Guyana : à l'est du Venezuela, sur l'Atlantique. Suriname : entre le Guyana et la Guyane française."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 5 : une braise (Brésil) qui brasille dans la nuit (Brasilia). Emplacement 6 : un hurluberlu gai (Uruguay) qui monte une vidéo (Montevideo).",
+    "bulles": [
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 5 : Brésil. Capitale : Brasilia."
+     },
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 6 : Uruguay. Capitale : Montevideo."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Brésil : le plus grand pays d'Amérique du Sud, avec l'Amazonie. Uruguay : au sud du Brésil, sur l'Atlantique."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 7 : de l'argenterie (Argentine) qui sèche au bon air (Buenos Aires). Emplacement 8 : un piment chili (Chili) chaussé de santiags (Santiago).",
+    "bulles": [
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 7 : Argentine. Capitale : Buenos Aires."
+     },
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 8 : Chili. Capitale : Santiago."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Argentine : au sud de l'Uruguay, jusqu'à la Terre de Feu. Chili : longue bande entre les Andes et le Pacifique."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 9 : un parapluie gai (Paraguay) qui s'élève vers le ciel (Assomption). Emplacement 10 : un bol (Bolivie) rempli de sucre (Sucre).",
+    "bulles": [
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 9 : Paraguay. Capitale : Assomption."
+     },
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 10 : Bolivie. Capitale : Sucre."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Paraguay : au nord de l'Argentine, sans accès à la mer. Bolivie : dans les Andes, au nord du Paraguay, sans accès à la mer."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Diagonale nord-ouest de la salle. Emplacement 11 : un père roux (Pérou) qui se lime les ongles (Lima). Emplacement 12 : la ligne de l'équateur (Équateur) sur laquelle on joue à quitte ou double (Quito).",
+    "bulles": [
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 11 : Pérou. Capitale : Lima."
+     },
+     {
+      "combattant": "bogotador",
+      "texte": "Emplacement 12 : Équateur. Capitale : Quito."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Pérou : sur le Pacifique, au nord-ouest de la Bolivie, avec le Machu Picchu. Équateur : sur le Pacifique, traversé par la ligne de l'équateur."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Retour à la porte. On refait le tour de la salle les yeux fermés, image après image.",
+    "bulles": [
+     {
+      "combattant": "frontiero",
+      "texte": "Dans l'ordre de la visite : Colombie, Venezuela, Guyana, Suriname, Brésil, Uruguay, Argentine, Chili, Paraguay, Bolivie, Pérou, Équateur."
+     },
+     {
+      "combattant": "bogotador",
+      "texte": "Et leurs capitales : Bogota, Caracas, Georgetown, Paramaribo, Brasilia, Montevideo, Buenos Aires, Santiago, Assomption, Sucre, Lima, Quito. Toutes à leur place !"
+     }
+    ]
+   }
+  ],
+  "faits": [
+   {
+    "texte": "Colombie : capitale Bogota.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Venezuela : capitale Caracas.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Guyana : capitale Georgetown.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Suriname : capitale Paramaribo.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Brésil : capitale Brasilia.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Uruguay : capitale Montevideo.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Argentine : capitale Buenos Aires.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Chili : capitale Santiago.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Paraguay : capitale Assomption.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Bolivie : capitale Sucre.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Sucre est la capitale constitutionnelle de la Bolivie ; le gouvernement siège à La Paz.",
+    "source": "https://www.britannica.com/place/Bolivia"
+   },
+   {
+    "texte": "Pérou : capitale Lima.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Équateur : capitale Quito.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ],
+  "quiz": [
+   {
+    "enonce": "Quelle est la capitale de ce pays : Bolivie ?",
+    "bonne": "Sucre",
+    "faux": [
+     "Bogota",
+     "Caracas",
+     "Georgetown"
+    ],
+    "explication": "Dans la salle, c'est l'emplacement 10 : un bol (Bolivie) rempli de sucre (Sucre). Ce pays se trouve dans les Andes, au nord du Paraguay, sans accès à la mer.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Quel pays a pour capitale Lima ?",
+    "bonne": "Pérou",
+    "faux": [
+     "Paraguay",
+     "Bolivie",
+     "Équateur"
+    ],
+    "explication": "Emplacement 11 de la salle : un père roux (Pérou) qui se lime les ongles (Lima). Pour le situer : sur le Pacifique, au nord-ouest de la Bolivie, avec le Machu Picchu.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Lequel de ces pays fait partie de l'Amérique du Sud ?",
+    "bonne": "Venezuela",
+    "faux": [
+     "Nicaragua",
+     "Haïti",
+     "Sainte-Lucie"
+    ],
+    "explication": "Venezuela occupe l'emplacement 2 de la salle (à l'est de la Colombie, sur la mer des Caraïbes) ; sa capitale est Caracas.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "grand-atlas-oceanie",
+  "titre": "Les quatorze portes de l'Océanie",
+  "type": "palais",
+  "objectif": "Retenir les 14 pays de l'Océanie, leur place et leur capitale, rangés dans une salle du Grand Atlas",
+  "pays": "mappemondie",
+  "lieu": "Le Grand Atlas",
+  "ordre": 24,
+  "combattants": [
+   "hakapitale",
+   "frontiero",
+   "enclavalier"
+  ],
+  "deblocage": {
+   "victoires": 73
+  },
+  "cases": [
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Au Grand Atlas, l'aile océanienne s'ouvre sur la salle de l'Océanie. Sur la porte, une carte vivante montre 14 pays qui s'allument un à un. Chaque pays a son emplacement dans la pièce : on entre, on commence au mur ouest et on avance de voisin en voisin.",
+    "bulles": [
+     {
+      "combattant": "hakapitale",
+      "texte": "14 pays, 14 capitales. Avant d'entrer, un haka ! Puis on traverse l'océan, île après île."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Et moi, je vous dis qui touche qui. Un pays, ça se retient avec ses voisins."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 1 : un kangourou qui saute avec une canne (Canberra) sous le soleil austral (Australie). Emplacement 2 : un papa (Papouasie) qui porte un mors de cheval (Port Moresby).",
+    "bulles": [
+     {
+      "combattant": "hakapitale",
+      "texte": "Emplacement 1 : Australie. Capitale : Canberra."
+     },
+     {
+      "combattant": "hakapitale",
+      "texte": "Emplacement 2 : Papouasie-Nouvelle-Guinée. Capitale : Port Moresby."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Australie : un pays-continent entre l'océan Indien et le Pacifique. Papouasie-Nouvelle-Guinée : l'est de la Nouvelle-Guinée, au nord de l'Australie."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 3 : un saumon (Salomon) qui hennit en riant (Honiara). Emplacement 4 : un van (Vanuatu) qui porte une villa (Port-Vila).",
+    "bulles": [
+     {
+      "combattant": "hakapitale",
+      "texte": "Emplacement 3 : Salomon. Capitale : Honiara."
+     },
+     {
+      "combattant": "hakapitale",
+      "texte": "Emplacement 4 : Vanuatu. Capitale : Port-Vila."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Salomon : archipel à l'est de la Papouasie-Nouvelle-Guinée. Vanuatu : archipel au sud-est des Salomon."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 5 : un fil (Fidji) qui demande « Ça va ? » (Suva). Emplacement 6 : une nouvelle zélée (Nouvelle-Zélande) en bottes de pluie, des wellingtons (Wellington).",
+    "bulles": [
+     {
+      "combattant": "hakapitale",
+      "texte": "Emplacement 5 : Fidji. Capitale : Suva."
+     },
+     {
+      "combattant": "hakapitale",
+      "texte": "Emplacement 6 : Nouvelle-Zélande. Capitale : Wellington."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Fidji : archipel à l'est du Vanuatu. Nouvelle-Zélande : deux grandes îles au sud-est de l'Australie."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 7 : un tango (Tonga) dansé nuque contre nuque (Nuku'alofa). Emplacement 8 : « Ça m'va ! » (Samoa), dit un apiculteur (Apia).",
+    "bulles": [
+     {
+      "combattant": "hakapitale",
+      "texte": "Emplacement 7 : Tonga. Capitale : Nuku'alofa."
+     },
+     {
+      "combattant": "hakapitale",
+      "texte": "Emplacement 8 : Samoa. Capitale : Apia."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Tonga : archipel à l'est des Fidji. Samoa : archipel au nord-est des Tonga."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Mur ouest de la salle. Emplacement 9 : « Tu vas lu ? » (Tuvalu) – « Vas-y à cou ! » (Vaiaku). Emplacement 10 : un kiwi qui bâtit (Kiribati) une baie riquiqui (Bairiki).",
+    "bulles": [
+     {
+      "combattant": "hakapitale",
+      "texte": "Emplacement 9 : Tuvalu. Capitale : Vaiaku."
+     },
+     {
+      "combattant": "hakapitale",
+      "texte": "Emplacement 10 : Kiribati. Capitale : Bairiki."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Tuvalu : minuscules atolls au nord des Fidji. Kiribati : atolls de part et d'autre de l'équateur, au centre du Pacifique."
+     },
+     {
+      "combattant": "enclavalier",
+      "texte": "Tuvalu, c'est mon domaine : un tout petit pays qu'on oublie trop souvent. Pas moi !"
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Diagonale nord-ouest de la salle. Emplacement 11 : un nain roux (Nauru) qui cherche partout et dit « Y a rien ! » (Yaren). Emplacement 12 : un maréchal (Marshall) au garde-à-vous sur un atoll en forme d'anneau.",
+    "bulles": [
+     {
+      "combattant": "hakapitale",
+      "texte": "Emplacement 11 : Nauru. Capitale : Yaren."
+     },
+     {
+      "combattant": "hakapitale",
+      "texte": "Emplacement 12 : Marshall. Capitale : Delap-Uliga-Darrit."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Nauru : minuscule île à l'ouest de Kiribati. Marshall : atolls au nord de Kiribati."
+     },
+     {
+      "combattant": "enclavalier",
+      "texte": "Nauru, c'est mon domaine : un tout petit pays qu'on oublie trop souvent. Pas moi !"
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Diagonale nord-ouest de la salle. Emplacement 13 : un micro (Micronésie) qui pâlit et crie (Palikir). Emplacement 14 : une pelle à os (Palaos) qui mêle les coqs (Melekeok).",
+    "bulles": [
+     {
+      "combattant": "hakapitale",
+      "texte": "Emplacement 13 : Micronésie. Capitale : Palikir."
+     },
+     {
+      "combattant": "hakapitale",
+      "texte": "Emplacement 14 : Palaos. Capitale : Melekeok."
+     },
+     {
+      "combattant": "frontiero",
+      "texte": "Micronésie : des centaines de petites îles à l'ouest des Marshall. Palaos : archipel à l'ouest de la Micronésie."
+     }
+    ]
+   },
+   {
+    "lieu": "Le Grand Atlas",
+    "narration": "Retour à la porte. On refait le tour de la salle les yeux fermés, image après image.",
+    "bulles": [
+     {
+      "combattant": "frontiero",
+      "texte": "Dans l'ordre de la visite : Australie, Papouasie-Nouvelle-Guinée, Salomon, Vanuatu, Fidji, Nouvelle-Zélande, Tonga, Samoa, Tuvalu, Kiribati, Nauru, Marshall, Micronésie, Palaos."
+     },
+     {
+      "combattant": "hakapitale",
+      "texte": "Et leurs capitales : Canberra, Port Moresby, Honiara, Port-Vila, Suva, Wellington, Nuku'alofa, Apia, Vaiaku, Bairiki, Yaren, Delap-Uliga-Darrit, Palikir, Melekeok. Toutes à leur place !"
+     }
+    ]
+   }
+  ],
+  "faits": [
+   {
+    "texte": "Australie : capitale Canberra.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Papouasie-Nouvelle-Guinée : capitale Port Moresby.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Salomon : capitale Honiara.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Vanuatu : capitale Port-Vila.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Fidji : capitale Suva.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Nouvelle-Zélande : capitale Wellington.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Tonga : capitale Nuku'alofa.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Samoa : capitale Apia.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Tuvalu : capitale Vaiaku.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Vaiaku est le chef-lieu de Tuvalu, sur l'atoll de Funafuti.",
+    "source": "https://www.britannica.com/place/Tuvalu"
+   },
+   {
+    "texte": "Kiribati : capitale Bairiki.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Bairiki, sur l'atoll de Tarawa, est la capitale de Kiribati.",
+    "source": "https://www.britannica.com/place/Kiribati"
+   },
+   {
+    "texte": "Nauru : capitale Yaren.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Nauru n'a pas de capitale officielle ; le gouvernement siège dans le district de Yaren.",
+    "source": "https://www.britannica.com/place/Nauru"
+   },
+   {
+    "texte": "Marshall : capitale Delap-Uliga-Darrit.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "La capitale des îles Marshall, Delap-Uliga-Darrit, se trouve sur l'atoll de Majuro.",
+    "source": "https://www.britannica.com/place/Marshall-Islands"
+   },
+   {
+    "texte": "Micronésie : capitale Palikir.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "texte": "Palaos : capitale Melekeok.",
+    "source": "https://www.culture.gouv.fr/en/mc/content/download/396373/pdf_file/Toponymie_A5_2026_SP-03-11-26.pdf?version=5"
+   }
+  ],
+  "quiz": [
+   {
+    "enonce": "Quelle est la capitale de ce pays : Fidji ?",
+    "bonne": "Suva",
+    "faux": [
+     "Canberra",
+     "Port Moresby",
+     "Honiara"
+    ],
+    "explication": "Dans la salle, c'est l'emplacement 5 : un fil (Fidji) qui demande « Ça va ? » (Suva). Ce pays se trouve archipel à l'est du Vanuatu.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Quel pays a pour capitale Wellington ?",
+    "bonne": "Nouvelle-Zélande",
+    "faux": [
+     "Marshall",
+     "Micronésie",
+     "Palaos"
+    ],
+    "explication": "Emplacement 6 de la salle : une nouvelle zélée (Nouvelle-Zélande) en bottes de pluie, des wellingtons (Wellington). Pour le situer : deux grandes îles au sud-est de l'Australie.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   },
+   {
+    "enonce": "Lequel de ces pays fait partie de l'Océanie ?",
+    "bonne": "Fidji",
+    "faux": [
+     "Maroc",
+     "Algérie",
+     "Tunisie"
+    ],
+    "explication": "Fidji occupe l'emplacement 5 de la salle (archipel à l'est du Vanuatu) ; sa capitale est Suva.",
+    "source": "https://www.diplomatie.gouv.fr/IMG/pdf/denomination_pays_habitants_2019_cle0e391e.pdf"
+   }
+  ]
  }
 ]
