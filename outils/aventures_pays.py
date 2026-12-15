@@ -363,7 +363,7 @@ REGIONS = [
         ("Laos", "Vientiane", "le long du Mékong, sans accès à la mer",
          "un lasso (Laos) qui attrape un ami : « Viens, tiens ! » (Vientiane)", None),
         ("Cambodge", "Phnom Penh", "au sud du Laos, avec les temples d'Angkor",
-         "une came qui bouge (Cambodge) dans un pain (Phnom Penh)", None),
+         "un caméléon qui bouge (Cambodge) dans un pain (Phnom Penh)", None),
         ("Vietnam", "Hanoï", "longue bande en forme de S le long de la mer de Chine",
          "un vieux nain (Vietnam) qui trouve une noix : « Ah, noix ! » (Hanoï)", None),
         ("Malaisie", "Kuala Lumpur", "une péninsule et le nord de l'île de Bornéo",
