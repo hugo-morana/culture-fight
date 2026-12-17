@@ -32,6 +32,11 @@ final class CombatController {
 
     /// Le questionneur répond aussi à sa question (désactivé en duel local à deux sur un téléphone).
     let questionneurRepond: Bool
+    /// Duel local : deux joueurs se passent le téléphone, sans IA, sans gains (tâche 29).
+    let duel: Bool
+    /// Duel local : camp qui doit prendre le téléphone avant que la question s'affiche (nil sinon).
+    private(set) var passage: Int?
+    @ObservationIgnored private var departDiffere: (() -> Void)?
     /// Réponse du joueur à sa propre question quand il attaque (nil tant qu'il n'a pas répondu, ou s'il a passé).
     private(set) var reponseAttaque: Int?
     /// Le joueur a répondu à sa question ou a passé.
@@ -79,6 +84,7 @@ final class CombatController {
          questionneurRepond: Bool = true) {
         self.ia = ia
         self.questionneurRepond = questionneurRepond
+        self.duel = false
         self.consommables = consommables.filter { id, n in
             n > 0 && Boutique.objet(id)?.genre == .consommable
         }
@@ -89,6 +95,31 @@ final class CombatController {
         ])
         combat.premier = Int.random(in: 0...1)
     }
+
+    /// Duel local à deux sur un téléphone : mêmes niveaux pour les deux équipes, sans équipement ni objet.
+    init(duel equipes: [[ModeleCombattant]], noms: [String], profils: [String: ProfilDifficulte] = [:],
+         niveaux: [String: Int] = [:]) {
+        self.ia = IAAdverse(niveau: .moyen)
+        self.questionneurRepond = false
+        self.duel = true
+        self.combat = Combat(camps: [
+            Camp(nom: noms[0], estIA: false, equipe: equipes[0], profils: profils, niveaux: niveaux),
+            Camp(nom: noms[1], estIA: false, equipe: equipes[1], profils: profils, niveaux: niveaux),
+        ])
+        combat.premier = Int.random(in: 0...1)
+    }
+
+    /// Duel local : le joueur qui doit répondre a pris le téléphone, la question s'affiche.
+    func pretAJouer() {
+        guard passage != nil else { return }
+        passage = nil
+        let depart = departDiffere
+        departDiffere = nil
+        depart?()
+    }
+
+    /// Camp qui tient le téléphone pour les objets : le joueur, ou en duel celui qui attaquera ensuite.
+    private var campObjets: Int { duel ? combat.attaquant : 0 }
 
     var estFini: Bool {
         if case .fin = phase { return true }
@@ -181,6 +212,14 @@ final class CombatController {
         var liste: [ObjetDisponible] = []
         let enQuestion: Bool = { if case .question = phase { return true } else { return false } }()
         let enResultat: Bool = { if case .resultat = phase { return true } else { return false } }()
+        if duel {
+            // En duel, ni consommables (l'inventaire est celui du propriétaire du téléphone) ;
+            // le Coup de maître se déclenche sur l'écran du résultat, par celui qui attaquera ensuite.
+            if enResultat, !combat.estTermine, combat.camps[campObjets].actif.capacitePrete {
+                liste.append(ObjetDisponible(id: "coup-de-maitre", nom: "Coup de maître", symbole: "sparkles", quantite: nil))
+            }
+            return liste
+        }
         if combat.camps[0].actif.capacitePrete && (enQuestion || enResultat) {
             liste.append(ObjetDisponible(id: "coup-de-maitre", nom: "Coup de maître", symbole: "sparkles", quantite: nil))
         }
@@ -207,7 +246,7 @@ final class CombatController {
             lancer(combat.changerQuestion())
             message = "Nouvelle question !"
         default:
-            message = combat.utiliser(id, camp: 0)
+            message = combat.utiliser(id, camp: campObjets)
         }
         guard let message else { return }
         if id != "coup-de-maitre" {
@@ -264,6 +303,23 @@ final class CombatController {
         let delaiIA = min(ia.delaiReponse(), tempsTotal - 0.5)
         debutQuestion = Date()
 
+        let demarrer: () -> Void = { [weak self] in
+            self?.demarrerChrono(lecture: lecture, secondesInitiales: secondesInitiales,
+                                 joueurReponds: joueurReponds, reponseIA: reponseIA, delaiIA: delaiIA)
+        }
+        if duel {
+            // L'écran se masque : le défenseur prend le téléphone, puis la question s'affiche.
+            passage = combat.defenseur
+            departDiffere = demarrer
+        } else {
+            demarrer()
+        }
+    }
+
+    private func demarrerChrono(lecture: Double, secondesInitiales: Int, joueurReponds: Bool,
+                                reponseIA: Int?, delaiIA: Double) {
+        tache?.cancel()
+        debutQuestion = Date()
         tache = Task { [weak self] in
             // Temps de lecture : ni choix ni chrono, ni réponse de l'IA.
             try? await Task.sleep(for: .seconds(lecture))
@@ -375,11 +431,15 @@ final class CombatController {
         camp.combattants[index].pv
     }
 
-    var estVictoire: Bool { combat.vainqueur == 0 }
+    var estVictoire: Bool { duel ? combat.vainqueur != nil : combat.vainqueur == 0 }
 
     // MARK: - Fin de combat
 
     var titreFin: String {
+        if duel {
+            guard let v = combat.vainqueur else { return "Match nul" }
+            return "\(combat.camps[v].nom) gagne !"
+        }
         switch combat.vainqueur {
         case 0?: return "Victoire !"
         case 1?: return "Défaite"
@@ -389,6 +449,8 @@ final class CombatController {
 
     /// Ce que rapporte le combat, d'après le tableau des gains du game design.
     var bilan: BilanCombat {
+        // Duel local : on joue pour l'honneur, sans Pièces ni Savoir.
+        if duel { return BilanCombat(lignes: [], xpCompte: 0, combattants: []) }
         var lignes: [LigneGain] = []
         switch combat.vainqueur {
         case 0?:

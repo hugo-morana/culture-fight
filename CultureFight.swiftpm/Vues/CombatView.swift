@@ -107,8 +107,20 @@ struct CombatView: View {
             }
         }
         .overlay {
+            if let camp = controleur.passage {
+                RideauDuel(nom: controleur.combat.camps[camp].nom,
+                           questionneur: controleur.combat.camps[1 - camp].actif.nom,
+                           enHaut: camp == 1) {
+                    withAnimation(.easeOut(duration: 0.25)) { controleur.pretAJouer() }
+                }
+                .transition(.opacity)
+            }
+        }
+        .animation(.easeOut(duration: 0.25), value: controleur.passage)
+        .overlay {
             if pileOuFace {
-                PileOuFaceView(joueurCommence: controleur.joueurCommence, reduit: mouvementReduit)
+                PileOuFaceView(joueurCommence: controleur.joueurCommence, reduit: mouvementReduit,
+                               nomPremier: controleur.duel ? controleur.combat.camps[controleur.combat.premier].nom : nil)
                     .transition(.opacity.combined(with: .scale(scale: 1.1)))
             }
         }
@@ -145,7 +157,8 @@ struct CombatView: View {
                 accueil()
             }
         } message: {
-            Text("Un abandon compte comme une défaite : aucune Pièce, et tu perds du Savoir.")
+            Text(controleur.duel ? "Le duel s'arrête ici, sans vainqueur."
+                 : "Un abandon compte comme une défaite : aucune Pièce, et tu perds du Savoir.")
         }
     }
 
@@ -288,6 +301,7 @@ struct CombatView: View {
             }
         case .resultat(let resultat):
             VueResultat(resultat: resultat,
+                        duel: controleur.duel,
                         campChangeable: controleur.campQuiPeutChanger.map { controleur.combat.camps[$0] },
                         changer: { controleur.changerCombattant($0) },
                         continuer: { controleur.continuer() })
@@ -301,6 +315,7 @@ struct CombatView: View {
                    savoirApres: controleur.savoirApres,
                    evolutions: controleur.evolutions,
                    historique: controleur.historique,
+                   duel: controleur.duel,
                    rejouer: rejouer,
                    accueil: accueil)
         }
@@ -631,6 +646,8 @@ struct AjusteSansDefilement<Contenu: View>: View {
 
 struct VueResultat: View {
     let resultat: ResultatTour
+    /// Duel local : le résultat est lu par celui qui vient de répondre (il tient le téléphone).
+    var duel = false
     /// Le camp du joueur s'il peut changer de combattant avant son tour (nil sinon).
     var campChangeable: Camp? = nil
     var changer: (Int) -> Void = { _ in }
@@ -638,7 +655,7 @@ struct VueResultat: View {
 
     @State private var apparu = false
 
-    private var joueurDefend: Bool { resultat.defenseurEstJoueur }
+    private var joueurDefend: Bool { duel || resultat.defenseurEstJoueur }
 
     /// Bon pour le joueur : il a esquivé, ou l'adversaire a été touché.
     private var bonPourJoueur: Bool { resultat.correct == joueurDefend }
@@ -866,6 +883,8 @@ struct VueFin: View {
     var savoirApres: Int? = nil
     var evolutions: [EvolutionCombattant] = []
     let historique: [ResultatTour]
+    /// Duel local : ni Pièces, ni Savoir, ni revue (elle est écrite pour un joueur contre l'IA).
+    var duel = false
     let rejouer: () -> Void
     let accueil: () -> Void
 
@@ -889,15 +908,21 @@ struct VueFin: View {
                     .scaleEffect(apparu ? 1 : 0.3)
                     .opacity(apparu ? 1 : 0)
                     .animation(.spring(duration: 0.6, bounce: 0.5), value: apparu)
-                Label("+\(piecesAffichees) Pièces", systemImage: "dollarsign.circle.fill")
-                    .font(.titre(26, relativeTo: .title2).monospacedDigit())
-                    .foregroundStyle(.yellow)
-                    .contentTransition(.numericText(value: Double(piecesAffichees)))
-                detailPieces
-                boutonRevue
-                experience
+                if duel {
+                    Text("Duel pour l'honneur : ni Pièces ni Savoir en jeu.")
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                } else {
+                    Label("+\(piecesAffichees) Pièces", systemImage: "dollarsign.circle.fill")
+                        .font(.titre(26, relativeTo: .title2).monospacedDigit())
+                        .foregroundStyle(.yellow)
+                        .contentTransition(.numericText(value: Double(piecesAffichees)))
+                    detailPieces
+                    boutonRevue
+                    experience
+                }
                 Button(action: rejouer) {
-                    Text("Rejouer").font(.titre(19, relativeTo: .headline)).frame(maxWidth: .infinity)
+                    Text(duel ? "Revanche" : "Rejouer").font(.titre(19, relativeTo: .headline)).frame(maxWidth: .infinity)
                 }
                 .buttonStyle(.borderedProminent)
                 .controlSize(.large)
@@ -1057,6 +1082,8 @@ struct BadgeNiveau: View {
 struct PileOuFaceView: View {
     let joueurCommence: Bool
     var reduit = false
+    /// Duel local : nom du joueur qui commence, à la place de « Tu commences ».
+    var nomPremier: String? = nil
     @State private var lancee = false
     @State private var resultat = false
 
@@ -1073,7 +1100,7 @@ struct PileOuFaceView: View {
                                              startPoint: .topLeading, endPoint: .bottomTrailing))
                         .overlay(Circle().stroke(Charte.ivoire.opacity(0.8), lineWidth: 3).padding(6))
                         .shadow(color: Charte.or.opacity(0.6), radius: resultat ? 24 : 8)
-                    Image(systemName: joueurCommence ? "person.fill" : "cpu")
+                    Image(systemName: nomPremier != nil ? "person.2.fill" : (joueurCommence ? "person.fill" : "cpu"))
                         .font(.system(size: 44, weight: .bold))
                         .foregroundStyle(Charte.marine)
                         .opacity(resultat ? 1 : 0)
@@ -1082,7 +1109,7 @@ struct PileOuFaceView: View {
                 .rotation3DEffect(.degrees(lancee ? 1800 : 0), axis: (x: 1, y: 0, z: 0))
                 .offset(y: lancee && !resultat ? -120 : 0)
                 .scaleEffect(resultat ? 1.15 : 1)
-                Text(joueurCommence ? "Tu commences !" : "L'adversaire commence")
+                Text(nomPremier.map { "\($0) commence !" } ?? (joueurCommence ? "Tu commences !" : "L'adversaire commence"))
                     .font(.titre(24, relativeTo: .title))
                     .foregroundStyle(Charte.ivoire)
                     .opacity(resultat ? 1 : 0)
@@ -1201,5 +1228,51 @@ struct CompteurSavoir: View {
             }
             withAnimation(.snappy) { affiche = apres }
         }
+    }
+}
+
+
+// MARK: - Duel local
+
+/// Rideau du duel local : masque la question le temps de passer le téléphone à celui qui répond.
+struct RideauDuel: View {
+    let nom: String
+    let questionneur: String
+    /// Le joueur qui répond est en haut de l'écran (camp du haut).
+    var enHaut = false
+    let pret: () -> Void
+
+    var body: some View {
+        ZStack {
+            Charte.marine.ignoresSafeArea()
+            VStack(spacing: 18) {
+                Image(systemName: "iphone.gen3.radiowaves.left.and.right")
+                    .font(.system(size: 56, weight: .semibold))
+                    .foregroundStyle(Charte.or)
+                    .symbolEffect(.pulse)
+                Text("Au tour de \(nom)")
+                    .font(.titre(30, relativeTo: .largeTitle))
+                    .lettrageLogo()
+                    .multilineTextAlignment(.center)
+                Text("Passe le téléphone à \(nom). \(questionneur) va lui poser une question.")
+                    .font(.body)
+                    .foregroundStyle(Charte.ivoire.opacity(0.85))
+                    .multilineTextAlignment(.center)
+                Button(action: pret) {
+                    Label("Je suis prêt", systemImage: "hand.raised.fill")
+                        .font(.titre(20, relativeTo: .headline))
+                        .frame(maxWidth: .infinity)
+                }
+                .buttonStyle(.borderedProminent)
+                .controlSize(.large)
+                .tint(.orange)
+                Text(enHaut ? "Ton équipe est en haut de l'écran." : "Ton équipe est en bas de l'écran.")
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+            }
+            .padding(32)
+        }
+        .sensoryFeedback(.impact(weight: .medium), trigger: nom)
+        .accessibilityElement(children: .contain)
     }
 }

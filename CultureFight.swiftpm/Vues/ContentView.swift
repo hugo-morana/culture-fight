@@ -125,6 +125,11 @@ struct ContentView: View {
         return false
     }
 
+    /// Duel local à deux sur ce téléphone, avec les niveaux et tactiques de la réserve.
+    private static func duel(_ equipes: [[ModeleCombattant]], noms: [String], joueur: Joueur) -> CombatController {
+        CombatController(duel: equipes, noms: noms, profils: joueur.profils, niveaux: joueur.niveaux)
+    }
+
     @ViewBuilder
     private func ecranCourant(_ joueur: Joueur) -> some View {
         switch ecran {
@@ -161,7 +166,10 @@ struct ContentView: View {
         case .boutique:
             BoutiqueView(joueur: joueur, retour: { ecran = .accueil })
         case .selection:
-            SelectionEquipeView(reserve: joueur.modelesReserve, niveaux: joueur.niveaux, retour: { ecran = .accueil }) { equipe, niveau in
+            SelectionEquipeView(reserve: joueur.modelesReserve, niveaux: joueur.niveaux, retour: { ecran = .accueil },
+                                lancerDuel: { equipe1, equipe2, noms in
+                                    ecran = .combat(Self.duel([equipe1, equipe2], noms: noms, joueur: joueur))
+                                }) { equipe, niveau in
                 let ia = IAAdverse(niveau: niveau)
                 let adverse = ia.choisirEquipe(parmi: Catalogue.prototype)
                 ecran = .combat(CombatController(equipeJoueur: equipe, equipeIA: adverse, ia: ia,
@@ -169,6 +177,16 @@ struct ContentView: View {
                                                  equipements: joueur.equipements, consommables: joueur.inventaire,
                                                  bonusPV: joueur.bonusPV))
             }
+        case .combat(let controleur) where controleur.duel:
+            // Duel local : rien n'est versé ni enregistré ; la revanche garde les équipes et les noms.
+            CombatView(controleur: controleur,
+                       rejouer: {
+                           let camps = controleur.combat.camps
+                           ecran = .combat(Self.duel(camps.map { $0.combattants.map(\.modele) },
+                                                     noms: camps.map(\.nom), joueur: joueur))
+                       },
+                       accueil: { ecran = .accueil })
+                .id(ObjectIdentifier(controleur))
         case .combat(let controleur):
             CombatView(controleur: controleur,
                        rejouer: { ecran = .selection },

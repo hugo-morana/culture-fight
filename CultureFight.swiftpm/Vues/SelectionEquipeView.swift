@@ -8,8 +8,15 @@ struct SelectionEquipeView: View {
     /// Niveau de chaque combattant de la réserve (stade d'évolution).
     var niveaux: [String: Int] = [:]
     let retour: () -> Void
+    /// Duel local à 2 joueurs sur un téléphone : les deux équipes et les deux noms (tâche 29).
+    var lancerDuel: (([ModeleCombattant], [ModeleCombattant], [String]) -> Void)? = nil
     let lancer: ([ModeleCombattant], IAAdverse.Niveau) -> Void
 
+    @AppStorage("nomsDuel") private var nomsDuel = "Joueur 1|Joueur 2"
+    /// Duel local : chaque joueur compose son équipe dans la réserve, l'un après l'autre.
+    @State private var modeDuel = false
+    @State private var etapeDuel = 0
+    @State private var equipeJoueur1: [String] = []
     @State private var choisis: [String] = []
     @State private var niveau: IAAdverse.Niveau = .moyen
     @State private var fiche: ModeleCombattant?
@@ -26,6 +33,30 @@ struct SelectionEquipeView: View {
 
     private var complete: Bool { choisis.count == Regles.tailleEquipe }
 
+    private var noms: [String] {
+        let n = nomsDuel.split(separator: "|", omittingEmptySubsequences: false).map(String.init)
+        return [n.first ?? "", n.count > 1 ? n[1] : ""].enumerated().map { i, nom in
+            let t = nom.trimmingCharacters(in: .whitespaces)
+            return t.isEmpty ? "Joueur \(i + 1)" : String(t.prefix(16))
+        }
+    }
+
+    private func nomBinding(_ i: Int) -> Binding<String> {
+        Binding(get: {
+            let n = nomsDuel.split(separator: "|", omittingEmptySubsequences: false).map(String.init)
+            return i < n.count ? n[i] : ""
+        }, set: { nouveau in
+            var n = nomsDuel.split(separator: "|", omittingEmptySubsequences: false).map(String.init)
+            while n.count < 2 { n.append("") }
+            n[i] = nouveau.replacingOccurrences(of: "|", with: "")
+            nomsDuel = n.joined(separator: "|")
+        })
+    }
+
+    private var titre: String {
+        modeDuel ? "Équipe de \(noms[etapeDuel])" : "Ton équipe"
+    }
+
     var body: some View {
         NavigationStack {
             ZStack {
@@ -39,11 +70,21 @@ struct SelectionEquipeView: View {
                     .padding(.bottom, 12)
                 }
             }
-            .navigationTitle("Ton équipe")
+            .navigationTitle(titre)
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) {
-                    Button("Retour", action: retour)
+                    Button("Retour") {
+                        if modeDuel && etapeDuel == 1 {
+                            // Retour à l'équipe du joueur 1, telle qu'il l'avait composée.
+                            withAnimation(.spring(duration: 0.4)) {
+                                etapeDuel = 0
+                                choisis = equipeJoueur1
+                            }
+                        } else {
+                            retour()
+                        }
+                    }
                 }
                 ToolbarItem(placement: .topBarTrailing) {
                     Menu {
@@ -252,20 +293,46 @@ struct SelectionEquipeView: View {
 
     private var barreLancement: some View {
         VStack(spacing: 8) {
-            Picker("Niveau de l'IA", selection: $niveau) {
-                ForEach(IAAdverse.Niveau.allCases) { n in
-                    Text(n.rawValue).tag(n)
+            if lancerDuel != nil && etapeDuel == 0 {
+                Picker("Adversaire", selection: $modeDuel) {
+                    Text("Contre l'IA").tag(false)
+                    Text("À 2 sur ce téléphone").tag(true)
                 }
+                .pickerStyle(.segmented)
             }
-            .pickerStyle(.segmented)
-            Text("Enjeu : victoire +\(NiveauCompte.xpVictoire(contre: niveau)) Savoir · défaite −\(abs(NiveauCompte.xpDefaite(contre: niveau))) Savoir")
-                .font(.caption.monospacedDigit())
-                .foregroundStyle(.secondary)
+            if modeDuel {
+                HStack(spacing: 8) {
+                    Image(systemName: etapeDuel == 0 ? "1.circle.fill" : "2.circle.fill")
+                        .foregroundStyle(Charte.or)
+                    TextField("Joueur \(etapeDuel + 1)", text: nomBinding(etapeDuel))
+                        .textFieldStyle(.roundedBorder)
+                        .submitLabel(.done)
+                        .autocorrectionDisabled()
+                }
+                Text(etapeDuel == 0
+                     ? "Chacun compose son équipe dans la réserve. Duel pour l'honneur : ni Pièces ni Savoir."
+                     : "Au tour de \(noms[1]) de choisir ses 3 combattants.")
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+                    .multilineTextAlignment(.center)
+            } else {
+                Picker("Niveau de l'IA", selection: $niveau) {
+                    ForEach(IAAdverse.Niveau.allCases) { n in
+                        Text(n.rawValue).tag(n)
+                    }
+                }
+                .pickerStyle(.segmented)
+                Text("Enjeu : victoire +\(NiveauCompte.xpVictoire(contre: niveau)) Savoir · défaite −\(abs(NiveauCompte.xpDefaite(contre: niveau))) Savoir")
+                    .font(.caption.monospacedDigit())
+                    .foregroundStyle(.secondary)
+            }
             Button {
                 partir()
             } label: {
-                Label(complete ? "Combattre" : "Choisis encore \(Regles.tailleEquipe - choisis.count)",
-                      systemImage: complete ? "flame.fill" : "person.badge.plus")
+                Label(complete ? (modeDuel && etapeDuel == 0 ? "Équipe de \(noms[1])" : "Combattre")
+                      : "Choisis encore \(Regles.tailleEquipe - choisis.count)",
+                      systemImage: complete ? (modeDuel && etapeDuel == 0 ? "arrow.right.circle.fill" : "flame.fill")
+                      : "person.badge.plus")
                     .font(.titre(19, relativeTo: .headline))
                     .frame(maxWidth: .infinity)
             }
@@ -331,6 +398,25 @@ struct SelectionEquipeView: View {
 
     private func partir() {
         guard complete else { return }
+        Clavier.fermer()
+        if modeDuel, let lancerDuel {
+            if etapeDuel == 0 {
+                derniereEquipe = choisis.joined(separator: ",")
+                equipeJoueur1 = choisis
+                withAnimation(.spring(duration: 0.45, bounce: 0.2)) {
+                    etapeDuel = 1
+                    choisis = []
+                }
+                return
+            }
+            let equipes = [equipeJoueur1.compactMap { id in reserve.first { $0.id == id } }, equipe]
+            let nomsLances = noms[0] == noms[1] ? [noms[0] + " 1", noms[1] + " 2"] : noms
+            withAnimation(.spring(duration: 0.45, bounce: 0.2)) { depart = true }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.45) {
+                lancerDuel(equipes[0], equipes[1], nomsLances)
+            }
+            return
+        }
         derniereEquipe = choisis.joined(separator: ",")
         let equipeLancee = equipe
         let niveauLance = niveau
