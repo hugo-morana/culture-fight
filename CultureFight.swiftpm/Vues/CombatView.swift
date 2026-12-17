@@ -297,7 +297,12 @@ struct CombatView: View {
                             enLecture: controleur.enLecture,
                             repondre: { controleur.repondre($0) },
                             repondreAttaque: { controleur.repondreAttaque($0) },
-                            passer: { controleur.passerAttaque() })
+                            passer: { controleur.passerAttaque() },
+                            modeReponse: controleur.modeReponse,
+                            sansFiletPossible: controleur.sansFiletPossible,
+                            modeAdverse: controleur.modeIA,
+                            choisirMode: { controleur.choisirMode($0) },
+                            repondreLibre: { controleur.repondreLibre($0) })
             }
         case .resultat(let resultat):
             VueResultat(resultat: resultat,
@@ -479,8 +484,24 @@ struct VueQuestion: View {
     let repondre: (Int) -> Void
     var repondreAttaque: (Int) -> Void = { _ in }
     var passer: () -> Void = {}
+    /// Duo, Carré ou Sans filet : choix du défenseur (nil tant qu'il n'a pas choisi).
+    var modeReponse: ModeReponse? = nil
+    var sansFiletPossible = false
+    /// Choix de l'adversaire quand c'est lui qui répond.
+    var modeAdverse: ModeReponse? = nil
+    var choisirMode: (ModeReponse) -> Void = { _ in }
+    var repondreLibre: (String) -> Void = { _ in }
 
     @State private var apparu = false
+    @State private var saisie = ""
+    @FocusState private var champActif: Bool
+
+    /// Le joueur défend et doit d'abord choisir Duo, Carré ou Sans filet.
+    private var doitChoisirMode: Bool { joueurRepond && !joueurAttaque && !enLecture && modeReponse == nil }
+    /// Les choix s'affichent en Duo et en Carré, pas avant le choix ni Sans filet.
+    private var choixVisibles: Bool {
+        !joueurRepond || joueurAttaque || modeReponse == .duo || modeReponse == .carre
+    }
 
     private var urgence: Bool { tempsRestant < 5 }
 
@@ -535,6 +556,20 @@ struct VueQuestion: View {
                     .foregroundStyle(Charte.or)
                     .fixedSize(horizontal: false, vertical: true)
             }
+            if doitChoisirMode {
+                choixDuMode
+                    .transition(.opacity.combined(with: .move(edge: .bottom)))
+            }
+            if joueurRepond && !joueurAttaque && modeReponse == .sansFilet {
+                champSansFilet
+                    .transition(.opacity.combined(with: .move(edge: .bottom)))
+            }
+            if !joueurRepond, let modeAdverse, !enLecture {
+                Label("L'adversaire joue \(modeAdverse.nom)", systemImage: modeAdverse.icone)
+                    .font(.caption.bold())
+                    .foregroundStyle(Self.couleur(modeAdverse))
+            }
+            if choixVisibles {
             ForEach(question.choix.indices, id: \.self) { i in
                 // En attaque, le joueur voit les 4 choix : les choix retirés ne concernent que le défenseur.
                 let retire = !joueurAttaque && retires.contains(i)
@@ -556,6 +591,7 @@ struct VueQuestion: View {
                 .offset(y: apparu && !enLecture ? 0 : 24)
                 .animation(.spring(duration: 0.45, bounce: 0.35).delay(0.08 + Double(i) * 0.07), value: apparu)
                 .animation(.spring(duration: 0.45, bounce: 0.35).delay(Double(i) * 0.07), value: enLecture)
+            }
             }
             if joueurAttaque && !attaqueFinie && !enLecture {
                 Button(action: passer) {
@@ -587,6 +623,77 @@ struct VueQuestion: View {
             }
         }
         .onAppear { apparu = true }
+        .animation(.spring(duration: 0.4, bounce: 0.25), value: modeReponse)
+        .animation(.easeOut(duration: 0.3), value: enLecture)
+    }
+
+    static func couleur(_ mode: ModeReponse) -> Color {
+        switch mode {
+        case .duo: return .teal
+        case .carre: return Charte.or
+        case .sansFilet: return .red
+        }
+    }
+
+    /// Duo, Carré ou Sans filet, après le temps de lecture.
+    private var choixDuMode: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Text("Comment réponds-tu ?")
+                .font(.subheadline.bold())
+                .foregroundStyle(Charte.or)
+            ForEach(ModeReponse.allCases) { mode in
+                let possible = mode != .sansFilet || sansFiletPossible
+                Button { choisirMode(mode) } label: {
+                    HStack(spacing: 10) {
+                        Image(systemName: mode.icone)
+                            .font(.title3)
+                            .frame(width: 28)
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text(mode.nom)
+                                .font(.body.weight(.bold))
+                            Text(possible ? mode.detail : "Pas pour cette question : il faut voir les choix")
+                                .font(.caption)
+                                .foregroundStyle(.secondary)
+                                .multilineTextAlignment(.leading)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                        Spacer(minLength: 0)
+                    }
+                    .frame(maxWidth: .infinity, minHeight: 48, alignment: .leading)
+                }
+                .buttonStyle(.bordered)
+                .tint(Self.couleur(mode))
+                .disabled(!possible)
+                .accessibilityHint(possible ? mode.detail : "Indisponible pour cette question")
+            }
+        }
+    }
+
+    /// Sans filet : la réponse se tape, sans choix.
+    private var champSansFilet: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Label("Sans filet : tape ta réponse", systemImage: ModeReponse.sansFilet.icone)
+                .font(.caption.bold())
+                .foregroundStyle(Self.couleur(.sansFilet))
+            HStack(spacing: 8) {
+                TextField("Ta réponse", text: $saisie)
+                    .textInputAutocapitalization(.never)
+                    .autocorrectionDisabled()
+                    .submitLabel(.done)
+                    .focused($champActif)
+                    .onSubmit { repondreLibre(saisie) }
+                    .padding(10)
+                    .background(RoundedRectangle(cornerRadius: 10).fill(Color.white.opacity(0.08)))
+                Button("Valider") { repondreLibre(saisie) }
+                    .buttonStyle(.borderedProminent)
+                    .tint(Charte.or)
+                    .disabled(saisie.trimmingCharacters(in: .whitespaces).isEmpty)
+            }
+            Text("Majuscules, accents, article et petites fautes de frappe ne comptent pas.")
+                .font(.caption2)
+                .foregroundStyle(.secondary)
+        }
+        .onAppear { champActif = true }
     }
 }
 
@@ -669,6 +776,26 @@ struct VueResultat: View {
         return joueurDefend ? "Touché !" : "L'adversaire s'est trompé : touché !"
     }
 
+    /// Duo ou Sans filet, avec la réponse tapée et l'effet sur les dégâts.
+    private var ligneMode: String {
+        let qui = joueurDefend ? "" : "L'adversaire : "
+        switch resultat.mode {
+        case .duo:
+            return qui + (resultat.correct ? "Duo, sans bonus de vitesse ni Inspiration"
+                          : "Duo, dégâts ×\(texteMultiplicateur(resultat.mode.multiplicateurErreur))")
+        case .carre:
+            return ""
+        case .sansFilet:
+            let tape = resultat.saisie.map { " « \($0) »" } ?? ""
+            return qui + "Sans filet\(tape)" + (resultat.correct ? ", bonus de vitesse ×2"
+                                                 : ", dégâts ×\(texteMultiplicateur(resultat.mode.multiplicateurErreur))")
+        }
+    }
+
+    private func texteMultiplicateur(_ x: Double) -> String {
+        x == x.rounded() ? String(Int(x)) : String(x).replacingOccurrences(of: ".", with: ",")
+    }
+
     private var icone: String {
         if resultat.correct { return "figure.run" }
         if resultat.reponse == nil { return "timer" }
@@ -696,6 +823,13 @@ struct VueResultat: View {
             Text(resultat.question.enonce)
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
+
+            if resultat.mode != .carre {
+                Label(ligneMode, systemImage: resultat.mode.icone)
+                    .font(.caption.bold())
+                    .foregroundStyle(VueQuestion.couleur(resultat.mode))
+                    .fixedSize(horizontal: false, vertical: true)
+            }
 
             ForEach(resultat.question.choix.indices, id: \.self) { i in
                 let bonne = i == resultat.question.bonneReponse

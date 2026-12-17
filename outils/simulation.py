@@ -10,6 +10,12 @@ Hypothèses : l'adversaire répond juste à 80 % (Facile), 65 % (Moyenne) ou 50 
 8 points de moins par niveau ; difficulté tirée de 1 à 3 ; le questionneur connaît sa propre question
 15 points mieux que le défenseur.
 
+Duo, Carré ou Sans filet (validé le 17/12) : le défenseur sait la réponse avec la probabilité k tirée
+de sa réussite en QCM à 4 choix (réussite = k + (1 − k)/4). S'il sait et que la question s'y prête
+(60 % des questions), il joue Sans filet et retrouve la réponse 9 fois sur 10 ; sinon Carré. S'il ne sait
+pas, il joue Duo une fois sur deux (50 % de chances), Carré sinon (25 %). Erreur : ×1,5 en Duo, ×0,75
+Sans filet ; bonne réponse : en Duo ni bonus de vitesse ni jauge, Sans filet bonus de vitesse ×2 et jauge +2.
+
 Usage : python3 outils/simulation.py  (lit et vérifie Resources/profils.json, ~10 min)
 """
 import json, math, os, random
@@ -77,30 +83,39 @@ def combat(A, B, p):
         q = min(0.95, REUSSITE[at["note"]] + 0.15 - 0.08 * (diff - 1))
         fq = 1 + bq if random.random() < q else 1 - bq
         riposte = at["rip"]; at["rip"] = 1  # la Riposte se dépense à la prochaine question posée
-        if random.random() < reussite:
+        # Façon de répondre du défenseur (Duo, Carré ou Sans filet).
+        k = max(0.0, (reussite - 0.25) / 0.75)
+        if random.random() < k:
+            mode = "sansFilet" if random.random() < p.get("partSansFilet", 0.6) else "carre"
+            juste = random.random() < (0.9 if mode == "sansFilet" else 1)
+        else:
+            mode = "duo" if random.random() < 0.5 else "carre"
+            juste = random.random() < (0.5 if mode == "duo" else 0.25)
+        fv = p["modes"]["sansFilet"]["bonusVitesse"] if mode == "sansFilet" else 1
+        if juste:
             # Bonne réponse : esquive totale, personne ne perd de PV (« seul l'attaquant fait mal »).
-            v = vitesse(m); cases = 0
+            v = vitesse(m) if mode != "duo" else "normale"; cases = 0
             if v != "normale":
                 e = v == "eclair"; eff = EFFET[de["fam"]]
-                if eff == "riposte": de["rip"] = max(de["rip"], 1 + p["riposte"][0 if e else 1] * (p["synergieRiposte"] if kd > 1 else 1))
+                if eff == "riposte": de["rip"] = max(de["rip"], 1 + p["riposte"][0 if e else 1] * fv * (p["synergieRiposte"] if kd > 1 else 1))
                 elif eff == "contre":
                     # Contre des Arts martiaux : coup immédiat sur le questionneur (25 % ou 12 % d'une attaque,
                     # +20 % de bonus de famille). Sans synergie et sans K.O. (il laisse au moins 1 PV) : avec,
                     # une équipe de 3 Arts martiaux gagnait 57 à 63 % (simulation du 23/11).
-                    part = p["contre"][0 if e else 1] * (1 + p["bonusFamilleContre"])
+                    part = p["contre"][0 if e else 1] * (1 + p["bonusFamilleContre"]) * fv
                     y = max(1, round(degats(de["attaque"], at["defense"], diff) * part))
                     if at["abs"] > 0: z = min(at["abs"], y); at["abs"] -= z; y -= z
                     at["pv"] = max(min(at["pv"], 1), at["pv"] - y)
-                elif eff == "soin": de["pv"] = min(de["pvmax"], de["pv"] + round((15 if e else 8) * kd))
-                elif eff == "bouclier": de["bou"] = max(de["bou"], p.get("bouclierVitesse", [0.3, 0.15])[0 if e else 1] * kd)
-                elif eff == "savoir": cases = int((2 if e else 1) * kd)  # arrondi vers le bas
-                elif eff == "pression": malus[a] = (4 if e else 2) * kd
-            de["j"] += 1 + cases
+                elif eff == "soin": de["pv"] = min(de["pvmax"], de["pv"] + round((15 if e else 8) * kd * fv))
+                elif eff == "bouclier": de["bou"] = max(de["bou"], min(p["bouclierVitesseMax"], p.get("bouclierVitesse", [0.3, 0.15])[0 if e else 1] * kd * fv))
+                elif eff == "savoir": cases = int((2 if e else 1) * kd * fv)  # arrondi vers le bas
+                elif eff == "pression": malus[a] = (4 if e else 2) * kd * fv
+            de["j"] += p["modes"][mode]["jauge"] + cases
             if de["j"] >= 3: de["j"] = 0; de["cap"] = True
         else:
             x = degats(at["attaque"], de["defense"], diff)
             if at["cap"]: x *= 2; at["cap"] = False
-            x = max(5, round(x * fq * riposte))
+            x = max(5, round(x * fq * riposte * p["modes"][mode]["erreur"]))
             if de["bou"] > 0: x -= round(x * de["bou"]); de["bou"] = 0
             if de["abs"] > 0: y = min(de["abs"], x); de["abs"] -= y; x -= y
             de["pv"] -= x

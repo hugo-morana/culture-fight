@@ -21,8 +21,8 @@ struct IAAdverse: Sendable {
 
     let niveau: Niveau
 
-    /// Index choisi par l'IA. Perd 10 points de réussite par niveau de difficulté.
-    func repondre(question: Question, affinite: Affinite, retires: Set<Int>) -> Int {
+    /// Chance de bonne réponse en QCM à 4 choix. Perd 10 points de réussite par niveau de difficulté.
+    func chance(question: Question, affinite: Affinite) -> Double {
         var chance = niveau.tauxBase - 0.1 * Double(question.difficulte - 1)
         switch affinite {
         case .specialite: chance += 0.15
@@ -30,7 +30,41 @@ struct IAAdverse: Sendable {
         case .domaine: chance += 0.04
         case .aucune: break
         }
-        chance = min(0.98, max(0.15, chance))
+        return min(0.98, max(0.15, chance))
+    }
+
+    /// Part des questions dont l'IA sait vraiment la réponse : en QCM à 4 choix, chance = k + (1 − k)/4.
+    private func savoir(question: Question, affinite: Affinite) -> Double {
+        max(0, (chance(question: question, affinite: affinite) - 0.25) / 0.75)
+    }
+
+    /// Duo, Carré ou Sans filet : Sans filet quand elle est sûre d'elle, Duo quand elle doute, Carré sinon
+    /// (même logique que outils/simulation.py).
+    func choisirMode(question: Question, affinite: Affinite, sansFiletPossible: Bool) -> ModeReponse {
+        let k = savoir(question: question, affinite: affinite)
+        if sansFiletPossible, k >= 0.8, Double.random(in: 0..<1) < 0.7 { return .sansFilet }
+        if k < 0.4, Double.random(in: 0..<1) < 0.6 { return .duo }
+        return .carre
+    }
+
+    /// Réponse de l'IA selon sa façon de répondre. En Sans filet, une erreur vaut −1 (aucun choix).
+    func repondre(question: Question, affinite: Affinite, retires: Set<Int>, mode: ModeReponse) -> Int {
+        let k = savoir(question: question, affinite: affinite)
+        switch mode {
+        case .carre:
+            return repondre(question: question, affinite: affinite, retires: retires)
+        case .duo:
+            if Double.random(in: 0..<1) < k + (1 - k) / 2 { return question.bonneReponse }
+        case .sansFilet:
+            return Double.random(in: 0..<1) < 0.9 * k ? question.bonneReponse : -1
+        }
+        let fausses = question.choix.indices.filter { $0 != question.bonneReponse && !retires.contains($0) }
+        return fausses.randomElement() ?? question.bonneReponse
+    }
+
+    /// Index choisi par l'IA en QCM à 4 choix.
+    func repondre(question: Question, affinite: Affinite, retires: Set<Int>) -> Int {
+        let chance = chance(question: question, affinite: affinite)
         if Double.random(in: 0..<1) < chance { return question.bonneReponse }
         let fausses = question.choix.indices.filter { $0 != question.bonneReponse && !retires.contains($0) }
         return fausses.randomElement() ?? question.bonneReponse

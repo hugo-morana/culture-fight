@@ -27,6 +27,14 @@ final class CombatController {
     /// Dernière variation de PV de chaque camp : négative pour des dégâts, positive pour un soin.
     private(set) var variations: [Int] = [0, 0]
 
+    /// Duo, Carré ou Sans filet : choix du défenseur humain pour la question en cours (nil tant qu'il n'a pas choisi).
+    private(set) var modeReponse: ModeReponse?
+    /// La question en cours peut-elle se jouer Sans filet (réponse courte, énoncé qui ne renvoie pas aux choix) ?
+    private(set) var sansFiletPossible = false
+    /// Choix de l'IA quand c'est elle qui répond, affiché au joueur.
+    private(set) var modeIA: ModeReponse?
+    @ObservationIgnored private var momentChoix: Date?
+
     /// Secondes retirées par l'effet « Pression » pour la question en cours.
     private(set) var malusTemps: Double = 0
 
@@ -156,9 +164,38 @@ final class CombatController {
     }
 
     func repondre(_ index: Int) {
-        guard joueurRepond, case .question = phase, !retires.contains(index), !enLecture else { return }
+        guard joueurRepond, case .question = phase, !retires.contains(index), !enLecture,
+              let mode = modeReponse, mode != .sansFilet else { return }
         tache?.cancel()
         valider(index)
+    }
+
+    /// Le défenseur choisit sa façon de répondre, après le temps de lecture : Duo retire 2 mauvaises
+    /// réponses (il en reste 2), Sans filet donne 6 s de plus pour taper la réponse.
+    func choisirMode(_ mode: ModeReponse) {
+        guard joueurRepond, case .question = phase, !enLecture, modeReponse == nil,
+              mode != .sansFilet || sansFiletPossible, let question else { return }
+        modeReponse = mode
+        momentChoix = Date()
+        switch mode {
+        case .duo:
+            var fausses = question.choix.indices.filter { $0 != question.bonneReponse && !retires.contains($0) }.shuffled()
+            while question.choix.count - retires.count > 2, let i = fausses.popLast() { retires.insert(i) }
+        case .carre:
+            break
+        case .sansFilet:
+            tempsTotal += ModeReponse.bonusTempsSansFilet
+        }
+        ServiceSons.partage.jouer(.selection)
+    }
+
+    /// Réponse tapée en Sans filet : comparée à la bonne avec tolérance (accents, article, fautes de frappe).
+    func repondreLibre(_ texte: String) {
+        guard joueurRepond, case .question = phase, !enLecture, modeReponse == .sansFilet, let question,
+              !texte.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return }
+        tache?.cancel()
+        let juste = ReponseLibre.correspond(texte, a: question)
+        valider(juste ? question.bonneReponse : -1, saisie: texte.trimmingCharacters(in: .whitespacesAndNewlines))
     }
 
     func continuer() {
@@ -288,6 +325,12 @@ final class CombatController {
         tempsRestant = tempsTotal
         reponseAttaque = nil
         attaqueFinie = false
+        modeReponse = nil
+        momentChoix = nil
+        sansFiletPossible = ReponseLibre.estPossible(tirage.question)
+        modeIA = combat.camps[combat.defenseur].estIA
+            ? ia.choisirMode(question: tirage.question, affinite: tirage.affinite, sansFiletPossible: sansFiletPossible)
+            : nil
         // L'IA répond aussi à ses propres questions (affinité de spécialité), et ne passe jamais.
         reponseQuestionneurIA = questionneurRepond && combat.camps[combat.attaquant].estIA
             ? ia.repondre(question: tirage.question, affinite: .specialite, retires: [])
@@ -297,10 +340,11 @@ final class CombatController {
         let joueurReponds = !combat.camps[combat.defenseur].estIA || joueurAttaque
         let secondesInitiales = Int(tempsTotal.rounded(.up))
 
-        let reponseIA: Int? = combat.camps[combat.defenseur].estIA
-            ? ia.repondre(question: tirage.question, affinite: tirage.affinite, retires: tirage.retires)
-            : nil
-        let delaiIA = min(ia.delaiReponse(), tempsTotal - 0.5)
+        let reponseIA: Int? = modeIA.map {
+            ia.repondre(question: tirage.question, affinite: tirage.affinite, retires: tirage.retires, mode: $0)
+        }
+        // Sans filet, l'IA prend le temps de « taper » : 2 s de plus.
+        let delaiIA = min(ia.delaiReponse() + (modeIA == .sansFilet ? 2 : 0), tempsTotal - 0.5)
         debutQuestion = Date()
 
         let demarrer: () -> Void = { [weak self] in
@@ -353,9 +397,18 @@ final class CombatController {
         }
     }
 
-    private func valider(_ reponse: Int?) {
+    private func valider(_ reponse: Int?, saisie: String? = nil) {
         guard case .question = phase, let question else { return }
-        let secondes = Date().timeIntervalSince(debutQuestion)
+        let campDefend = combat.camps[combat.defenseur]
+        let mode: ModeReponse = campDefend.estIA ? (modeIA ?? .carre) : (modeReponse ?? .carre)
+        // Vitesse : le temps de choisir Duo, Carré ou Sans filet (1,5 s au plus) n'est pas compté,
+        // ni 3 s pour taper la réponse Sans filet.
+        var secondes = Date().timeIntervalSince(debutQuestion)
+        if !campDefend.estIA, let momentChoix {
+            secondes -= min(ModeReponse.tempsChoixOffert, momentChoix.timeIntervalSince(debutQuestion))
+            if mode == .sansFilet { secondes -= ModeReponse.tempsFrappeOffert }
+            secondes = max(0, secondes)
+        }
         let avant = combat.camps.map { pvActifs($0) }
         let campDefenseur = combat.camps[combat.defenseur]
         let joueurDefend = !campDefenseur.estIA
@@ -370,7 +423,7 @@ final class CombatController {
         let resultat = combat.resoudre(question: question, affinite: affinite,
                                        reponse: reponse, secondes: secondes,
                                        reponseQuestionneur: reponseQ, questionneurARepondu: aRepondu,
-                                       dureeBase: dureeBase)
+                                       dureeBase: dureeBase, mode: mode, saisie: saisie)
         if joueurAttaquait, resultat.questionneurCorrect == true {
             bonnesReponsesAttaqueParCombattant[attaquantID, default: 0] += 1
         }

@@ -281,6 +281,13 @@ struct CarteTourRevue: View {
                                 .foregroundStyle(Charte.ivoire.opacity(bonne || choisie ? 1 : 0.7))
                         }
                     }
+                    if tour.mode != .carre {
+                        Label(tour.mode == .sansFilet
+                              ? "Sans filet" + (tour.saisie.map { " : « \($0) »" } ?? "")
+                              : "Duo (2 choix)", systemImage: tour.mode.icone)
+                            .font(.caption.bold())
+                            .foregroundStyle(VueQuestion.couleur(tour.mode))
+                    }
                     if tour.reponse == nil {
                         Text("Pas de réponse avant la fin du chrono.")
                             .font(.caption)

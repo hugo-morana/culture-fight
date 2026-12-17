@@ -66,9 +66,20 @@ enum ProfilStats {
         let bonusFamilleContre: Double?
         /// Bouclier de vitesse : part des dégâts de la prochaine erreur retirée, Éclair puis Rapide.
         let bouclierVitesse: [Double]?
+        /// Duo, Carré, Sans filet (clés `duo`, `carre`, `sansFilet`) : voir `ModeReponse`.
+        let modes: [String: ValeursMode]?
+        /// Plafond du bouclier de vitesse.
+        let bouclierVitesseMax: Double?
         /// Attaque, Défense, PV.
         let repartition: [String: [NiveauStat]]
         let notes: [String: NoteSpecialite]
+    }
+
+    /// Valeurs d'une façon de répondre : dégâts d'une erreur, cases de jauge, bonus de vitesse.
+    struct ValeursMode: Decodable, Sendable {
+        let erreur: Double
+        let jauge: Int
+        let bonusVitesse: Double
     }
 
     struct Stats: Sendable, Equatable { let pv: Int; let attaque: Int; let defense: Int }
@@ -102,6 +113,9 @@ enum ProfilStats {
     static func contrePart(eclair: Bool) -> Double {
         (eclair ? contre.eclair : contre.rapide) * (1 + bonusFamilleContre)
     }
+
+    /// Plafond du bouclier de vitesse (Sans filet ×2 et synergie compris), fixé par outils/simulation.py.
+    static var bouclierVitesseMax: Double { fichier?.bouclierVitesseMax ?? 0.3 }
 
     static var bouclierVitesse: (eclair: Double, rapide: Double) {
         let b = fichier?.bouclierVitesse ?? [0.2, 0.1]

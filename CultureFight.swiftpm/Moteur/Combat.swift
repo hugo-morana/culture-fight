@@ -74,6 +74,10 @@ struct ResultatTour: Sendable {
     var reponseQuestionneur: Int? = nil
     /// Le questionneur a-t-il répondu (faux s'il a passé, ou si la règle est désactivée) ?
     var questionneurARepondu = false
+    /// Façon de répondre du défenseur : Duo, Carré ou Sans filet.
+    var mode: ModeReponse = .carre
+    /// Réponse tapée en Sans filet (nil sinon).
+    var saisie: String? = nil
 
     /// Juste, faux, ou nil si le questionneur n'a pas répondu.
     var questionneurCorrect: Bool? {
@@ -190,7 +194,8 @@ struct Combat: Sendable {
     /// - Parameter secondes: temps mis pour répondre.
     mutating func resoudre(question: Question, affinite: Affinite, reponse: Int?, secondes: Double,
                            reponseQuestionneur: Int? = nil, questionneurARepondu: Bool = false,
-                           dureeBase: Double = Regles.tempsReponse) -> ResultatTour {
+                           dureeBase: Double = Regles.tempsReponse,
+                           mode: ModeReponse = .carre, saisie: String? = nil) -> ResultatTour {
         // Le questionneur a répondu juste : +20 % de dégâts ; faux : −20 %. Sans effet si le défenseur esquive.
         let facteurQuestionneur: Double = questionneurARepondu
             ? (reponseQuestionneur == question.bonneReponse ? 1 + Regles.bonusQuestionneur : 1 - Regles.bonusQuestionneur)
@@ -199,7 +204,10 @@ struct Combat: Sendable {
         let ia = camps[a].indexActif, id = camps[d].indexActif
         let att = camps[a].actif, def = camps[d].actif
         let correct = reponse == question.bonneReponse
-        let vitesse = correct ? Vitesse(secondes: secondes, dureeBase: dureeBase) : .normale
+        // En Duo, une bonne réponse ne donne aucun bonus de vitesse (validé le 17/12).
+        let vitesse = correct && mode.facteurVitesse > 0 ? Vitesse(secondes: secondes, dureeBase: dureeBase) : .normale
+        // Sans filet : bonus de vitesse ×2.
+        let fv = max(1, mode.facteurVitesse)
         let eclair = vitesse == .eclair
 
         var degatsDefenseur = 0
@@ -229,14 +237,14 @@ struct Combat: Sendable {
                     // En synergie, la Riposte n'est multipliée que par 1,25 (à 1,5, une équipe de
                     // 3 Guerriers lourds gagnait 55 à 56 % : simulation du 23/11).
                     let kr = k > 1 ? ProfilStats.synergieRiposte : 1
-                    riposteGagnee = 1 + (eclair ? r.eclair : r.rapide) * kr
+                    riposteGagnee = 1 + (eclair ? r.eclair : r.rapide) * kr * fv
                     let mentionR = kr > 1 ? " (synergie ×1,25)" : ""
                     effetVitesse = "\(vitesse.nom) Riposte : la prochaine attaque de \(def.nom) fera +\(Int(((riposteGagnee - 1) * 100).rounded())) %\(mentionR)"
                 case .contre:
                     // Contre (validé le 23/11) : 25 % (Éclair) ou 12 % (Rapide) des dégâts d'une attaque du défenseur,
                     // +20 % de bonus de famille. Ni synergie ni K.O. (le questionneur garde au moins 1 PV) :
                     // sinon une équipe de 3 Arts martiaux gagnait 57 à 63 % (outils/simulation.py).
-                    let part = ProfilStats.contrePart(eclair: eclair)
+                    let part = ProfilStats.contrePart(eclair: eclair) * fv
                     let attaque = Regles.degats(attaque: def.attaque, difficulte: question.difficulte, defense: att.defense)
                     var coup = max(1, Int((Double(attaque) * part).rounded()))
                     coup = camps[a].combattants[ia].absorber(coup)
@@ -246,7 +254,7 @@ struct Combat: Sendable {
                     camps[a].combattants[ia].pv -= coup
                     effetVitesse = coup > 0 ? "\(vitesse.nom) Contre : \(att.nom) perd \(coup) PV" : nil
                 case .soin:
-                    let soin = Int((Double(eclair ? 15 : 8) * k).rounded())
+                    let soin = Int((Double(eclair ? 15 : 8) * k * fv).rounded())
                     let avant = camps[d].combattants[id].pv
                     camps[d].combattants[id].pv = min(def.pvMax, avant + soin)
                     let gagne = camps[d].combattants[id].pv - avant
@@ -254,15 +262,15 @@ struct Combat: Sendable {
                     effetVitesse = gagne > 0 ? "\(vitesse.nom) \(def.nom) regagne \(gagne) PV\(mention)" : nil
                 case .bouclier:
                     let b = ProfilStats.bouclierVitesse
-                    let bouclier = (eclair ? b.eclair : b.rapide) * k
+                    let bouclier = min(ProfilStats.bouclierVitesseMax, (eclair ? b.eclair : b.rapide) * k * fv)
                     camps[d].combattants[id].bouclier = max(camps[d].combattants[id].bouclier, bouclier)
                     effetVitesse = "\(vitesse.nom) Bouclier : sa prochaine erreur coûtera \(Int((bouclier * 100).rounded())) % de PV en moins\(mention)"
                 case .savoir:
                     // Arrondi vers le bas : 3 cases en Éclair, 1 en Rapide avec la synergie.
-                    casesEnPlus = Int((Double(eclair ? 2 : 1) * k).rounded(.down))
+                    casesEnPlus = Int((Double(eclair ? 2 : 1) * k * fv).rounded(.down))
                     effetVitesse = "\(vitesse.nom) Inspiration +\(casesEnPlus) case\(casesEnPlus > 1 ? "s" : "") en plus\(mention)"
                 case .pression:
-                    let malus = (eclair ? 4.0 : 2.0) * k
+                    let malus = (eclair ? 4.0 : 2.0) * k * fv
                     malusTemps[a] = malus
                     effetVitesse = "\(vitesse.nom) Pression : l'adversaire aura \(Int(malus)) s de moins à sa prochaine réponse\(mention)"
                 }
@@ -273,7 +281,7 @@ struct Combat: Sendable {
                 camps[d].combattants[id].riposte = max(camps[d].combattants[id].riposte, riposteGagnee)
             }
 
-            camps[d].combattants[id].jauge += 1 + casesEnPlus
+            camps[d].combattants[id].jauge += mode.gainJauge + casesEnPlus
             if camps[d].combattants[id].jauge >= camps[d].combattants[id].jaugeMax {
                 camps[d].combattants[id].jauge = 0
                 camps[d].combattants[id].capacitePrete = true
@@ -288,10 +296,12 @@ struct Combat: Sendable {
                 camps[a].combattants[ia].capacitePrete = false
                 capaciteUtilisee = true
             }
+            // Duo : erreur ×1,5 ; Sans filet : ×0,75 (validé le 17/12).
+            let m = mode.multiplicateurErreur
             let avantQuestionneur = max(Regles.degatsMin,
-                                        Int((Double(degats) * affinite.multiplicateurDegatsRecus * riposte).rounded()))
+                                        Int((Double(degats) * affinite.multiplicateurDegatsRecus * riposte * m).rounded()))
             degats = max(Regles.degatsMin,
-                         Int((Double(degats) * affinite.multiplicateurDegatsRecus * riposte * facteurQuestionneur).rounded()))
+                         Int((Double(degats) * affinite.multiplicateurDegatsRecus * riposte * facteurQuestionneur * m).rounded()))
             degatsSansQuestionneur = avantQuestionneur
             riposteUtilisee = riposte > 1
             let bouclier = camps[d].combattants[id].bouclier
@@ -339,6 +349,8 @@ struct Combat: Sendable {
         resultat.riposteGagnee = correct && riposteGagnee > 1 ? riposteGagnee : nil
         resultat.reponseQuestionneur = reponseQuestionneur
         resultat.questionneurARepondu = questionneurARepondu
+        resultat.mode = mode
+        resultat.saisie = saisie
         return resultat
     }
 
